@@ -18,8 +18,9 @@ This repository ports phpdocumentor/reflection-docblock, phpdocumentor/type-reso
 ## Rules
 
 - No PHP source code (php-src) in this repository. phpDocumentor's
-  sources and tests (MIT) are the specification. PHP's own behaviour belongs
-  in php2rust-compatibility-tools (php2rust-value), learned from the oracle.
+  sources and tests (MIT) are the specification. PHP's own behaviour is
+  learned from the oracle. Use php2rust-compatibility-tools where it already
+  has the function; otherwise a port may keep its own helper (e.g. `php.rs`).
 - Copy behaviour, not style. Use upstream's message texts; never reword
   one. If PHP's behaviour cannot be kept, stop and ask the owner.
 - Use existing Rust crates where they do the same job as a PHP library;

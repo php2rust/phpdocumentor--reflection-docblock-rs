@@ -1,0 +1,29 @@
+[package]
+name = "phpdocumentor-reflection-docblock"
+version = "0.1.0"
+edition = "2024"
+license = "MIT"
+publish = false
+description = "Port of phpdocumentor/reflection-docblock"
+# The integration tests build as one binary (tests/main.rs).
+autotests = false
+
+[lib]
+name = "reflection_docblock"
+
+[[test]]
+name = "integration"
+path = "tests/main.rs"
+
+[dependencies]
+php-pcre = { workspace = true }
+php-value = { workspace = true }
+phpdocumentor-reflection-common = { workspace = true }
+phpdocumentor-type-resolver = { workspace = true }
+phpstan-phpdoc-parser = { workspace = true }
+
+[dev-dependencies]
+rstest = { workspace = true }
+
+[lints]
+workspace = true

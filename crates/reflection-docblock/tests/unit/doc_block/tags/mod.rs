@@ -1,0 +1,30 @@
+//! Upstream: none
+
+mod author_test;
+mod covers_test;
+mod deprecated_test;
+mod example_test;
+mod extends_test;
+mod factory;
+mod formatter;
+mod generic_test;
+mod implements_test;
+mod invalid_tag_test;
+mod link_test;
+mod method_parameter_test;
+mod method_test;
+mod param_test;
+mod property_read_test;
+mod property_test;
+mod property_write_test;
+mod return_test;
+mod see_test;
+mod since_test;
+mod source_test;
+mod template_extends_test;
+mod template_implements_test;
+mod template_test;
+mod throws_test;
+mod uses_test;
+mod var_test;
+mod version_test;

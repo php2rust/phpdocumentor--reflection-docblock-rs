@@ -129,6 +129,18 @@ dependencies = [
 ]
 
 [[package]]
+name = "phpdocumentor-reflection-docblock"
+version = "0.1.0"
+dependencies = [
+ "php2rust-regex",
+ "php2rust-value",
+ "phpdocumentor-reflection-common",
+ "phpdocumentor-type-resolver",
+ "phpstan-phpdoc-parser",
+ "rstest",
+]
+
+[[package]]
 name = "phpdocumentor-type-resolver"
 version = "0.1.0"
 dependencies = [
