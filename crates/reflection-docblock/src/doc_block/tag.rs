@@ -17,7 +17,7 @@ use crate::doc_block::description::Description;
 use crate::doc_block::tags::formatter::{Formatter, PassthroughFormatter};
 
 /// `DocBlock\Tag`.
-pub trait Tag: fmt::Display + fmt::Debug + Any {
+pub trait Tag: fmt::Display + fmt::Debug + Any + Send + Sync {
     /// `getName()`.
     fn get_name(&self) -> &str;
 

@@ -28,7 +28,7 @@ their types are resolved with `type_resolver`, as upstream does.
   from `CreateArguments` (`body`, `name`, `tag_line`, `context`, the
   description factory, the resolvers, `service::<T>(alias)` and
   `parameter(name)`).
-- `addService()` needs an alias (PHP uses the service's class name when
+- `addService()` takes an `Arc<dyn Any + Send + Sync>` and needs an alias (PHP uses the service's class name when
   there is none).
 - The `DescriptionFactory` is always made from the tag factory. A
   `DescriptionFactory`, `TypeResolver` or `FqsenResolver` added as a

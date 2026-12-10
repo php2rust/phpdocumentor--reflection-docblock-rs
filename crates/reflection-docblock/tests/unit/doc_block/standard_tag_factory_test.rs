@@ -6,13 +6,12 @@
 
 #![expect(
     clippy::disallowed_types,
-    reason = "services are shared `Rc`s; the tests compare them by identity"
+    reason = "services are shared `Arc`s; the tests compare them by identity"
 )]
 
 use std::any::Any;
-use std::cell::RefCell;
 use std::fmt;
-use std::rc::Rc;
+use std::sync::{Arc, Mutex};
 
 use php_value::{Thrown, Value};
 use reflection_docblock::doc_block::standard_tag_factory::{
@@ -60,7 +59,8 @@ fn generic_handler() -> TagHandler {
 #[derive(Debug, Clone, PartialEq)]
 struct Spy {
     my_param: Option<Value>,
-    formatter: Option<*const PassthroughFormatter>,
+    /// The address of the formatter service.
+    formatter: Option<usize>,
 }
 
 impl fmt::Display for Spy {
@@ -91,12 +91,14 @@ impl Tag for Spy {
 /// was given.
 #[derive(Default)]
 struct CustomTagFactory {
-    class: RefCell<Option<Rc<Spy>>>,
+    class: Mutex<Option<Arc<Spy>>>,
 }
 
 impl HandlerFactory for CustomTagFactory {
     fn create(&self, arguments: &CreateArguments<'_>) -> Result<Box<dyn Tag>, Thrown> {
-        *self.class.borrow_mut() = arguments.service::<Spy>(CUSTOM_SERVICE_CLASS);
+        if let Ok(mut class) = self.class.lock() {
+            *class = arguments.service::<Spy>(CUSTOM_SERVICE_CLASS);
+        }
         Ok(Box::new(Generic::new("custom", None)?))
     }
 }
@@ -214,8 +216,8 @@ fn testPassingYourOwnSetOfTagHandlersWithoutComment() {
 
 #[test]
 fn testTagWithHandlerObject() {
-    let custom_factory = Rc::new(CustomTagFactory::default());
-    let injected_class = Rc::new(Spy {
+    let custom_factory = Arc::new(CustomTagFactory::default());
+    let injected_class = Arc::new(Spy {
         my_param: None,
         formatter: None,
     });
@@ -228,9 +230,9 @@ fn testTagWithHandlerObject() {
     let tag = tag_factory.create("@param foo", None).unwrap();
 
     assert_eq!("custom", tag.get_name());
-    assert!(Rc::ptr_eq(
+    assert!(Arc::ptr_eq(
         &injected_class,
-        custom_factory.class.borrow().as_ref().unwrap()
+        custom_factory.class.lock().unwrap().as_ref().unwrap()
     ));
 }
 
@@ -291,14 +293,16 @@ fn formatter_spy(alias: &'static str) -> TagHandler {
         let formatter = a.service::<PassthroughFormatter>(alias);
         Ok(Some(Box::new(Spy {
             my_param: None,
-            formatter: formatter.as_ref().map(Rc::as_ptr),
+            formatter: formatter
+                .as_ref()
+                .map(|formatter| Arc::as_ptr(formatter) as usize),
         })))
     })
 }
 
 #[test]
 fn testAddServiceToServiceLocator() {
-    let service = Rc::new(PassthroughFormatter);
+    let service = Arc::new(PassthroughFormatter);
 
     let mut tag_factory = tag_factory();
     tag_factory.add_service(service.clone(), PASSTHROUGH_FORMATTER);
@@ -309,13 +313,13 @@ fn testAddServiceToServiceLocator() {
     let spy = tag_factory.create("@spy", None).unwrap();
 
     let spy = downcast::<Spy>(spy.as_ref());
-    assert_eq!(Some(Rc::as_ptr(&service)), spy.formatter);
+    assert_eq!(Some(Arc::as_ptr(&service) as usize), spy.formatter);
 }
 
 #[test]
 fn testInjectConcreteServiceForInterfaceToServiceLocator() {
     let interface_name = FORMATTER;
-    let service = Rc::new(PassthroughFormatter);
+    let service = Arc::new(PassthroughFormatter);
 
     let mut tag_factory = tag_factory();
     tag_factory.add_service(service.clone(), interface_name);
@@ -326,7 +330,7 @@ fn testInjectConcreteServiceForInterfaceToServiceLocator() {
     let spy = tag_factory.create("@spy", None).unwrap();
 
     let spy = downcast::<Spy>(spy.as_ref());
-    assert_eq!(Some(Rc::as_ptr(&service)), spy.formatter);
+    assert_eq!(Some(Arc::as_ptr(&service) as usize), spy.formatter);
     // The service is used as the interface.
     let _: &dyn Formatter = service.as_ref();
 }

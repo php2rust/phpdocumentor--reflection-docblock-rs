@@ -44,7 +44,7 @@ pub trait Factory {
 ///
 /// PHP gives the description factory to the constructor; here it comes
 /// with each call (it borrows the tag factory that holds this factory).
-pub trait PHPStanFactory {
+pub trait PHPStanFactory: Send + Sync {
     /// `create($node, $context)`.
     ///
     /// # Errors
