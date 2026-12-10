@@ -134,6 +134,7 @@ crates/reflection-docblock/tests/unit/doc_block_test.rs	phpdocumentor/reflection
 crates/reflection-docblock/tests/unit/exception/pcre_exception_test.rs	phpdocumentor/reflection-docblock	tests/unit/Exception/PcreExceptionTest.php	7bae67520aa9f5ecc506d646810bd40d9da54582
 crates/reflection-docblock/tests/unit/preg_split_test.rs	phpdocumentor/reflection-docblock	tests/unit/PregSplitTest.php	7bae67520aa9f5ecc506d646810bd40d9da54582
 crates/type-resolver/src/context.rs	phpdocumentor/type-resolver	src/Types/Context.php	dbe2133bb23e2e33a6834f4ed417f24a1b167769
+crates/type-resolver/src/context_factory.rs	phpdocumentor/type-resolver	src/Types/ContextFactory.php	dbe2133bb23e2e33a6834f4ed417f24a1b167769
 crates/type-resolver/src/fqsen_resolver.rs	phpdocumentor/type-resolver	src/FqsenResolver.php	dbe2133bb23e2e33a6834f4ed417f24a1b167769
 crates/type-resolver/src/type_resolver.rs	phpdocumentor/type-resolver	src/TypeResolver.php	dbe2133bb23e2e33a6834f4ed417f24a1b167769
 crates/type-resolver/src/types.rs	phpdocumentor/type-resolver	src/Type.php	dbe2133bb23e2e33a6834f4ed417f24a1b167769
@@ -284,6 +285,7 @@ crates/type-resolver/tests/types/boolean_test.rs	phpdocumentor/type-resolver	tes
 crates/type-resolver/tests/types/callable_parameter_test.rs	phpdocumentor/type-resolver	tests/unit/Types/CallableParameterTest.php	dbe2133bb23e2e33a6834f4ed417f24a1b167769
 crates/type-resolver/tests/types/callable_test.rs	phpdocumentor/type-resolver	tests/unit/Types/CallableTest.php	dbe2133bb23e2e33a6834f4ed417f24a1b167769
 crates/type-resolver/tests/types/compound_test.rs	phpdocumentor/type-resolver	tests/unit/Types/CompoundTest.php	dbe2133bb23e2e33a6834f4ed417f24a1b167769
+crates/type-resolver/tests/types/context_factory_test.rs	phpdocumentor/type-resolver	tests/unit/Types/ContextFactoryTest.php	dbe2133bb23e2e33a6834f4ed417f24a1b167769
 crates/type-resolver/tests/types/context_test.rs	phpdocumentor/type-resolver	tests/unit/Types/ContextTest.php	dbe2133bb23e2e33a6834f4ed417f24a1b167769
 crates/type-resolver/tests/types/iterable_test.rs	phpdocumentor/type-resolver	tests/unit/Types/IterableTest.php	dbe2133bb23e2e33a6834f4ed417f24a1b167769
 crates/type-resolver/tests/types/never_test.rs	phpdocumentor/type-resolver	tests/unit/Types/NeverTest.php	dbe2133bb23e2e33a6834f4ed417f24a1b167769

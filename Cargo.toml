@@ -19,6 +19,14 @@ php-pcre = { package = "php2rust-regex", git = "https://github.com/php2rust/comp
 phpstan-phpdoc-parser = { git = "https://github.com/php2rust/phpstan--phpdoc-parser-rs", rev = "09ef49ce82f0ccc860978029557b527bc5df34c0" }
 phpdocumentor-reflection-common = { path = "crates/reflection-common" }
 phpdocumentor-type-resolver = { path = "crates/type-resolver" }
+# PHP's tokenizer (token_get_all) for Types\ContextFactory: mago-syntax's
+# lexer (MIT OR Apache-2.0). Searched crates.io for a PHP lexer: mago-syntax
+# is maintained, follows PHP 8.4 tokens and php2rust.io-api already uses it;
+# the owner chose it over a module in compatibility-tools (2026-12-10).
+# mago-syntax-core (`Input`) and mago-database (`FileId`) feed its lexer.
+mago-database = "1.65.1"
+mago-syntax = "1.65.1"
+mago-syntax-core = "1.65.1"
 rstest = { version = "0.28.0", default-features = false }
 serde_json = "1.0.154"
 

@@ -175,18 +175,18 @@ tests/unit/Types/CompoundTest.php	CompoundTest::testCompoundHasIndex	ported	crat
 tests/unit/Types/CompoundTest.php	CompoundTest::testCompoundIsMergedOnMergedWithIntersection	ported	crates/type-resolver/tests/types/compound_test.rs::testCompoundIsMergedOnMergedWithIntersection
 tests/unit/Types/CompoundTest.php	CompoundTest::testCompoundIsMergedWithCompound	ported	crates/type-resolver/tests/types/compound_test.rs::testCompoundIsMergedWithCompound
 tests/unit/Types/CompoundTest.php	CompoundTest::testToString	ported	crates/type-resolver/tests/types/compound_test.rs::testToString
-tests/unit/Types/ContextFactoryTest.php	ContextFactoryTest::testAllOpeningBracesAreCheckedWhenSearchingForEndOfClass	pending	
-tests/unit/Types/ContextFactoryTest.php	ContextFactoryTest::testCreateFromClassConstantReflection	pending	
-tests/unit/Types/ContextFactoryTest.php	ContextFactoryTest::testCreateFromClassReflection	pending	
-tests/unit/Types/ContextFactoryTest.php	ContextFactoryTest::testCreateFromMethodReflection	pending	
-tests/unit/Types/ContextFactoryTest.php	ContextFactoryTest::testCreateFromParameterReflection	pending	
-tests/unit/Types/ContextFactoryTest.php	ContextFactoryTest::testCreateFromPropertyReflection	pending	
-tests/unit/Types/ContextFactoryTest.php	ContextFactoryTest::testEmptyFileName	pending	
-tests/unit/Types/ContextFactoryTest.php	ContextFactoryTest::testEvalDClass	pending	
-tests/unit/Types/ContextFactoryTest.php	ContextFactoryTest::testReadsAliasesFromProvidedNamespaceAndContent	pending	
-tests/unit/Types/ContextFactoryTest.php	ContextFactoryTest::testReadsNamespaceFromProvidedNamespaceAndContent	pending	
-tests/unit/Types/ContextFactoryTest.php	ContextFactoryTest::testTraitContainsClosureWithUseStatement	pending	
-tests/unit/Types/ContextFactoryTest.php	ContextFactoryTest::testTraitUseIsNotDetectedAsNamespaceUse	pending	
+tests/unit/Types/ContextFactoryTest.php	ContextFactoryTest::testAllOpeningBracesAreCheckedWhenSearchingForEndOfClass	ported	crates/type-resolver/tests/types/context_factory_test.rs::testAllOpeningBracesAreCheckedWhenSearchingForEndOfClass
+tests/unit/Types/ContextFactoryTest.php	ContextFactoryTest::testCreateFromClassConstantReflection	ported	crates/type-resolver/tests/types/context_factory_test.rs::testCreateFromClassConstantReflection
+tests/unit/Types/ContextFactoryTest.php	ContextFactoryTest::testCreateFromClassReflection	ported	crates/type-resolver/tests/types/context_factory_test.rs::testCreateFromClassReflection
+tests/unit/Types/ContextFactoryTest.php	ContextFactoryTest::testCreateFromMethodReflection	ported	crates/type-resolver/tests/types/context_factory_test.rs::testCreateFromMethodReflection
+tests/unit/Types/ContextFactoryTest.php	ContextFactoryTest::testCreateFromParameterReflection	ported	crates/type-resolver/tests/types/context_factory_test.rs::testCreateFromParameterReflection
+tests/unit/Types/ContextFactoryTest.php	ContextFactoryTest::testCreateFromPropertyReflection	ported	crates/type-resolver/tests/types/context_factory_test.rs::testCreateFromPropertyReflection
+tests/unit/Types/ContextFactoryTest.php	ContextFactoryTest::testEmptyFileName	ported	crates/type-resolver/tests/types/context_factory_test.rs::testEmptyFileName
+tests/unit/Types/ContextFactoryTest.php	ContextFactoryTest::testEvalDClass	ported	crates/type-resolver/tests/types/context_factory_test.rs::testEvalDClass
+tests/unit/Types/ContextFactoryTest.php	ContextFactoryTest::testReadsAliasesFromProvidedNamespaceAndContent	ported	crates/type-resolver/tests/types/context_factory_test.rs::testReadsAliasesFromProvidedNamespaceAndContent
+tests/unit/Types/ContextFactoryTest.php	ContextFactoryTest::testReadsNamespaceFromProvidedNamespaceAndContent	ported	crates/type-resolver/tests/types/context_factory_test.rs::testReadsNamespaceFromProvidedNamespaceAndContent
+tests/unit/Types/ContextFactoryTest.php	ContextFactoryTest::testTraitContainsClosureWithUseStatement	ported	crates/type-resolver/tests/types/context_factory_test.rs::testTraitContainsClosureWithUseStatement
+tests/unit/Types/ContextFactoryTest.php	ContextFactoryTest::testTraitUseIsNotDetectedAsNamespaceUse	ported	crates/type-resolver/tests/types/context_factory_test.rs::testTraitUseIsNotDetectedAsNamespaceUse
 tests/unit/Types/ContextTest.php	ContextTest::testInterpretsNamespaceNamedDefaultAsRootNamespace	ported	crates/type-resolver/tests/types/context_test.rs::testInterpretsNamespaceNamedDefaultAsRootNamespace
 tests/unit/Types/ContextTest.php	ContextTest::testInterpretsNamespaceNamedGlobalAsRootNamespace	ported	crates/type-resolver/tests/types/context_test.rs::testInterpretsNamespaceNamedGlobalAsRootNamespace
 tests/unit/Types/ContextTest.php	ContextTest::testProvidesANormalizedNamespace	ported	crates/type-resolver/tests/types/context_test.rs::testProvidesANormalizedNamespace

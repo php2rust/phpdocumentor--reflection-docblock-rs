@@ -69,7 +69,7 @@ src/Types/CallableParameter.php	CallableParameter	53	ported	crates/type-resolver
 src/Types/Callable_.php	Callable_	43	ported	crates/type-resolver/src/types.rs
 src/Types/Compound.php	Compound	10	ported	crates/type-resolver/src/types.rs
 src/Types/Context.php	Context	34	ported	crates/type-resolver/src/context.rs
-src/Types/ContextFactory.php	ContextFactory	290	pending	
+src/Types/ContextFactory.php	ContextFactory	290	ported	crates/type-resolver/src/context_factory.rs
 src/Types/Expression.php	Expression	19	ported	crates/type-resolver/src/types.rs
 src/Types/Float_.php	Float_	10	ported	crates/type-resolver/src/types.rs
 src/Types/Integer.php	Integer	10	ported	crates/type-resolver/src/types.rs
