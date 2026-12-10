@@ -16,8 +16,7 @@
 use std::any::Any;
 use std::collections::HashMap;
 use std::fmt;
-use std::rc::Rc;
-use std::sync::LazyLock;
+use std::sync::{Arc, LazyLock};
 
 use php_pcre::Pcre;
 use php_value::{Thrown, Value};
@@ -64,14 +63,14 @@ pub struct CreateArguments<'a> {
     pub fqsen_resolver: &'a FqsenResolver,
     /// The `TypeResolver` service.
     pub type_resolver: &'a TypeResolver,
-    services: &'a HashMap<String, Rc<dyn Any>>,
+    services: &'a HashMap<String, Arc<dyn Any + Send + Sync>>,
     parameters: &'a HashMap<String, Value>,
 }
 
 impl CreateArguments<'_> {
     /// The service added under `alias`, if it is a `T`.
     #[must_use]
-    pub fn service<T: Any>(&self, alias: &str) -> Option<Rc<T>> {
+    pub fn service<T: Any + Send + Sync>(&self, alias: &str) -> Option<Arc<T>> {
         self.services
             .get(alias)
             .cloned()
@@ -86,10 +85,11 @@ impl CreateArguments<'_> {
 }
 
 /// A tag class's `create()`: `None` is a tag that could not be made.
-pub type TagConstructor = Rc<dyn Fn(&CreateArguments<'_>) -> Result<Option<Box<dyn Tag>>, Thrown>>;
+pub type TagConstructor =
+    Arc<dyn Fn(&CreateArguments<'_>) -> Result<Option<Box<dyn Tag>>, Thrown> + Send + Sync>;
 
 /// A handler object: a `Tags\Factory\Factory` instance.
-pub trait HandlerFactory {
+pub trait HandlerFactory: Send + Sync {
     /// `create($tagLine, $context, ...)`.
     ///
     /// # Errors
@@ -115,16 +115,16 @@ pub enum TagHandler {
     /// A class name: its `create()`.
     Class(TagConstructor),
     /// A `Factory` object.
-    Factory(Rc<dyn HandlerFactory>),
+    Factory(Arc<dyn HandlerFactory>),
 }
 
 impl TagHandler {
     /// A handler from a tag type's `create()`.
     pub fn class<F>(create: F) -> Self
     where
-        F: Fn(&CreateArguments<'_>) -> Result<Option<Box<dyn Tag>>, Thrown> + 'static,
+        F: Fn(&CreateArguments<'_>) -> Result<Option<Box<dyn Tag>>, Thrown> + Send + Sync + 'static,
     {
-        Self::Class(Rc::new(create))
+        Self::Class(Arc::new(create))
     }
 }
 
@@ -244,7 +244,7 @@ pub struct StandardTagFactory {
     tag_handler_mappings: HashMap<String, TagHandler>,
     fqsen_resolver: FqsenResolver,
     type_resolver: TypeResolver,
-    services: HashMap<String, Rc<dyn Any>>,
+    services: HashMap<String, Arc<dyn Any + Send + Sync>>,
     parameters: HashMap<String, Value>,
 }
 
@@ -282,7 +282,7 @@ impl StandardTagFactory {
             Box::new(ThrowsFactory::new(type_resolver.clone())),
         ];
         let phpstan_tag_factory =
-            TagHandler::Factory(Rc::new(AbstractPHPStanFactory::new(factories)));
+            TagHandler::Factory(Arc::new(AbstractPHPStanFactory::new(factories)));
         let mut tag_handler_mappings: HashMap<String, TagHandler> = default_handlers()
             .into_iter()
             .map(|(name, handler)| (name.to_owned(), handler))
@@ -376,7 +376,7 @@ impl TagFactory for StandardTagFactory {
         self.parameters.insert(name.to_owned(), value);
     }
 
-    fn add_service(&mut self, service: Rc<dyn Any>, alias: &str) {
+    fn add_service(&mut self, service: Arc<dyn Any + Send + Sync>, alias: &str) {
         self.services.insert(alias.to_owned(), service);
     }
 

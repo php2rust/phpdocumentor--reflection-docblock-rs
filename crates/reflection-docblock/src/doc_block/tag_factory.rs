@@ -9,7 +9,7 @@
 )]
 
 use std::any::Any;
-use std::rc::Rc;
+use std::sync::Arc;
 
 use php_value::{Thrown, Value};
 
@@ -25,7 +25,7 @@ pub trait TagFactory: Factory {
     /// `addService($service, $alias)`: an object given to a tag's
     /// `create()` by class name. PHP's default alias is the class of the
     /// service; here the alias is always given.
-    fn add_service(&mut self, service: Rc<dyn Any>, alias: &str);
+    fn add_service(&mut self, service: Arc<dyn Any + Send + Sync>, alias: &str);
 
     /// `registerTagHandler($tagName, $handler)`.
     ///

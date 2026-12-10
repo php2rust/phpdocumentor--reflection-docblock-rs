@@ -5,12 +5,12 @@
 
 #![expect(
     clippy::disallowed_types,
-    reason = "the TagFactory trait takes services as `Rc`"
+    reason = "the TagFactory trait takes services as `Arc`"
 )]
 
 use std::any::Any;
 use std::cell::RefCell;
-use std::rc::Rc;
+use std::sync::Arc;
 
 use php_value::{Thrown, Value};
 use reflection_docblock::doc_block::standard_tag_factory::TagHandler;
@@ -56,7 +56,7 @@ impl TagFactory for TagFactoryDouble {
         panic!("not used by these tests")
     }
 
-    fn add_service(&mut self, _service: Rc<dyn Any>, _alias: &str) {
+    fn add_service(&mut self, _service: Arc<dyn Any + Send + Sync>, _alias: &str) {
         panic!("not used by these tests")
     }
 
