@@ -1,316 +1,316 @@
 # phpdocumentor/reflection-docblock at 7bae67520aa9f5ecc506d646810bd40d9da54582: upstream test	method	status	rust test
-tests/integration/DocblockSeeTagResolvingTest.php	DocblockSeeTagResolvingTest::testResolvesSeeFQSENOfInlineTags	pending	
-tests/integration/DocblocksWithAnnotationsTest.php	DocblocksWithAnnotationsTest::testDocblockWithAnnotationHavingZeroValue	pending	
-tests/integration/DocblocksWithAnnotationsTest.php	DocblocksWithAnnotationsTest::testDocblockWithAnnotations	pending	
-tests/integration/InterpretingDocBlocksTest.php	InterpretingDocBlocksTest::testConstantReferenceTypes	pending	
-tests/integration/InterpretingDocBlocksTest.php	InterpretingDocBlocksTest::testDescriptionsCanEscapeAtSignsAndClosingBraces	pending	
-tests/integration/InterpretingDocBlocksTest.php	InterpretingDocBlocksTest::testIndentationIsKept	pending	
-tests/integration/InterpretingDocBlocksTest.php	InterpretingDocBlocksTest::testInterpretingASimpleDocBlock	pending	
-tests/integration/InterpretingDocBlocksTest.php	InterpretingDocBlocksTest::testInterpretingSummaryWithEllipsis	pending	
-tests/integration/InterpretingDocBlocksTest.php	InterpretingDocBlocksTest::testInterpretingTags	pending	
-tests/integration/InterpretingDocBlocksTest.php	InterpretingDocBlocksTest::testInvalidTypeParamResultsInInvalidTag	pending	
-tests/integration/InterpretingDocBlocksTest.php	InterpretingDocBlocksTest::testMethodRegression	pending	
-tests/integration/InterpretingDocBlocksTest.php	InterpretingDocBlocksTest::testMultilineTags	pending	
-tests/integration/InterpretingDocBlocksTest.php	InterpretingDocBlocksTest::testParamBlockDescriptionPreservesStarContinuationLines	pending	
-tests/integration/InterpretingDocBlocksTest.php	InterpretingDocBlocksTest::testParamTagDescriptionIsCorrectly	pending	
-tests/integration/InterpretingDocBlocksTest.php	InterpretingDocBlocksTest::testProcessTemplateTag	pending	
-tests/integration/InterpretingDocBlocksTest.php	InterpretingDocBlocksTest::testRegressionWordpressDocblocks	pending	
-tests/integration/ModifyBackTraceSafeTest.php	ModifyBackTraceSafeTest::testBackTraceModificationDoesNotImpactFunctionArguments	pending	
-tests/integration/ReconstitutingADocBlockTest.php	ReconstitutingADocBlockTest::testDescriptionCanContainPercent	pending	
-tests/integration/ReconstitutingADocBlockTest.php	ReconstitutingADocBlockTest::testReconstituteADocBlock	pending	
-tests/integration/TypedTagsTest.php	TypedTagsTest::testInvalidMethod	pending	
-tests/integration/TypedTagsTest.php	TypedTagsTest::testInvalidParam	pending	
-tests/integration/TypedTagsTest.php	TypedTagsTest::testMethodFormats	pending	
-tests/integration/TypedTagsTest.php	TypedTagsTest::testParamFormats	pending	
-tests/integration/TypedTagsTest.php	TypedTagsTest::testVarFormats	pending	
-tests/integration/UsingTagsTest.php	UsingTagsTest::testAddingYourOwnTagUsingAStaticMethodAsFactory	pending	
-tests/unit/DocBlock/DescriptionFactoryTest.php	DescriptionFactoryTest::testDescriptionCanParseASimpleString	pending	
-tests/unit/DocBlock/DescriptionFactoryTest.php	DescriptionFactoryTest::testDescriptionCanParseAStringContainingMultipleTags	pending	
-tests/unit/DocBlock/DescriptionFactoryTest.php	DescriptionFactoryTest::testDescriptionCanParseAStringStartingWithInlineTag	pending	
-tests/unit/DocBlock/DescriptionFactoryTest.php	DescriptionFactoryTest::testDescriptionCanParseAStringWithInlineTag	pending	
-tests/unit/DocBlock/DescriptionFactoryTest.php	DescriptionFactoryTest::testDescriptionWithBrokenInlineTags	pending	
-tests/unit/DocBlock/DescriptionFactoryTest.php	DescriptionFactoryTest::testEscapeSequences	pending	
-tests/unit/DocBlock/DescriptionFactoryTest.php	DescriptionFactoryTest::testIfSuperfluousStartingSpacesAreRemoved	pending	
-tests/unit/DocBlock/DescriptionTest.php	DescriptionTest::testDescriptionBodyTemplateGetter	pending	
-tests/unit/DocBlock/DescriptionTest.php	DescriptionTest::testDescriptionCanBeCastToString	pending	
-tests/unit/DocBlock/DescriptionTest.php	DescriptionTest::testDescriptionCanRenderUsingABodyWithPlaceholdersAndTags	pending	
-tests/unit/DocBlock/DescriptionTest.php	DescriptionTest::testDescriptionMultipleTagsCanBeCastToString	pending	
-tests/unit/DocBlock/DescriptionTest.php	DescriptionTest::testDescriptionTagsGetter	pending	
-tests/unit/DocBlock/DescriptionTest.php	DescriptionTest::testDescriptionWithEscapedCharactersAndNoTagsCanBeCastToString	pending	
-tests/unit/DocBlock/ExampleFinderTest.php	ExampleFinderTest::testFileNotFound	pending	
-tests/unit/DocBlock/SerializerTest.php	SerializerTest::testAddPrefixToDocBlock	pending	
-tests/unit/DocBlock/SerializerTest.php	SerializerTest::testAddPrefixToDocBlockExceptFirstLine	pending	
-tests/unit/DocBlock/SerializerTest.php	SerializerTest::testNoExtraSpacesAfterTagRemoval	pending	
-tests/unit/DocBlock/SerializerTest.php	SerializerTest::testReconstructsADocCommentFromADocBlock	pending	
-tests/unit/DocBlock/SerializerTest.php	SerializerTest::testWordwrapsAroundTheGivenAmountOfCharacters	pending	
-tests/unit/DocBlock/StandardTagFactoryTest.php	StandardTagFactoryTest::testAddParameterToServiceLocator	pending	
-tests/unit/DocBlock/StandardTagFactoryTest.php	StandardTagFactoryTest::testAddServiceToServiceLocator	pending	
-tests/unit/DocBlock/StandardTagFactoryTest.php	StandardTagFactoryTest::testAnEmptyContextIsCreatedIfNoneIsProvided	pending	
-tests/unit/DocBlock/StandardTagFactoryTest.php	StandardTagFactoryTest::testCreateWithTagWithTypes	pending	
-tests/unit/DocBlock/StandardTagFactoryTest.php	StandardTagFactoryTest::testCreatingAGenericTag	pending	
-tests/unit/DocBlock/StandardTagFactoryTest.php	StandardTagFactoryTest::testCreatingAGenericTagWithDescriptionText	pending	
-tests/unit/DocBlock/StandardTagFactoryTest.php	StandardTagFactoryTest::testCreatingASpecificTag	pending	
-tests/unit/DocBlock/StandardTagFactoryTest.php	StandardTagFactoryTest::testExceptionIsThrownIfProvidedTagIsNotWellformed	pending	
-tests/unit/DocBlock/StandardTagFactoryTest.php	StandardTagFactoryTest::testHandlerRegistrationFailsIfProvidedHandlerDoesNotImplementTheTagInterface	pending	
-tests/unit/DocBlock/StandardTagFactoryTest.php	StandardTagFactoryTest::testHandlerRegistrationFailsIfProvidedHandlerIsEmpty	pending	
-tests/unit/DocBlock/StandardTagFactoryTest.php	StandardTagFactoryTest::testHandlerRegistrationFailsIfProvidedHandlerIsNotAnExistingClassName	pending	
-tests/unit/DocBlock/StandardTagFactoryTest.php	StandardTagFactoryTest::testHandlerRegistrationFailsIfProvidedTagNameIsNamespaceButNotFullyQualified	pending	
-tests/unit/DocBlock/StandardTagFactoryTest.php	StandardTagFactoryTest::testInValidFormattedTags	pending	
-tests/unit/DocBlock/StandardTagFactoryTest.php	StandardTagFactoryTest::testInjectConcreteServiceForInterfaceToServiceLocator	pending	
-tests/unit/DocBlock/StandardTagFactoryTest.php	StandardTagFactoryTest::testPassingYourOwnSetOfTagHandlers	pending	
-tests/unit/DocBlock/StandardTagFactoryTest.php	StandardTagFactoryTest::testPassingYourOwnSetOfTagHandlersWithEmptyComment	pending	
-tests/unit/DocBlock/StandardTagFactoryTest.php	StandardTagFactoryTest::testPassingYourOwnSetOfTagHandlersWithGermanChars	pending	
-tests/unit/DocBlock/StandardTagFactoryTest.php	StandardTagFactoryTest::testPassingYourOwnSetOfTagHandlersWithoutComment	pending	
-tests/unit/DocBlock/StandardTagFactoryTest.php	StandardTagFactoryTest::testRegisteringAHandlerForANewTag	pending	
-tests/unit/DocBlock/StandardTagFactoryTest.php	StandardTagFactoryTest::testReturnTagIsMappedCorrectly	pending	
-tests/unit/DocBlock/StandardTagFactoryTest.php	StandardTagFactoryTest::testTagWithHandlerObject	pending	
-tests/unit/DocBlock/StandardTagFactoryTest.php	StandardTagFactoryTest::testValidFormattedTags	pending	
-tests/unit/DocBlock/Tags/AuthorTest.php	AuthorTest::testFactoryMethod	pending	
-tests/unit/DocBlock/Tags/AuthorTest.php	AuthorTest::testFactoryMethodReturnsNullIfItCouldNotReadBody	pending	
-tests/unit/DocBlock/Tags/AuthorTest.php	AuthorTest::testHasTheAuthorMailAddress	pending	
-tests/unit/DocBlock/Tags/AuthorTest.php	AuthorTest::testHasTheAuthorName	pending	
-tests/unit/DocBlock/Tags/AuthorTest.php	AuthorTest::testIfCorrectTagNameIsReturned	pending	
-tests/unit/DocBlock/Tags/AuthorTest.php	AuthorTest::testIfTagCanBeRenderedUsingDefaultFormatter	pending	
-tests/unit/DocBlock/Tags/AuthorTest.php	AuthorTest::testIfTagCanBeRenderedUsingSpecificFormatter	pending	
-tests/unit/DocBlock/Tags/AuthorTest.php	AuthorTest::testInitializationFailsIfEmailIsNotValid	pending	
-tests/unit/DocBlock/Tags/AuthorTest.php	AuthorTest::testStringRepresentationIsReturned	pending	
-tests/unit/DocBlock/Tags/AuthorTest.php	AuthorTest::testStringRepresentationIsReturnedWithoutName	pending	
-tests/unit/DocBlock/Tags/AuthorTest.php	AuthorTest::testStringRepresentationWithEmptyEmail	pending	
-tests/unit/DocBlock/Tags/CoversTest.php	CoversTest::testFactoryMethod	pending	
-tests/unit/DocBlock/Tags/CoversTest.php	CoversTest::testFactoryMethodFailsIfBodyIsNotEmpty	pending	
-tests/unit/DocBlock/Tags/CoversTest.php	CoversTest::testFactoryMethodWithSpaceBeforeClass	pending	
-tests/unit/DocBlock/Tags/CoversTest.php	CoversTest::testHasDescription	pending	
-tests/unit/DocBlock/Tags/CoversTest.php	CoversTest::testHasReferenceToFqsen	pending	
-tests/unit/DocBlock/Tags/CoversTest.php	CoversTest::testIfCorrectTagNameIsReturned	pending	
-tests/unit/DocBlock/Tags/CoversTest.php	CoversTest::testIfTagCanBeRenderedUsingDefaultFormatter	pending	
-tests/unit/DocBlock/Tags/CoversTest.php	CoversTest::testIfTagCanBeRenderedUsingSpecificFormatter	pending	
-tests/unit/DocBlock/Tags/CoversTest.php	CoversTest::testStringRepresentationIsReturned	pending	
-tests/unit/DocBlock/Tags/CoversTest.php	CoversTest::testStringRepresentationIsReturnedWithDescription	pending	
-tests/unit/DocBlock/Tags/CoversTest.php	CoversTest::testStringRepresentationIsReturnedWithoutDescription	pending	
-tests/unit/DocBlock/Tags/DeprecatedTest.php	DeprecatedTest::testFactoryMethod	pending	
-tests/unit/DocBlock/Tags/DeprecatedTest.php	DeprecatedTest::testFactoryMethodCreatesEmptyDeprecatedTag	pending	
-tests/unit/DocBlock/Tags/DeprecatedTest.php	DeprecatedTest::testFactoryMethodReturnsNullIfBodyDoesNotMatchRegex	pending	
-tests/unit/DocBlock/Tags/DeprecatedTest.php	DeprecatedTest::testHasDescription	pending	
-tests/unit/DocBlock/Tags/DeprecatedTest.php	DeprecatedTest::testHasVersionNumber	pending	
-tests/unit/DocBlock/Tags/DeprecatedTest.php	DeprecatedTest::testIfCorrectTagNameIsReturned	pending	
-tests/unit/DocBlock/Tags/DeprecatedTest.php	DeprecatedTest::testIfTagCanBeRenderedUsingDefaultFormatter	pending	
-tests/unit/DocBlock/Tags/DeprecatedTest.php	DeprecatedTest::testIfTagCanBeRenderedUsingSpecificFormatter	pending	
-tests/unit/DocBlock/Tags/DeprecatedTest.php	DeprecatedTest::testStringRepresentationIsReturned	pending	
-tests/unit/DocBlock/Tags/DeprecatedTest.php	DeprecatedTest::testStringRepresentationIsReturnedWithoutDescription	pending	
-tests/unit/DocBlock/Tags/ExampleTest.php	ExampleTest::testAllowOmittingLineCount	pending	
-tests/unit/DocBlock/Tags/ExampleTest.php	ExampleTest::testExampleWithoutContent	pending	
-tests/unit/DocBlock/Tags/ExampleTest.php	ExampleTest::testFactoryMethod	pending	
-tests/unit/DocBlock/Tags/ExampleTest.php	ExampleTest::testLengthIsParsed	pending	
-tests/unit/DocBlock/Tags/ExampleTest.php	ExampleTest::testStartlineIsParsed	pending	
-tests/unit/DocBlock/Tags/ExampleTest.php	ExampleTest::testStringRepresentationIsReturned	pending	
-tests/unit/DocBlock/Tags/ExampleTest.php	ExampleTest::testStringRepresentationIsReturnedWithoutDescription	pending	
-tests/unit/DocBlock/Tags/ExampleTest.php	ExampleTest::testValidatesArguments	pending	
-tests/unit/DocBlock/Tags/ExampleTest.php	ExampleTest::testWithDescription	pending	
-tests/unit/DocBlock/Tags/ExtendsTest.php	ExtendsTest::testExtendsCreatedCorrectly	pending	
-tests/unit/DocBlock/Tags/ExtendsTest.php	ExtendsTest::testRendersCorrectly	pending	
-tests/unit/DocBlock/Tags/Factory/AbstractPHPStanFactoryTest.php	AbstractPHPStanFactoryTest::testCreateReturnsInvalidTagWhenNoFactorySupports	pending	
-tests/unit/DocBlock/Tags/Factory/AbstractPHPStanFactoryTest.php	AbstractPHPStanFactoryTest::testCreateReturnsInvalidTagWithErrorOnFactoryParserException	pending	
-tests/unit/DocBlock/Tags/Factory/AbstractPHPStanFactoryTest.php	AbstractPHPStanFactoryTest::testCreateReturnsInvalidTagWithErrorOnFactoryRuntimeException	pending	
-tests/unit/DocBlock/Tags/Factory/AbstractPHPStanFactoryTest.php	AbstractPHPStanFactoryTest::testCreateReturnsTagFromSupportingFactory	pending	
-tests/unit/DocBlock/Tags/Factory/ExtendsFactoryTest.php	ExtendsFactoryTest::testExtendsIsCreated	pending	
-tests/unit/DocBlock/Tags/Factory/ImplementsFactoryTest.php	ImplementsFactoryTest::testImplementsIsCreated	pending	
-tests/unit/DocBlock/Tags/Factory/MethodFactoryTest.php	MethodFactoryTest::testIsCreated	pending	
-tests/unit/DocBlock/Tags/Factory/MixinFactoryTest.php	MixinFactoryTest::testMixinIsCreated	pending	
-tests/unit/DocBlock/Tags/Factory/ParamFactoryTest.php	ParamFactoryTest::testParamIsCreated	pending	
-tests/unit/DocBlock/Tags/Factory/PropertyFactoryTest.php	PropertyFactoryTest::testParamIsCreated	pending	
-tests/unit/DocBlock/Tags/Factory/PropertyReadFactoryTest.php	PropertyReadFactoryTest::testParamIsCreated	pending	
-tests/unit/DocBlock/Tags/Factory/PropertyWriteFactoryTest.php	PropertyWriteFactoryTest::testParamIsCreated	pending	
-tests/unit/DocBlock/Tags/Factory/ReturnFactoryTest.php	ReturnFactoryTest::testParamIsCreated	pending	
-tests/unit/DocBlock/Tags/Factory/TemplateCovariantFactoryTest.php	TemplateCovariantFactoryTest::testTemplateCovariantIsCreated	pending	
-tests/unit/DocBlock/Tags/Factory/TemplateFactoryTest.php	TemplateFactoryTest::testTemplateIsCreated	pending	
-tests/unit/DocBlock/Tags/Factory/ThrowsFactoryTest.php	ThrowsFactoryTest::testThrowsIsCreated	pending	
-tests/unit/DocBlock/Tags/Factory/VarFactoryTest.php	VarFactoryTest::testVarIsCreated	pending	
-tests/unit/DocBlock/Tags/Formatter/AlignFormatterTest.php	AlignFormatterTest::testFormatterCallsToStringAndReturnsAStandardRepresentation	pending	
-tests/unit/DocBlock/Tags/Formatter/PassthroughFormatterTest.php	PassthroughFormatterTest::testFormatterCallsToStringAndReturnsAStandardRepresentation	pending	
-tests/unit/DocBlock/Tags/Formatter/PassthroughFormatterTest.php	PassthroughFormatterTest::testFormatterToStringWithoutDescription	pending	
-tests/unit/DocBlock/Tags/GenericTest.php	GenericTest::testFactoryMethod	pending	
-tests/unit/DocBlock/Tags/GenericTest.php	GenericTest::testFactoryMethodFailsIfNameContainsIllegalCharacters	pending	
-tests/unit/DocBlock/Tags/GenericTest.php	GenericTest::testFactoryMethodFailsIfNameIsNotEmpty	pending	
-tests/unit/DocBlock/Tags/GenericTest.php	GenericTest::testHasDescription	pending	
-tests/unit/DocBlock/Tags/GenericTest.php	GenericTest::testIfCorrectTagNameIsReturned	pending	
-tests/unit/DocBlock/Tags/GenericTest.php	GenericTest::testIfTagCanBeRenderedUsingDefaultFormatter	pending	
-tests/unit/DocBlock/Tags/GenericTest.php	GenericTest::testIfTagCanBeRenderedUsingSpecificFormatter	pending	
-tests/unit/DocBlock/Tags/GenericTest.php	GenericTest::testStringRepresentationIsReturned	pending	
-tests/unit/DocBlock/Tags/GenericTest.php	GenericTest::testStringRepresentationIsReturnedWithoutDescription	pending	
-tests/unit/DocBlock/Tags/ImplementsTest.php	ImplementsTest::testCreatedCorrectly	pending	
-tests/unit/DocBlock/Tags/ImplementsTest.php	ImplementsTest::testRendersCorrectly	pending	
-tests/unit/DocBlock/Tags/InvalidTagTest.php	InvalidTagTest::testCreationWithError	pending	
-tests/unit/DocBlock/Tags/InvalidTagTest.php	InvalidTagTest::testCreationWithErrorContainingClosure	pending	
-tests/unit/DocBlock/Tags/InvalidTagTest.php	InvalidTagTest::testCreationWithErrorContainingResource	pending	
-tests/unit/DocBlock/Tags/InvalidTagTest.php	InvalidTagTest::testCreationWithErrorFromEval	pending	
-tests/unit/DocBlock/Tags/InvalidTagTest.php	InvalidTagTest::testCreationWithoutError	pending	
-tests/unit/DocBlock/Tags/LinkTest.php	LinkTest::testFactoryMethod	pending	
-tests/unit/DocBlock/Tags/LinkTest.php	LinkTest::testFactoryMethodCreatesEmptyLinkTag	pending	
-tests/unit/DocBlock/Tags/LinkTest.php	LinkTest::testFactoryMethodWithSpaceBeforeUrl	pending	
-tests/unit/DocBlock/Tags/LinkTest.php	LinkTest::testFactoryMethodWithoutSpaceBeforeUrl	pending	
-tests/unit/DocBlock/Tags/LinkTest.php	LinkTest::testHasDescription	pending	
-tests/unit/DocBlock/Tags/LinkTest.php	LinkTest::testHasLinkUrl	pending	
-tests/unit/DocBlock/Tags/LinkTest.php	LinkTest::testIfCorrectTagNameIsReturned	pending	
-tests/unit/DocBlock/Tags/LinkTest.php	LinkTest::testIfTagCanBeRenderedUsingDefaultFormatter	pending	
-tests/unit/DocBlock/Tags/LinkTest.php	LinkTest::testIfTagCanBeRenderedUsingSpecificFormatter	pending	
-tests/unit/DocBlock/Tags/LinkTest.php	LinkTest::testStringRepresentationIsReturned	pending	
-tests/unit/DocBlock/Tags/LinkTest.php	LinkTest::testStringRepresentationIsReturnedWithoutDescription	pending	
-tests/unit/DocBlock/Tags/MethodParameterTest.php	MethodParameterTest::testIfTagCanBeRenderedUsingMethodParameterWithDefaultValue	pending	
-tests/unit/DocBlock/Tags/MethodParameterTest.php	MethodParameterTest::testIfTagCanBeRenderedUsingMethodParameterWithNoDefaultValue	pending	
-tests/unit/DocBlock/Tags/MethodTest.php	MethodTest::testFactoryMethodThrows	pending	
-tests/unit/DocBlock/Tags/MethodTest.php	MethodTest::testHasArguments	pending	
-tests/unit/DocBlock/Tags/MethodTest.php	MethodTest::testHasDescription	pending	
-tests/unit/DocBlock/Tags/MethodTest.php	MethodTest::testHasMethodName	pending	
-tests/unit/DocBlock/Tags/MethodTest.php	MethodTest::testHasReturnType	pending	
-tests/unit/DocBlock/Tags/MethodTest.php	MethodTest::testIfCorrectTagNameIsReturned	pending	
-tests/unit/DocBlock/Tags/MethodTest.php	MethodTest::testIfTagCanBeRenderedUsingDefaultFormatter	pending	
-tests/unit/DocBlock/Tags/MethodTest.php	MethodTest::testIfTagCanBeRenderedUsingSpecificFormatter	pending	
-tests/unit/DocBlock/Tags/MethodTest.php	MethodTest::testMethodCanBeStatic	pending	
-tests/unit/DocBlock/Tags/MethodTest.php	MethodTest::testReturnTypeCanBeInferredAsVoid	pending	
-tests/unit/DocBlock/Tags/MethodTest.php	MethodTest::testReturnsReference	pending	
-tests/unit/DocBlock/Tags/MethodTest.php	MethodTest::testStringRepresentationIsReturned	pending	
-tests/unit/DocBlock/Tags/MethodTest.php	MethodTest::testStringRepresentationIsReturnedWithoutDescription	pending	
-tests/unit/DocBlock/Tags/ParamTest.php	ParamTest::testHasDescription	pending	
-tests/unit/DocBlock/Tags/ParamTest.php	ParamTest::testHasType	pending	
-tests/unit/DocBlock/Tags/ParamTest.php	ParamTest::testHasVariableName	pending	
-tests/unit/DocBlock/Tags/ParamTest.php	ParamTest::testIfCorrectTagNameIsReturned	pending	
-tests/unit/DocBlock/Tags/ParamTest.php	ParamTest::testIfParameterIsVariadic	pending	
-tests/unit/DocBlock/Tags/ParamTest.php	ParamTest::testIfTagCanBeRenderedUsingDefaultFormatter	pending	
-tests/unit/DocBlock/Tags/ParamTest.php	ParamTest::testIfTagCanBeRenderedUsingSpecificFormatter	pending	
-tests/unit/DocBlock/Tags/ParamTest.php	ParamTest::testIsReference	pending	
-tests/unit/DocBlock/Tags/ParamTest.php	ParamTest::testStringRepresentationIsReturned	pending	
-tests/unit/DocBlock/Tags/PropertyReadTest.php	PropertyReadTest::testHasDescription	pending	
-tests/unit/DocBlock/Tags/PropertyReadTest.php	PropertyReadTest::testHasType	pending	
-tests/unit/DocBlock/Tags/PropertyReadTest.php	PropertyReadTest::testHasVariableName	pending	
-tests/unit/DocBlock/Tags/PropertyReadTest.php	PropertyReadTest::testIfCorrectTagNameIsReturned	pending	
-tests/unit/DocBlock/Tags/PropertyReadTest.php	PropertyReadTest::testIfTagCanBeRenderedUsingDefaultFormatter	pending	
-tests/unit/DocBlock/Tags/PropertyReadTest.php	PropertyReadTest::testIfTagCanBeRenderedUsingSpecificFormatter	pending	
-tests/unit/DocBlock/Tags/PropertyReadTest.php	PropertyReadTest::testStringRepresentationIsReturned	pending	
-tests/unit/DocBlock/Tags/PropertyTest.php	PropertyTest::testHasDescription	pending	
-tests/unit/DocBlock/Tags/PropertyTest.php	PropertyTest::testHasType	pending	
-tests/unit/DocBlock/Tags/PropertyTest.php	PropertyTest::testHasVariableName	pending	
-tests/unit/DocBlock/Tags/PropertyTest.php	PropertyTest::testIfCorrectTagNameIsReturned	pending	
-tests/unit/DocBlock/Tags/PropertyTest.php	PropertyTest::testIfTagCanBeRenderedUsingDefaultFormatter	pending	
-tests/unit/DocBlock/Tags/PropertyTest.php	PropertyTest::testIfTagCanBeRenderedUsingSpecificFormatter	pending	
-tests/unit/DocBlock/Tags/PropertyTest.php	PropertyTest::testStringRepresentationIsReturned	pending	
-tests/unit/DocBlock/Tags/PropertyWriteTest.php	PropertyWriteTest::testHasDescription	pending	
-tests/unit/DocBlock/Tags/PropertyWriteTest.php	PropertyWriteTest::testHasType	pending	
-tests/unit/DocBlock/Tags/PropertyWriteTest.php	PropertyWriteTest::testHasVariableName	pending	
-tests/unit/DocBlock/Tags/PropertyWriteTest.php	PropertyWriteTest::testIfCorrectTagNameIsReturned	pending	
-tests/unit/DocBlock/Tags/PropertyWriteTest.php	PropertyWriteTest::testIfTagCanBeRenderedUsingDefaultFormatter	pending	
-tests/unit/DocBlock/Tags/PropertyWriteTest.php	PropertyWriteTest::testIfTagCanBeRenderedUsingSpecificFormatter	pending	
-tests/unit/DocBlock/Tags/PropertyWriteTest.php	PropertyWriteTest::testStringRepresentationIsReturned	pending	
-tests/unit/DocBlock/Tags/ReturnTest.php	ReturnTest::testHasDescription	pending	
-tests/unit/DocBlock/Tags/ReturnTest.php	ReturnTest::testHasType	pending	
-tests/unit/DocBlock/Tags/ReturnTest.php	ReturnTest::testIfCorrectTagNameIsReturned	pending	
-tests/unit/DocBlock/Tags/ReturnTest.php	ReturnTest::testIfTagCanBeRenderedUsingDefaultFormatter	pending	
-tests/unit/DocBlock/Tags/ReturnTest.php	ReturnTest::testIfTagCanBeRenderedUsingSpecificFormatter	pending	
-tests/unit/DocBlock/Tags/ReturnTest.php	ReturnTest::testStringRepresentationIsReturned	pending	
-tests/unit/DocBlock/Tags/ReturnTest.php	ReturnTest::testStringRepresentationIsReturnedWithoutDescription	pending	
-tests/unit/DocBlock/Tags/SeeTest.php	SeeTest::testFactoryMethod	pending	
-tests/unit/DocBlock/Tags/SeeTest.php	SeeTest::testFactoryMethodFailsIfBodyIsNotEmpty	pending	
-tests/unit/DocBlock/Tags/SeeTest.php	SeeTest::testFactoryMethodFailsIfDescriptionFactoryIsNull	pending	
-tests/unit/DocBlock/Tags/SeeTest.php	SeeTest::testFactoryMethodFailsIfResolverIsNull	pending	
-tests/unit/DocBlock/Tags/SeeTest.php	SeeTest::testFactoryMethodWithNonClassFQSEN	pending	
-tests/unit/DocBlock/Tags/SeeTest.php	SeeTest::testFactoryMethodWithUrl	pending	
-tests/unit/DocBlock/Tags/SeeTest.php	SeeTest::testFactoryMethodWithoutUrl	pending	
-tests/unit/DocBlock/Tags/SeeTest.php	SeeTest::testHasDescription	pending	
-tests/unit/DocBlock/Tags/SeeTest.php	SeeTest::testHasReferenceToFqsen	pending	
-tests/unit/DocBlock/Tags/SeeTest.php	SeeTest::testIfCorrectTagNameIsReturned	pending	
-tests/unit/DocBlock/Tags/SeeTest.php	SeeTest::testIfTagCanBeRenderedUsingDefaultFormatter	pending	
-tests/unit/DocBlock/Tags/SeeTest.php	SeeTest::testIfTagCanBeRenderedUsingSpecificFormatter	pending	
-tests/unit/DocBlock/Tags/SeeTest.php	SeeTest::testStringRepresentationIsReturned	pending	
-tests/unit/DocBlock/Tags/SeeTest.php	SeeTest::testStringRepresentationIsReturnedWithoutDescription	pending	
-tests/unit/DocBlock/Tags/SinceTest.php	SinceTest::testFactoryMethod	pending	
-tests/unit/DocBlock/Tags/SinceTest.php	SinceTest::testFactoryMethodCreatesEmptySinceTag	pending	
-tests/unit/DocBlock/Tags/SinceTest.php	SinceTest::testFactoryMethodReturnsNullIfBodyDoesNotMatchRegex	pending	
-tests/unit/DocBlock/Tags/SinceTest.php	SinceTest::testHasDescription	pending	
-tests/unit/DocBlock/Tags/SinceTest.php	SinceTest::testHasVersionNumber	pending	
-tests/unit/DocBlock/Tags/SinceTest.php	SinceTest::testIfCorrectTagNameIsReturned	pending	
-tests/unit/DocBlock/Tags/SinceTest.php	SinceTest::testIfTagCanBeRenderedUsingDefaultFormatter	pending	
-tests/unit/DocBlock/Tags/SinceTest.php	SinceTest::testIfTagCanBeRenderedUsingSpecificFormatter	pending	
-tests/unit/DocBlock/Tags/SinceTest.php	SinceTest::testStringRepresentationIsReturned	pending	
-tests/unit/DocBlock/Tags/SinceTest.php	SinceTest::testStringRepresentationIsReturnedWithoutDescription	pending	
-tests/unit/DocBlock/Tags/SourceTest.php	SourceTest::testExceptionIsThrownIfLineCountIsNotIntegerOrNull	pending	
-tests/unit/DocBlock/Tags/SourceTest.php	SourceTest::testExceptionIsThrownIfStartingLineIsNotInteger	pending	
-tests/unit/DocBlock/Tags/SourceTest.php	SourceTest::testFactoryMethod	pending	
-tests/unit/DocBlock/Tags/SourceTest.php	SourceTest::testFactoryMethodFailsIfDescriptionFactoryIsNull	pending	
-tests/unit/DocBlock/Tags/SourceTest.php	SourceTest::testFactoryMethodFailsIfEmptyBodyIsGiven	pending	
-tests/unit/DocBlock/Tags/SourceTest.php	SourceTest::testHasDescription	pending	
-tests/unit/DocBlock/Tags/SourceTest.php	SourceTest::testHasLineCount	pending	
-tests/unit/DocBlock/Tags/SourceTest.php	SourceTest::testHasStartingLine	pending	
-tests/unit/DocBlock/Tags/SourceTest.php	SourceTest::testIfCorrectTagNameIsReturned	pending	
-tests/unit/DocBlock/Tags/SourceTest.php	SourceTest::testIfTagCanBeRenderedUsingDefaultFormatter	pending	
-tests/unit/DocBlock/Tags/SourceTest.php	SourceTest::testIfTagCanBeRenderedUsingSpecificFormatter	pending	
-tests/unit/DocBlock/Tags/SourceTest.php	SourceTest::testStringRepresentationIsReturned	pending	
-tests/unit/DocBlock/Tags/SourceTest.php	SourceTest::testStringRepresentationIsReturnedWithoutDescription	pending	
-tests/unit/DocBlock/Tags/TemplateExtendsTest.php	TemplateExtendsTest::testExtendsCreatedCorrectly	pending	
-tests/unit/DocBlock/Tags/TemplateExtendsTest.php	TemplateExtendsTest::testRendersCorrectly	pending	
-tests/unit/DocBlock/Tags/TemplateImplementsTest.php	TemplateImplementsTest::testCreatedCorrectly	pending	
-tests/unit/DocBlock/Tags/TemplateImplementsTest.php	TemplateImplementsTest::testRendersCorrectly	pending	
-tests/unit/DocBlock/Tags/TemplateTest.php	TemplateTest::testRendersCorrectly	pending	
-tests/unit/DocBlock/Tags/TemplateTest.php	TemplateTest::testTemplateCreatedCorrectly	pending	
-tests/unit/DocBlock/Tags/ThrowsTest.php	ThrowsTest::testHasDescription	pending	
-tests/unit/DocBlock/Tags/ThrowsTest.php	ThrowsTest::testHasType	pending	
-tests/unit/DocBlock/Tags/ThrowsTest.php	ThrowsTest::testIfCorrectTagNameIsReturned	pending	
-tests/unit/DocBlock/Tags/ThrowsTest.php	ThrowsTest::testIfTagCanBeRenderedUsingDefaultFormatter	pending	
-tests/unit/DocBlock/Tags/ThrowsTest.php	ThrowsTest::testIfTagCanBeRenderedUsingSpecificFormatter	pending	
-tests/unit/DocBlock/Tags/ThrowsTest.php	ThrowsTest::testStringRepresentationIsReturned	pending	
-tests/unit/DocBlock/Tags/ThrowsTest.php	ThrowsTest::testStringRepresentationIsReturnedWithoutDescription	pending	
-tests/unit/DocBlock/Tags/UsesTest.php	UsesTest::testFactoryMethod	pending	
-tests/unit/DocBlock/Tags/UsesTest.php	UsesTest::testFactoryMethodFailsIfBodyIsNotEmpty	pending	
-tests/unit/DocBlock/Tags/UsesTest.php	UsesTest::testFactoryMethodFailsIfDescriptionFactoryIsNull	pending	
-tests/unit/DocBlock/Tags/UsesTest.php	UsesTest::testFactoryMethodFailsIfResolverIsNull	pending	
-tests/unit/DocBlock/Tags/UsesTest.php	UsesTest::testFactoryMethodWithSpaceBeforeClass	pending	
-tests/unit/DocBlock/Tags/UsesTest.php	UsesTest::testFactoryMethodWithoutSpaceBeforeClass	pending	
-tests/unit/DocBlock/Tags/UsesTest.php	UsesTest::testHasDescription	pending	
-tests/unit/DocBlock/Tags/UsesTest.php	UsesTest::testHasReferenceToFqsen	pending	
-tests/unit/DocBlock/Tags/UsesTest.php	UsesTest::testIfCorrectTagNameIsReturned	pending	
-tests/unit/DocBlock/Tags/UsesTest.php	UsesTest::testIfTagCanBeRenderedUsingDefaultFormatter	pending	
-tests/unit/DocBlock/Tags/UsesTest.php	UsesTest::testIfTagCanBeRenderedUsingSpecificFormatter	pending	
-tests/unit/DocBlock/Tags/UsesTest.php	UsesTest::testStringRepresentationIsReturned	pending	
-tests/unit/DocBlock/Tags/UsesTest.php	UsesTest::testStringRepresentationIsReturnedWithoutDescription	pending	
-tests/unit/DocBlock/Tags/VarTest.php	VarTest::testHasDescription	pending	
-tests/unit/DocBlock/Tags/VarTest.php	VarTest::testHasType	pending	
-tests/unit/DocBlock/Tags/VarTest.php	VarTest::testHasVariableName	pending	
-tests/unit/DocBlock/Tags/VarTest.php	VarTest::testIfCorrectTagNameIsReturned	pending	
-tests/unit/DocBlock/Tags/VarTest.php	VarTest::testIfTagCanBeRenderedUsingDefaultFormatter	pending	
-tests/unit/DocBlock/Tags/VarTest.php	VarTest::testIfTagCanBeRenderedUsingSpecificFormatter	pending	
-tests/unit/DocBlock/Tags/VarTest.php	VarTest::testIfVariableNameIsOmittedIfEmpty	pending	
-tests/unit/DocBlock/Tags/VarTest.php	VarTest::testStringRepresentationIsReturned	pending	
-tests/unit/DocBlock/Tags/VarTest.php	VarTest::testStringRepresentationIsReturnedWithoutDescription	pending	
-tests/unit/DocBlock/Tags/VersionTest.php	VersionTest::testFactoryMethod	pending	
-tests/unit/DocBlock/Tags/VersionTest.php	VersionTest::testFactoryMethodCreatesEmptyVersionTag	pending	
-tests/unit/DocBlock/Tags/VersionTest.php	VersionTest::testFactoryMethodReturnsNullIfBodyDoesNotMatchRegex	pending	
-tests/unit/DocBlock/Tags/VersionTest.php	VersionTest::testHasDescription	pending	
-tests/unit/DocBlock/Tags/VersionTest.php	VersionTest::testHasVersionNumber	pending	
-tests/unit/DocBlock/Tags/VersionTest.php	VersionTest::testIfCorrectTagNameIsReturned	pending	
-tests/unit/DocBlock/Tags/VersionTest.php	VersionTest::testIfTagCanBeRenderedUsingDefaultFormatter	pending	
-tests/unit/DocBlock/Tags/VersionTest.php	VersionTest::testIfTagCanBeRenderedUsingSpecificFormatter	pending	
-tests/unit/DocBlock/Tags/VersionTest.php	VersionTest::testStringRepresentationIsReturned	pending	
-tests/unit/DocBlock/Tags/VersionTest.php	VersionTest::testStringRepresentationIsReturnedWithoutDescription	pending	
-tests/unit/DocBlockFactoryTest.php	DocBlockFactoryTest::testCreateDocBlockFromReflection	pending	
-tests/unit/DocBlockFactoryTest.php	DocBlockFactoryTest::testCreateDocBlockFromStringWithDocComment	pending	
-tests/unit/DocBlockFactoryTest.php	DocBlockFactoryTest::testCreateDocBlockFromStringWithoutDocComment	pending	
-tests/unit/DocBlockFactoryTest.php	DocBlockFactoryTest::testCreateFactoryUsingFactoryMethod	pending	
-tests/unit/DocBlockFactoryTest.php	DocBlockFactoryTest::testDescriptionsRetainFormatting	pending	
-tests/unit/DocBlockFactoryTest.php	DocBlockFactoryTest::testSummaryAndDescriptionAreSeparated	pending	
-tests/unit/DocBlockFactoryTest.php	DocBlockFactoryTest::testTagsAreInterpretedUsingFactory	pending	
-tests/unit/DocBlockFactoryTest.php	DocBlockFactoryTest::testTagsWithContextNamespace	pending	
-tests/unit/DocBlockTest.php	DocBlockTest::testCheckIfThereAreTagsWithAGivenName	pending	
-tests/unit/DocBlockTest.php	DocBlockTest::testDocBlockAllowsOnlyTags	pending	
-tests/unit/DocBlockTest.php	DocBlockTest::testDocBlockCanHaveADescription	pending	
-tests/unit/DocBlockTest.php	DocBlockTest::testDocBlockCanHaveASummary	pending	
-tests/unit/DocBlockTest.php	DocBlockTest::testDocBlockCanHaveEllipsisInSummary	pending	
-tests/unit/DocBlockTest.php	DocBlockTest::testDocBlockCanHaveTags	pending	
-tests/unit/DocBlockTest.php	DocBlockTest::testDocBlockIsNotATemplateByDefault	pending	
-tests/unit/DocBlockTest.php	DocBlockTest::testDocBlockKnowsAtWhichLineItIs	pending	
-tests/unit/DocBlockTest.php	DocBlockTest::testDocBlockKnowsIfItIsTheEndOfADocBlockTemplate	pending	
-tests/unit/DocBlockTest.php	DocBlockTest::testDocBlockKnowsIfItIsTheStartOfADocBlockTemplate	pending	
-tests/unit/DocBlockTest.php	DocBlockTest::testDocBlockKnowsInWhichNamespaceItIsAndWhichAliasesThereAre	pending	
-tests/unit/DocBlockTest.php	DocBlockTest::testFindTagsInDocBlockByName	pending	
-tests/unit/DocBlockTest.php	DocBlockTest::testFindTagsWithTypeInDocBlockByName	pending	
-tests/unit/DocBlockTest.php	DocBlockTest::testRemoveTag	pending	
-tests/unit/Exception/PcreExceptionTest.php	PcreExceptionTest::testErrorConversion	pending	
-tests/unit/PregSplitTest.php	PregSplitTest::testPregSplitThrowsOnError	pending	
-tests/unit/PregSplitTest.php	PregSplitTest::testSimplePregSplit	pending	
+tests/integration/DocblockSeeTagResolvingTest.php	DocblockSeeTagResolvingTest::testResolvesSeeFQSENOfInlineTags	ported	crates/reflection-docblock/tests/integration/docblock_see_tag_resolving_test.rs::testResolvesSeeFQSENOfInlineTags
+tests/integration/DocblocksWithAnnotationsTest.php	DocblocksWithAnnotationsTest::testDocblockWithAnnotationHavingZeroValue	ported	crates/reflection-docblock/tests/integration/docblocks_with_annotations_test.rs::testDocblockWithAnnotationHavingZeroValue
+tests/integration/DocblocksWithAnnotationsTest.php	DocblocksWithAnnotationsTest::testDocblockWithAnnotations	ported	crates/reflection-docblock/tests/integration/docblocks_with_annotations_test.rs::testDocblockWithAnnotations
+tests/integration/InterpretingDocBlocksTest.php	InterpretingDocBlocksTest::testConstantReferenceTypes	ported	crates/reflection-docblock/tests/integration/interpreting_doc_blocks_test.rs::testConstantReferenceTypes
+tests/integration/InterpretingDocBlocksTest.php	InterpretingDocBlocksTest::testDescriptionsCanEscapeAtSignsAndClosingBraces	ported	crates/reflection-docblock/tests/integration/interpreting_doc_blocks_test.rs::testDescriptionsCanEscapeAtSignsAndClosingBraces
+tests/integration/InterpretingDocBlocksTest.php	InterpretingDocBlocksTest::testIndentationIsKept	ported	crates/reflection-docblock/tests/integration/interpreting_doc_blocks_test.rs::testIndentationIsKept
+tests/integration/InterpretingDocBlocksTest.php	InterpretingDocBlocksTest::testInterpretingASimpleDocBlock	ported	crates/reflection-docblock/tests/integration/interpreting_doc_blocks_test.rs::testInterpretingASimpleDocBlock
+tests/integration/InterpretingDocBlocksTest.php	InterpretingDocBlocksTest::testInterpretingSummaryWithEllipsis	ported	crates/reflection-docblock/tests/integration/interpreting_doc_blocks_test.rs::testInterpretingSummaryWithEllipsis
+tests/integration/InterpretingDocBlocksTest.php	InterpretingDocBlocksTest::testInterpretingTags	ported	crates/reflection-docblock/tests/integration/interpreting_doc_blocks_test.rs::testInterpretingTags
+tests/integration/InterpretingDocBlocksTest.php	InterpretingDocBlocksTest::testInvalidTypeParamResultsInInvalidTag	ported	crates/reflection-docblock/tests/integration/interpreting_doc_blocks_test.rs::testInvalidTypeParamResultsInInvalidTag
+tests/integration/InterpretingDocBlocksTest.php	InterpretingDocBlocksTest::testMethodRegression	ported	crates/reflection-docblock/tests/integration/interpreting_doc_blocks_test.rs::testMethodRegression
+tests/integration/InterpretingDocBlocksTest.php	InterpretingDocBlocksTest::testMultilineTags	ported	crates/reflection-docblock/tests/integration/interpreting_doc_blocks_test.rs::testMultilineTags
+tests/integration/InterpretingDocBlocksTest.php	InterpretingDocBlocksTest::testParamBlockDescriptionPreservesStarContinuationLines	ported	crates/reflection-docblock/tests/integration/interpreting_doc_blocks_test.rs::testParamBlockDescriptionPreservesStarContinuationLines
+tests/integration/InterpretingDocBlocksTest.php	InterpretingDocBlocksTest::testParamTagDescriptionIsCorrectly	ported	crates/reflection-docblock/tests/integration/interpreting_doc_blocks_test.rs::testParamTagDescriptionIsCorrectly
+tests/integration/InterpretingDocBlocksTest.php	InterpretingDocBlocksTest::testProcessTemplateTag	ported	crates/reflection-docblock/tests/integration/interpreting_doc_blocks_test.rs::testProcessTemplateTag
+tests/integration/InterpretingDocBlocksTest.php	InterpretingDocBlocksTest::testRegressionWordpressDocblocks	ported	crates/reflection-docblock/tests/integration/interpreting_doc_blocks_test.rs::testRegressionWordpressDocblocks
+tests/integration/ModifyBackTraceSafeTest.php	ModifyBackTraceSafeTest::testBackTraceModificationDoesNotImpactFunctionArguments	ported	crates/reflection-docblock/tests/integration/modify_back_trace_safe_test.rs::testBackTraceModificationDoesNotImpactFunctionArguments
+tests/integration/ReconstitutingADocBlockTest.php	ReconstitutingADocBlockTest::testDescriptionCanContainPercent	ported	crates/reflection-docblock/tests/integration/reconstituting_a_doc_block_test.rs::testDescriptionCanContainPercent
+tests/integration/ReconstitutingADocBlockTest.php	ReconstitutingADocBlockTest::testReconstituteADocBlock	ported	crates/reflection-docblock/tests/integration/reconstituting_a_doc_block_test.rs::testReconstituteADocBlock
+tests/integration/TypedTagsTest.php	TypedTagsTest::testInvalidMethod	ported	crates/reflection-docblock/tests/integration/typed_tags_test.rs::testInvalidMethod
+tests/integration/TypedTagsTest.php	TypedTagsTest::testInvalidParam	ported	crates/reflection-docblock/tests/integration/typed_tags_test.rs::testInvalidParam
+tests/integration/TypedTagsTest.php	TypedTagsTest::testMethodFormats	ported	crates/reflection-docblock/tests/integration/typed_tags_test.rs::testMethodFormats
+tests/integration/TypedTagsTest.php	TypedTagsTest::testParamFormats	ported	crates/reflection-docblock/tests/integration/typed_tags_test.rs::testParamFormats
+tests/integration/TypedTagsTest.php	TypedTagsTest::testVarFormats	ported	crates/reflection-docblock/tests/integration/typed_tags_test.rs::testVarFormats
+tests/integration/UsingTagsTest.php	UsingTagsTest::testAddingYourOwnTagUsingAStaticMethodAsFactory	ported	crates/reflection-docblock/tests/integration/using_tags_test.rs::testAddingYourOwnTagUsingAStaticMethodAsFactory
+tests/unit/DocBlock/DescriptionFactoryTest.php	DescriptionFactoryTest::testDescriptionCanParseASimpleString	ported	crates/reflection-docblock/tests/unit/doc_block/description_factory_test.rs::testDescriptionCanParseASimpleString
+tests/unit/DocBlock/DescriptionFactoryTest.php	DescriptionFactoryTest::testDescriptionCanParseAStringContainingMultipleTags	ported	crates/reflection-docblock/tests/unit/doc_block/description_factory_test.rs::testDescriptionCanParseAStringContainingMultipleTags
+tests/unit/DocBlock/DescriptionFactoryTest.php	DescriptionFactoryTest::testDescriptionCanParseAStringStartingWithInlineTag	ported	crates/reflection-docblock/tests/unit/doc_block/description_factory_test.rs::testDescriptionCanParseAStringStartingWithInlineTag
+tests/unit/DocBlock/DescriptionFactoryTest.php	DescriptionFactoryTest::testDescriptionCanParseAStringWithInlineTag	ported	crates/reflection-docblock/tests/unit/doc_block/description_factory_test.rs::testDescriptionCanParseAStringWithInlineTag
+tests/unit/DocBlock/DescriptionFactoryTest.php	DescriptionFactoryTest::testDescriptionWithBrokenInlineTags	ported	crates/reflection-docblock/tests/unit/doc_block/description_factory_test.rs::testDescriptionWithBrokenInlineTags
+tests/unit/DocBlock/DescriptionFactoryTest.php	DescriptionFactoryTest::testEscapeSequences	ported	crates/reflection-docblock/tests/unit/doc_block/description_factory_test.rs::testEscapeSequences
+tests/unit/DocBlock/DescriptionFactoryTest.php	DescriptionFactoryTest::testIfSuperfluousStartingSpacesAreRemoved	ported	crates/reflection-docblock/tests/unit/doc_block/description_factory_test.rs::testIfSuperfluousStartingSpacesAreRemoved
+tests/unit/DocBlock/DescriptionTest.php	DescriptionTest::testDescriptionBodyTemplateGetter	ported	crates/reflection-docblock/tests/unit/doc_block/description_test.rs::testDescriptionBodyTemplateGetter
+tests/unit/DocBlock/DescriptionTest.php	DescriptionTest::testDescriptionCanBeCastToString	ported	crates/reflection-docblock/tests/unit/doc_block/description_test.rs::testDescriptionCanBeCastToString
+tests/unit/DocBlock/DescriptionTest.php	DescriptionTest::testDescriptionCanRenderUsingABodyWithPlaceholdersAndTags	ported	crates/reflection-docblock/tests/unit/doc_block/description_test.rs::testDescriptionCanRenderUsingABodyWithPlaceholdersAndTags
+tests/unit/DocBlock/DescriptionTest.php	DescriptionTest::testDescriptionMultipleTagsCanBeCastToString	ported	crates/reflection-docblock/tests/unit/doc_block/description_test.rs::testDescriptionMultipleTagsCanBeCastToString
+tests/unit/DocBlock/DescriptionTest.php	DescriptionTest::testDescriptionTagsGetter	ported	crates/reflection-docblock/tests/unit/doc_block/description_test.rs::testDescriptionTagsGetter
+tests/unit/DocBlock/DescriptionTest.php	DescriptionTest::testDescriptionWithEscapedCharactersAndNoTagsCanBeCastToString	ported	crates/reflection-docblock/tests/unit/doc_block/description_test.rs::testDescriptionWithEscapedCharactersAndNoTagsCanBeCastToString
+tests/unit/DocBlock/ExampleFinderTest.php	ExampleFinderTest::testFileNotFound	ported	crates/reflection-docblock/tests/unit/doc_block/example_finder_test.rs::testFileNotFound
+tests/unit/DocBlock/SerializerTest.php	SerializerTest::testAddPrefixToDocBlock	ported	crates/reflection-docblock/tests/unit/doc_block/serializer_test.rs::testAddPrefixToDocBlock
+tests/unit/DocBlock/SerializerTest.php	SerializerTest::testAddPrefixToDocBlockExceptFirstLine	ported	crates/reflection-docblock/tests/unit/doc_block/serializer_test.rs::testAddPrefixToDocBlockExceptFirstLine
+tests/unit/DocBlock/SerializerTest.php	SerializerTest::testNoExtraSpacesAfterTagRemoval	ported	crates/reflection-docblock/tests/unit/doc_block/serializer_test.rs::testNoExtraSpacesAfterTagRemoval
+tests/unit/DocBlock/SerializerTest.php	SerializerTest::testReconstructsADocCommentFromADocBlock	ported	crates/reflection-docblock/tests/unit/doc_block/serializer_test.rs::testReconstructsADocCommentFromADocBlock
+tests/unit/DocBlock/SerializerTest.php	SerializerTest::testWordwrapsAroundTheGivenAmountOfCharacters	ported	crates/reflection-docblock/tests/unit/doc_block/serializer_test.rs::testWordwrapsAroundTheGivenAmountOfCharacters
+tests/unit/DocBlock/StandardTagFactoryTest.php	StandardTagFactoryTest::testAddParameterToServiceLocator	ported	crates/reflection-docblock/tests/unit/doc_block/standard_tag_factory_test.rs::testAddParameterToServiceLocator
+tests/unit/DocBlock/StandardTagFactoryTest.php	StandardTagFactoryTest::testAddServiceToServiceLocator	ported	crates/reflection-docblock/tests/unit/doc_block/standard_tag_factory_test.rs::testAddServiceToServiceLocator
+tests/unit/DocBlock/StandardTagFactoryTest.php	StandardTagFactoryTest::testAnEmptyContextIsCreatedIfNoneIsProvided	ported	crates/reflection-docblock/tests/unit/doc_block/standard_tag_factory_test.rs::testAnEmptyContextIsCreatedIfNoneIsProvided
+tests/unit/DocBlock/StandardTagFactoryTest.php	StandardTagFactoryTest::testCreateWithTagWithTypes	ported	crates/reflection-docblock/tests/unit/doc_block/standard_tag_factory_test.rs::testCreateWithTagWithTypes
+tests/unit/DocBlock/StandardTagFactoryTest.php	StandardTagFactoryTest::testCreatingAGenericTag	ported	crates/reflection-docblock/tests/unit/doc_block/standard_tag_factory_test.rs::testCreatingAGenericTag
+tests/unit/DocBlock/StandardTagFactoryTest.php	StandardTagFactoryTest::testCreatingAGenericTagWithDescriptionText	ported	crates/reflection-docblock/tests/unit/doc_block/standard_tag_factory_test.rs::testCreatingAGenericTagWithDescriptionText
+tests/unit/DocBlock/StandardTagFactoryTest.php	StandardTagFactoryTest::testCreatingASpecificTag	ported	crates/reflection-docblock/tests/unit/doc_block/standard_tag_factory_test.rs::testCreatingASpecificTag
+tests/unit/DocBlock/StandardTagFactoryTest.php	StandardTagFactoryTest::testExceptionIsThrownIfProvidedTagIsNotWellformed	ported	crates/reflection-docblock/tests/unit/doc_block/standard_tag_factory_test.rs::testExceptionIsThrownIfProvidedTagIsNotWellformed
+tests/unit/DocBlock/StandardTagFactoryTest.php	StandardTagFactoryTest::testHandlerRegistrationFailsIfProvidedHandlerDoesNotImplementTheTagInterface	n/a: a handler is a typed TagHandler, not a class-name string	
+tests/unit/DocBlock/StandardTagFactoryTest.php	StandardTagFactoryTest::testHandlerRegistrationFailsIfProvidedHandlerIsEmpty	n/a: a handler is a typed TagHandler, not a class-name string	
+tests/unit/DocBlock/StandardTagFactoryTest.php	StandardTagFactoryTest::testHandlerRegistrationFailsIfProvidedHandlerIsNotAnExistingClassName	n/a: a handler is a typed TagHandler, not a class-name string	
+tests/unit/DocBlock/StandardTagFactoryTest.php	StandardTagFactoryTest::testHandlerRegistrationFailsIfProvidedTagNameIsNamespaceButNotFullyQualified	ported	crates/reflection-docblock/tests/unit/doc_block/standard_tag_factory_test.rs::testHandlerRegistrationFailsIfProvidedTagNameIsNamespaceButNotFullyQualified
+tests/unit/DocBlock/StandardTagFactoryTest.php	StandardTagFactoryTest::testInValidFormattedTags	ported	crates/reflection-docblock/tests/unit/doc_block/standard_tag_factory_test.rs::testInValidFormattedTags
+tests/unit/DocBlock/StandardTagFactoryTest.php	StandardTagFactoryTest::testInjectConcreteServiceForInterfaceToServiceLocator	ported	crates/reflection-docblock/tests/unit/doc_block/standard_tag_factory_test.rs::testInjectConcreteServiceForInterfaceToServiceLocator
+tests/unit/DocBlock/StandardTagFactoryTest.php	StandardTagFactoryTest::testPassingYourOwnSetOfTagHandlers	ported	crates/reflection-docblock/tests/unit/doc_block/standard_tag_factory_test.rs::testPassingYourOwnSetOfTagHandlers
+tests/unit/DocBlock/StandardTagFactoryTest.php	StandardTagFactoryTest::testPassingYourOwnSetOfTagHandlersWithEmptyComment	ported	crates/reflection-docblock/tests/unit/doc_block/standard_tag_factory_test.rs::testPassingYourOwnSetOfTagHandlersWithEmptyComment
+tests/unit/DocBlock/StandardTagFactoryTest.php	StandardTagFactoryTest::testPassingYourOwnSetOfTagHandlersWithGermanChars	ported	crates/reflection-docblock/tests/unit/doc_block/standard_tag_factory_test.rs::testPassingYourOwnSetOfTagHandlersWithGermanChars
+tests/unit/DocBlock/StandardTagFactoryTest.php	StandardTagFactoryTest::testPassingYourOwnSetOfTagHandlersWithoutComment	ported	crates/reflection-docblock/tests/unit/doc_block/standard_tag_factory_test.rs::testPassingYourOwnSetOfTagHandlersWithoutComment
+tests/unit/DocBlock/StandardTagFactoryTest.php	StandardTagFactoryTest::testRegisteringAHandlerForANewTag	ported	crates/reflection-docblock/tests/unit/doc_block/standard_tag_factory_test.rs::testRegisteringAHandlerForANewTag
+tests/unit/DocBlock/StandardTagFactoryTest.php	StandardTagFactoryTest::testReturnTagIsMappedCorrectly	ported	crates/reflection-docblock/tests/unit/doc_block/standard_tag_factory_test.rs::testReturnTagIsMappedCorrectly
+tests/unit/DocBlock/StandardTagFactoryTest.php	StandardTagFactoryTest::testTagWithHandlerObject	ported	crates/reflection-docblock/tests/unit/doc_block/standard_tag_factory_test.rs::testTagWithHandlerObject
+tests/unit/DocBlock/StandardTagFactoryTest.php	StandardTagFactoryTest::testValidFormattedTags	ported	crates/reflection-docblock/tests/unit/doc_block/standard_tag_factory_test.rs::testValidFormattedTags
+tests/unit/DocBlock/Tags/AuthorTest.php	AuthorTest::testFactoryMethod	ported	crates/reflection-docblock/tests/unit/doc_block/tags/author_test.rs::testFactoryMethod
+tests/unit/DocBlock/Tags/AuthorTest.php	AuthorTest::testFactoryMethodReturnsNullIfItCouldNotReadBody	ported	crates/reflection-docblock/tests/unit/doc_block/tags/author_test.rs::testFactoryMethodReturnsNullIfItCouldNotReadBody
+tests/unit/DocBlock/Tags/AuthorTest.php	AuthorTest::testHasTheAuthorMailAddress	ported	crates/reflection-docblock/tests/unit/doc_block/tags/author_test.rs::testHasTheAuthorMailAddress
+tests/unit/DocBlock/Tags/AuthorTest.php	AuthorTest::testHasTheAuthorName	ported	crates/reflection-docblock/tests/unit/doc_block/tags/author_test.rs::testHasTheAuthorName
+tests/unit/DocBlock/Tags/AuthorTest.php	AuthorTest::testIfCorrectTagNameIsReturned	ported	crates/reflection-docblock/tests/unit/doc_block/tags/author_test.rs::testIfCorrectTagNameIsReturned
+tests/unit/DocBlock/Tags/AuthorTest.php	AuthorTest::testIfTagCanBeRenderedUsingDefaultFormatter	ported	crates/reflection-docblock/tests/unit/doc_block/tags/author_test.rs::testIfTagCanBeRenderedUsingDefaultFormatter
+tests/unit/DocBlock/Tags/AuthorTest.php	AuthorTest::testIfTagCanBeRenderedUsingSpecificFormatter	ported	crates/reflection-docblock/tests/unit/doc_block/tags/author_test.rs::testIfTagCanBeRenderedUsingSpecificFormatter
+tests/unit/DocBlock/Tags/AuthorTest.php	AuthorTest::testInitializationFailsIfEmailIsNotValid	ported	crates/reflection-docblock/tests/unit/doc_block/tags/author_test.rs::testInitializationFailsIfEmailIsNotValid
+tests/unit/DocBlock/Tags/AuthorTest.php	AuthorTest::testStringRepresentationIsReturned	ported	crates/reflection-docblock/tests/unit/doc_block/tags/author_test.rs::testStringRepresentationIsReturned
+tests/unit/DocBlock/Tags/AuthorTest.php	AuthorTest::testStringRepresentationIsReturnedWithoutName	ported	crates/reflection-docblock/tests/unit/doc_block/tags/author_test.rs::testStringRepresentationIsReturnedWithoutName
+tests/unit/DocBlock/Tags/AuthorTest.php	AuthorTest::testStringRepresentationWithEmptyEmail	ported	crates/reflection-docblock/tests/unit/doc_block/tags/author_test.rs::testStringRepresentationWithEmptyEmail
+tests/unit/DocBlock/Tags/CoversTest.php	CoversTest::testFactoryMethod	ported	crates/reflection-docblock/tests/unit/doc_block/tags/covers_test.rs::testFactoryMethod
+tests/unit/DocBlock/Tags/CoversTest.php	CoversTest::testFactoryMethodFailsIfBodyIsNotEmpty	ported	crates/reflection-docblock/tests/unit/doc_block/tags/covers_test.rs::testFactoryMethodFailsIfBodyIsNotEmpty
+tests/unit/DocBlock/Tags/CoversTest.php	CoversTest::testFactoryMethodWithSpaceBeforeClass	ported	crates/reflection-docblock/tests/unit/doc_block/tags/covers_test.rs::testFactoryMethodWithSpaceBeforeClass
+tests/unit/DocBlock/Tags/CoversTest.php	CoversTest::testHasDescription	ported	crates/reflection-docblock/tests/unit/doc_block/tags/covers_test.rs::testHasDescription
+tests/unit/DocBlock/Tags/CoversTest.php	CoversTest::testHasReferenceToFqsen	ported	crates/reflection-docblock/tests/unit/doc_block/tags/covers_test.rs::testHasReferenceToFqsen
+tests/unit/DocBlock/Tags/CoversTest.php	CoversTest::testIfCorrectTagNameIsReturned	ported	crates/reflection-docblock/tests/unit/doc_block/tags/covers_test.rs::testIfCorrectTagNameIsReturned
+tests/unit/DocBlock/Tags/CoversTest.php	CoversTest::testIfTagCanBeRenderedUsingDefaultFormatter	ported	crates/reflection-docblock/tests/unit/doc_block/tags/covers_test.rs::testIfTagCanBeRenderedUsingDefaultFormatter
+tests/unit/DocBlock/Tags/CoversTest.php	CoversTest::testIfTagCanBeRenderedUsingSpecificFormatter	ported	crates/reflection-docblock/tests/unit/doc_block/tags/covers_test.rs::testIfTagCanBeRenderedUsingSpecificFormatter
+tests/unit/DocBlock/Tags/CoversTest.php	CoversTest::testStringRepresentationIsReturned	ported	crates/reflection-docblock/tests/unit/doc_block/tags/covers_test.rs::testStringRepresentationIsReturned
+tests/unit/DocBlock/Tags/CoversTest.php	CoversTest::testStringRepresentationIsReturnedWithDescription	ported	crates/reflection-docblock/tests/unit/doc_block/tags/covers_test.rs::testStringRepresentationIsReturnedWithDescription
+tests/unit/DocBlock/Tags/CoversTest.php	CoversTest::testStringRepresentationIsReturnedWithoutDescription	ported	crates/reflection-docblock/tests/unit/doc_block/tags/covers_test.rs::testStringRepresentationIsReturnedWithoutDescription
+tests/unit/DocBlock/Tags/DeprecatedTest.php	DeprecatedTest::testFactoryMethod	ported	crates/reflection-docblock/tests/unit/doc_block/tags/deprecated_test.rs::testFactoryMethod
+tests/unit/DocBlock/Tags/DeprecatedTest.php	DeprecatedTest::testFactoryMethodCreatesEmptyDeprecatedTag	ported	crates/reflection-docblock/tests/unit/doc_block/tags/deprecated_test.rs::testFactoryMethodCreatesEmptyDeprecatedTag
+tests/unit/DocBlock/Tags/DeprecatedTest.php	DeprecatedTest::testFactoryMethodReturnsNullIfBodyDoesNotMatchRegex	ported	crates/reflection-docblock/tests/unit/doc_block/tags/deprecated_test.rs::testFactoryMethodReturnsNullIfBodyDoesNotMatchRegex
+tests/unit/DocBlock/Tags/DeprecatedTest.php	DeprecatedTest::testHasDescription	ported	crates/reflection-docblock/tests/unit/doc_block/tags/deprecated_test.rs::testHasDescription
+tests/unit/DocBlock/Tags/DeprecatedTest.php	DeprecatedTest::testHasVersionNumber	ported	crates/reflection-docblock/tests/unit/doc_block/tags/deprecated_test.rs::testHasVersionNumber
+tests/unit/DocBlock/Tags/DeprecatedTest.php	DeprecatedTest::testIfCorrectTagNameIsReturned	ported	crates/reflection-docblock/tests/unit/doc_block/tags/deprecated_test.rs::testIfCorrectTagNameIsReturned
+tests/unit/DocBlock/Tags/DeprecatedTest.php	DeprecatedTest::testIfTagCanBeRenderedUsingDefaultFormatter	ported	crates/reflection-docblock/tests/unit/doc_block/tags/deprecated_test.rs::testIfTagCanBeRenderedUsingDefaultFormatter
+tests/unit/DocBlock/Tags/DeprecatedTest.php	DeprecatedTest::testIfTagCanBeRenderedUsingSpecificFormatter	ported	crates/reflection-docblock/tests/unit/doc_block/tags/deprecated_test.rs::testIfTagCanBeRenderedUsingSpecificFormatter
+tests/unit/DocBlock/Tags/DeprecatedTest.php	DeprecatedTest::testStringRepresentationIsReturned	ported	crates/reflection-docblock/tests/unit/doc_block/tags/deprecated_test.rs::testStringRepresentationIsReturned
+tests/unit/DocBlock/Tags/DeprecatedTest.php	DeprecatedTest::testStringRepresentationIsReturnedWithoutDescription	ported	crates/reflection-docblock/tests/unit/doc_block/tags/deprecated_test.rs::testStringRepresentationIsReturnedWithoutDescription
+tests/unit/DocBlock/Tags/ExampleTest.php	ExampleTest::testAllowOmittingLineCount	ported	crates/reflection-docblock/tests/unit/doc_block/tags/example_test.rs::testAllowOmittingLineCount
+tests/unit/DocBlock/Tags/ExampleTest.php	ExampleTest::testExampleWithoutContent	ported	crates/reflection-docblock/tests/unit/doc_block/tags/example_test.rs::testExampleWithoutContent
+tests/unit/DocBlock/Tags/ExampleTest.php	ExampleTest::testFactoryMethod	ported	crates/reflection-docblock/tests/unit/doc_block/tags/example_test.rs::testFactoryMethod
+tests/unit/DocBlock/Tags/ExampleTest.php	ExampleTest::testLengthIsParsed	ported	crates/reflection-docblock/tests/unit/doc_block/tags/example_test.rs::testLengthIsParsed
+tests/unit/DocBlock/Tags/ExampleTest.php	ExampleTest::testStartlineIsParsed	ported	crates/reflection-docblock/tests/unit/doc_block/tags/example_test.rs::testStartlineIsParsed
+tests/unit/DocBlock/Tags/ExampleTest.php	ExampleTest::testStringRepresentationIsReturned	ported	crates/reflection-docblock/tests/unit/doc_block/tags/example_test.rs::testStringRepresentationIsReturned
+tests/unit/DocBlock/Tags/ExampleTest.php	ExampleTest::testStringRepresentationIsReturnedWithoutDescription	ported	crates/reflection-docblock/tests/unit/doc_block/tags/example_test.rs::testStringRepresentationIsReturnedWithoutDescription
+tests/unit/DocBlock/Tags/ExampleTest.php	ExampleTest::testValidatesArguments	ported	crates/reflection-docblock/tests/unit/doc_block/tags/example_test.rs::testValidatesArguments
+tests/unit/DocBlock/Tags/ExampleTest.php	ExampleTest::testWithDescription	ported	crates/reflection-docblock/tests/unit/doc_block/tags/example_test.rs::testWithDescription
+tests/unit/DocBlock/Tags/ExtendsTest.php	ExtendsTest::testExtendsCreatedCorrectly	ported	crates/reflection-docblock/tests/unit/doc_block/tags/extends_test.rs::testExtendsCreatedCorrectly
+tests/unit/DocBlock/Tags/ExtendsTest.php	ExtendsTest::testRendersCorrectly	ported	crates/reflection-docblock/tests/unit/doc_block/tags/extends_test.rs::testRendersCorrectly
+tests/unit/DocBlock/Tags/Factory/AbstractPHPStanFactoryTest.php	AbstractPHPStanFactoryTest::testCreateReturnsInvalidTagWhenNoFactorySupports	ported	crates/reflection-docblock/tests/unit/doc_block/tags/factory/abstract_php_stan_factory_test.rs::testCreateReturnsInvalidTagWhenNoFactorySupports
+tests/unit/DocBlock/Tags/Factory/AbstractPHPStanFactoryTest.php	AbstractPHPStanFactoryTest::testCreateReturnsInvalidTagWithErrorOnFactoryParserException	ported	crates/reflection-docblock/tests/unit/doc_block/tags/factory/abstract_php_stan_factory_test.rs::testCreateReturnsInvalidTagWithErrorOnFactoryParserException
+tests/unit/DocBlock/Tags/Factory/AbstractPHPStanFactoryTest.php	AbstractPHPStanFactoryTest::testCreateReturnsInvalidTagWithErrorOnFactoryRuntimeException	ported	crates/reflection-docblock/tests/unit/doc_block/tags/factory/abstract_php_stan_factory_test.rs::testCreateReturnsInvalidTagWithErrorOnFactoryRuntimeException
+tests/unit/DocBlock/Tags/Factory/AbstractPHPStanFactoryTest.php	AbstractPHPStanFactoryTest::testCreateReturnsTagFromSupportingFactory	ported	crates/reflection-docblock/tests/unit/doc_block/tags/factory/abstract_php_stan_factory_test.rs::testCreateReturnsTagFromSupportingFactory
+tests/unit/DocBlock/Tags/Factory/ExtendsFactoryTest.php	ExtendsFactoryTest::testExtendsIsCreated	ported	crates/reflection-docblock/tests/unit/doc_block/tags/factory/extends_factory_test.rs::testExtendsIsCreated
+tests/unit/DocBlock/Tags/Factory/ImplementsFactoryTest.php	ImplementsFactoryTest::testImplementsIsCreated	ported	crates/reflection-docblock/tests/unit/doc_block/tags/factory/implements_factory_test.rs::testImplementsIsCreated
+tests/unit/DocBlock/Tags/Factory/MethodFactoryTest.php	MethodFactoryTest::testIsCreated	ported	crates/reflection-docblock/tests/unit/doc_block/tags/factory/method_factory_test.rs::testIsCreated
+tests/unit/DocBlock/Tags/Factory/MixinFactoryTest.php	MixinFactoryTest::testMixinIsCreated	ported	crates/reflection-docblock/tests/unit/doc_block/tags/factory/mixin_factory_test.rs::testMixinIsCreated
+tests/unit/DocBlock/Tags/Factory/ParamFactoryTest.php	ParamFactoryTest::testParamIsCreated	ported	crates/reflection-docblock/tests/unit/doc_block/tags/factory/param_factory_test.rs::testParamIsCreated
+tests/unit/DocBlock/Tags/Factory/PropertyFactoryTest.php	PropertyFactoryTest::testParamIsCreated	ported	crates/reflection-docblock/tests/unit/doc_block/tags/factory/property_factory_test.rs::testParamIsCreated
+tests/unit/DocBlock/Tags/Factory/PropertyReadFactoryTest.php	PropertyReadFactoryTest::testParamIsCreated	ported	crates/reflection-docblock/tests/unit/doc_block/tags/factory/property_read_factory_test.rs::testParamIsCreated
+tests/unit/DocBlock/Tags/Factory/PropertyWriteFactoryTest.php	PropertyWriteFactoryTest::testParamIsCreated	ported	crates/reflection-docblock/tests/unit/doc_block/tags/factory/property_write_factory_test.rs::testParamIsCreated
+tests/unit/DocBlock/Tags/Factory/ReturnFactoryTest.php	ReturnFactoryTest::testParamIsCreated	ported	crates/reflection-docblock/tests/unit/doc_block/tags/factory/return_factory_test.rs::testParamIsCreated
+tests/unit/DocBlock/Tags/Factory/TemplateCovariantFactoryTest.php	TemplateCovariantFactoryTest::testTemplateCovariantIsCreated	ported	crates/reflection-docblock/tests/unit/doc_block/tags/factory/template_covariant_factory_test.rs::testTemplateCovariantIsCreated
+tests/unit/DocBlock/Tags/Factory/TemplateFactoryTest.php	TemplateFactoryTest::testTemplateIsCreated	ported	crates/reflection-docblock/tests/unit/doc_block/tags/factory/template_factory_test.rs::testTemplateIsCreated
+tests/unit/DocBlock/Tags/Factory/ThrowsFactoryTest.php	ThrowsFactoryTest::testThrowsIsCreated	ported	crates/reflection-docblock/tests/unit/doc_block/tags/factory/throws_factory_test.rs::testThrowsIsCreated
+tests/unit/DocBlock/Tags/Factory/VarFactoryTest.php	VarFactoryTest::testVarIsCreated	ported	crates/reflection-docblock/tests/unit/doc_block/tags/factory/var_factory_test.rs::testVarIsCreated
+tests/unit/DocBlock/Tags/Formatter/AlignFormatterTest.php	AlignFormatterTest::testFormatterCallsToStringAndReturnsAStandardRepresentation	ported	crates/reflection-docblock/tests/unit/doc_block/tags/formatter/align_formatter_test.rs::testFormatterCallsToStringAndReturnsAStandardRepresentation
+tests/unit/DocBlock/Tags/Formatter/PassthroughFormatterTest.php	PassthroughFormatterTest::testFormatterCallsToStringAndReturnsAStandardRepresentation	ported	crates/reflection-docblock/tests/unit/doc_block/tags/formatter/passthrough_formatter_test.rs::testFormatterCallsToStringAndReturnsAStandardRepresentation
+tests/unit/DocBlock/Tags/Formatter/PassthroughFormatterTest.php	PassthroughFormatterTest::testFormatterToStringWithoutDescription	ported	crates/reflection-docblock/tests/unit/doc_block/tags/formatter/passthrough_formatter_test.rs::testFormatterToStringWithoutDescription
+tests/unit/DocBlock/Tags/GenericTest.php	GenericTest::testFactoryMethod	ported	crates/reflection-docblock/tests/unit/doc_block/tags/generic_test.rs::testFactoryMethod
+tests/unit/DocBlock/Tags/GenericTest.php	GenericTest::testFactoryMethodFailsIfNameContainsIllegalCharacters	ported	crates/reflection-docblock/tests/unit/doc_block/tags/generic_test.rs::testFactoryMethodFailsIfNameContainsIllegalCharacters
+tests/unit/DocBlock/Tags/GenericTest.php	GenericTest::testFactoryMethodFailsIfNameIsNotEmpty	ported	crates/reflection-docblock/tests/unit/doc_block/tags/generic_test.rs::testFactoryMethodFailsIfNameIsNotEmpty
+tests/unit/DocBlock/Tags/GenericTest.php	GenericTest::testHasDescription	ported	crates/reflection-docblock/tests/unit/doc_block/tags/generic_test.rs::testHasDescription
+tests/unit/DocBlock/Tags/GenericTest.php	GenericTest::testIfCorrectTagNameIsReturned	ported	crates/reflection-docblock/tests/unit/doc_block/tags/generic_test.rs::testIfCorrectTagNameIsReturned
+tests/unit/DocBlock/Tags/GenericTest.php	GenericTest::testIfTagCanBeRenderedUsingDefaultFormatter	ported	crates/reflection-docblock/tests/unit/doc_block/tags/generic_test.rs::testIfTagCanBeRenderedUsingDefaultFormatter
+tests/unit/DocBlock/Tags/GenericTest.php	GenericTest::testIfTagCanBeRenderedUsingSpecificFormatter	ported	crates/reflection-docblock/tests/unit/doc_block/tags/generic_test.rs::testIfTagCanBeRenderedUsingSpecificFormatter
+tests/unit/DocBlock/Tags/GenericTest.php	GenericTest::testStringRepresentationIsReturned	ported	crates/reflection-docblock/tests/unit/doc_block/tags/generic_test.rs::testStringRepresentationIsReturned
+tests/unit/DocBlock/Tags/GenericTest.php	GenericTest::testStringRepresentationIsReturnedWithoutDescription	ported	crates/reflection-docblock/tests/unit/doc_block/tags/generic_test.rs::testStringRepresentationIsReturnedWithoutDescription
+tests/unit/DocBlock/Tags/ImplementsTest.php	ImplementsTest::testCreatedCorrectly	ported	crates/reflection-docblock/tests/unit/doc_block/tags/implements_test.rs::testCreatedCorrectly
+tests/unit/DocBlock/Tags/ImplementsTest.php	ImplementsTest::testRendersCorrectly	ported	crates/reflection-docblock/tests/unit/doc_block/tags/implements_test.rs::testRendersCorrectly
+tests/unit/DocBlock/Tags/InvalidTagTest.php	InvalidTagTest::testCreationWithError	ported	crates/reflection-docblock/tests/unit/doc_block/tags/invalid_tag_test.rs::testCreationWithError
+tests/unit/DocBlock/Tags/InvalidTagTest.php	InvalidTagTest::testCreationWithErrorContainingClosure	n/a: a Thrown has no backtrace with closures to flatten	
+tests/unit/DocBlock/Tags/InvalidTagTest.php	InvalidTagTest::testCreationWithErrorContainingResource	n/a: a Thrown has no backtrace with resources to flatten	
+tests/unit/DocBlock/Tags/InvalidTagTest.php	InvalidTagTest::testCreationWithErrorFromEval	ported	crates/reflection-docblock/tests/unit/doc_block/tags/invalid_tag_test.rs::testCreationWithErrorFromEval
+tests/unit/DocBlock/Tags/InvalidTagTest.php	InvalidTagTest::testCreationWithoutError	ported	crates/reflection-docblock/tests/unit/doc_block/tags/invalid_tag_test.rs::testCreationWithoutError
+tests/unit/DocBlock/Tags/LinkTest.php	LinkTest::testFactoryMethod	ported	crates/reflection-docblock/tests/unit/doc_block/tags/link_test.rs::testFactoryMethod
+tests/unit/DocBlock/Tags/LinkTest.php	LinkTest::testFactoryMethodCreatesEmptyLinkTag	ported	crates/reflection-docblock/tests/unit/doc_block/tags/link_test.rs::testFactoryMethodCreatesEmptyLinkTag
+tests/unit/DocBlock/Tags/LinkTest.php	LinkTest::testFactoryMethodWithSpaceBeforeUrl	ported	crates/reflection-docblock/tests/unit/doc_block/tags/link_test.rs::testFactoryMethodWithSpaceBeforeUrl
+tests/unit/DocBlock/Tags/LinkTest.php	LinkTest::testFactoryMethodWithoutSpaceBeforeUrl	ported	crates/reflection-docblock/tests/unit/doc_block/tags/link_test.rs::testFactoryMethodWithoutSpaceBeforeUrl
+tests/unit/DocBlock/Tags/LinkTest.php	LinkTest::testHasDescription	ported	crates/reflection-docblock/tests/unit/doc_block/tags/link_test.rs::testHasDescription
+tests/unit/DocBlock/Tags/LinkTest.php	LinkTest::testHasLinkUrl	ported	crates/reflection-docblock/tests/unit/doc_block/tags/link_test.rs::testHasLinkUrl
+tests/unit/DocBlock/Tags/LinkTest.php	LinkTest::testIfCorrectTagNameIsReturned	ported	crates/reflection-docblock/tests/unit/doc_block/tags/link_test.rs::testIfCorrectTagNameIsReturned
+tests/unit/DocBlock/Tags/LinkTest.php	LinkTest::testIfTagCanBeRenderedUsingDefaultFormatter	ported	crates/reflection-docblock/tests/unit/doc_block/tags/link_test.rs::testIfTagCanBeRenderedUsingDefaultFormatter
+tests/unit/DocBlock/Tags/LinkTest.php	LinkTest::testIfTagCanBeRenderedUsingSpecificFormatter	ported	crates/reflection-docblock/tests/unit/doc_block/tags/link_test.rs::testIfTagCanBeRenderedUsingSpecificFormatter
+tests/unit/DocBlock/Tags/LinkTest.php	LinkTest::testStringRepresentationIsReturned	ported	crates/reflection-docblock/tests/unit/doc_block/tags/link_test.rs::testStringRepresentationIsReturned
+tests/unit/DocBlock/Tags/LinkTest.php	LinkTest::testStringRepresentationIsReturnedWithoutDescription	ported	crates/reflection-docblock/tests/unit/doc_block/tags/link_test.rs::testStringRepresentationIsReturnedWithoutDescription
+tests/unit/DocBlock/Tags/MethodParameterTest.php	MethodParameterTest::testIfTagCanBeRenderedUsingMethodParameterWithDefaultValue	ported	crates/reflection-docblock/tests/unit/doc_block/tags/method_parameter_test.rs::testIfTagCanBeRenderedUsingMethodParameterWithDefaultValue
+tests/unit/DocBlock/Tags/MethodParameterTest.php	MethodParameterTest::testIfTagCanBeRenderedUsingMethodParameterWithNoDefaultValue	ported	crates/reflection-docblock/tests/unit/doc_block/tags/method_parameter_test.rs::testIfTagCanBeRenderedUsingMethodParameterWithNoDefaultValue
+tests/unit/DocBlock/Tags/MethodTest.php	MethodTest::testFactoryMethodThrows	ported	crates/reflection-docblock/tests/unit/doc_block/tags/method_test.rs::testFactoryMethodThrows
+tests/unit/DocBlock/Tags/MethodTest.php	MethodTest::testHasArguments	ported	crates/reflection-docblock/tests/unit/doc_block/tags/method_test.rs::testHasArguments
+tests/unit/DocBlock/Tags/MethodTest.php	MethodTest::testHasDescription	ported	crates/reflection-docblock/tests/unit/doc_block/tags/method_test.rs::testHasDescription
+tests/unit/DocBlock/Tags/MethodTest.php	MethodTest::testHasMethodName	ported	crates/reflection-docblock/tests/unit/doc_block/tags/method_test.rs::testHasMethodName
+tests/unit/DocBlock/Tags/MethodTest.php	MethodTest::testHasReturnType	ported	crates/reflection-docblock/tests/unit/doc_block/tags/method_test.rs::testHasReturnType
+tests/unit/DocBlock/Tags/MethodTest.php	MethodTest::testIfCorrectTagNameIsReturned	ported	crates/reflection-docblock/tests/unit/doc_block/tags/method_test.rs::testIfCorrectTagNameIsReturned
+tests/unit/DocBlock/Tags/MethodTest.php	MethodTest::testIfTagCanBeRenderedUsingDefaultFormatter	ported	crates/reflection-docblock/tests/unit/doc_block/tags/method_test.rs::testIfTagCanBeRenderedUsingDefaultFormatter
+tests/unit/DocBlock/Tags/MethodTest.php	MethodTest::testIfTagCanBeRenderedUsingSpecificFormatter	ported	crates/reflection-docblock/tests/unit/doc_block/tags/method_test.rs::testIfTagCanBeRenderedUsingSpecificFormatter
+tests/unit/DocBlock/Tags/MethodTest.php	MethodTest::testMethodCanBeStatic	ported	crates/reflection-docblock/tests/unit/doc_block/tags/method_test.rs::testMethodCanBeStatic
+tests/unit/DocBlock/Tags/MethodTest.php	MethodTest::testReturnTypeCanBeInferredAsVoid	ported	crates/reflection-docblock/tests/unit/doc_block/tags/method_test.rs::testReturnTypeCanBeInferredAsVoid
+tests/unit/DocBlock/Tags/MethodTest.php	MethodTest::testReturnsReference	ported	crates/reflection-docblock/tests/unit/doc_block/tags/method_test.rs::testReturnsReference
+tests/unit/DocBlock/Tags/MethodTest.php	MethodTest::testStringRepresentationIsReturned	ported	crates/reflection-docblock/tests/unit/doc_block/tags/method_test.rs::testStringRepresentationIsReturned
+tests/unit/DocBlock/Tags/MethodTest.php	MethodTest::testStringRepresentationIsReturnedWithoutDescription	ported	crates/reflection-docblock/tests/unit/doc_block/tags/method_test.rs::testStringRepresentationIsReturnedWithoutDescription
+tests/unit/DocBlock/Tags/ParamTest.php	ParamTest::testHasDescription	ported	crates/reflection-docblock/tests/unit/doc_block/tags/param_test.rs::testHasDescription
+tests/unit/DocBlock/Tags/ParamTest.php	ParamTest::testHasType	ported	crates/reflection-docblock/tests/unit/doc_block/tags/param_test.rs::testHasType
+tests/unit/DocBlock/Tags/ParamTest.php	ParamTest::testHasVariableName	ported	crates/reflection-docblock/tests/unit/doc_block/tags/param_test.rs::testHasVariableName
+tests/unit/DocBlock/Tags/ParamTest.php	ParamTest::testIfCorrectTagNameIsReturned	ported	crates/reflection-docblock/tests/unit/doc_block/tags/param_test.rs::testIfCorrectTagNameIsReturned
+tests/unit/DocBlock/Tags/ParamTest.php	ParamTest::testIfParameterIsVariadic	ported	crates/reflection-docblock/tests/unit/doc_block/tags/param_test.rs::testIfParameterIsVariadic
+tests/unit/DocBlock/Tags/ParamTest.php	ParamTest::testIfTagCanBeRenderedUsingDefaultFormatter	ported	crates/reflection-docblock/tests/unit/doc_block/tags/param_test.rs::testIfTagCanBeRenderedUsingDefaultFormatter
+tests/unit/DocBlock/Tags/ParamTest.php	ParamTest::testIfTagCanBeRenderedUsingSpecificFormatter	ported	crates/reflection-docblock/tests/unit/doc_block/tags/param_test.rs::testIfTagCanBeRenderedUsingSpecificFormatter
+tests/unit/DocBlock/Tags/ParamTest.php	ParamTest::testIsReference	ported	crates/reflection-docblock/tests/unit/doc_block/tags/param_test.rs::testIsReference
+tests/unit/DocBlock/Tags/ParamTest.php	ParamTest::testStringRepresentationIsReturned	ported	crates/reflection-docblock/tests/unit/doc_block/tags/param_test.rs::testStringRepresentationIsReturned
+tests/unit/DocBlock/Tags/PropertyReadTest.php	PropertyReadTest::testHasDescription	ported	crates/reflection-docblock/tests/unit/doc_block/tags/property_read_test.rs::testHasDescription
+tests/unit/DocBlock/Tags/PropertyReadTest.php	PropertyReadTest::testHasType	ported	crates/reflection-docblock/tests/unit/doc_block/tags/property_read_test.rs::testHasType
+tests/unit/DocBlock/Tags/PropertyReadTest.php	PropertyReadTest::testHasVariableName	ported	crates/reflection-docblock/tests/unit/doc_block/tags/property_read_test.rs::testHasVariableName
+tests/unit/DocBlock/Tags/PropertyReadTest.php	PropertyReadTest::testIfCorrectTagNameIsReturned	ported	crates/reflection-docblock/tests/unit/doc_block/tags/property_read_test.rs::testIfCorrectTagNameIsReturned
+tests/unit/DocBlock/Tags/PropertyReadTest.php	PropertyReadTest::testIfTagCanBeRenderedUsingDefaultFormatter	ported	crates/reflection-docblock/tests/unit/doc_block/tags/property_read_test.rs::testIfTagCanBeRenderedUsingDefaultFormatter
+tests/unit/DocBlock/Tags/PropertyReadTest.php	PropertyReadTest::testIfTagCanBeRenderedUsingSpecificFormatter	ported	crates/reflection-docblock/tests/unit/doc_block/tags/property_read_test.rs::testIfTagCanBeRenderedUsingSpecificFormatter
+tests/unit/DocBlock/Tags/PropertyReadTest.php	PropertyReadTest::testStringRepresentationIsReturned	ported	crates/reflection-docblock/tests/unit/doc_block/tags/property_read_test.rs::testStringRepresentationIsReturned
+tests/unit/DocBlock/Tags/PropertyTest.php	PropertyTest::testHasDescription	ported	crates/reflection-docblock/tests/unit/doc_block/tags/property_test.rs::testHasDescription
+tests/unit/DocBlock/Tags/PropertyTest.php	PropertyTest::testHasType	ported	crates/reflection-docblock/tests/unit/doc_block/tags/property_test.rs::testHasType
+tests/unit/DocBlock/Tags/PropertyTest.php	PropertyTest::testHasVariableName	ported	crates/reflection-docblock/tests/unit/doc_block/tags/property_test.rs::testHasVariableName
+tests/unit/DocBlock/Tags/PropertyTest.php	PropertyTest::testIfCorrectTagNameIsReturned	ported	crates/reflection-docblock/tests/unit/doc_block/tags/property_test.rs::testIfCorrectTagNameIsReturned
+tests/unit/DocBlock/Tags/PropertyTest.php	PropertyTest::testIfTagCanBeRenderedUsingDefaultFormatter	ported	crates/reflection-docblock/tests/unit/doc_block/tags/property_test.rs::testIfTagCanBeRenderedUsingDefaultFormatter
+tests/unit/DocBlock/Tags/PropertyTest.php	PropertyTest::testIfTagCanBeRenderedUsingSpecificFormatter	ported	crates/reflection-docblock/tests/unit/doc_block/tags/property_test.rs::testIfTagCanBeRenderedUsingSpecificFormatter
+tests/unit/DocBlock/Tags/PropertyTest.php	PropertyTest::testStringRepresentationIsReturned	ported	crates/reflection-docblock/tests/unit/doc_block/tags/property_test.rs::testStringRepresentationIsReturned
+tests/unit/DocBlock/Tags/PropertyWriteTest.php	PropertyWriteTest::testHasDescription	ported	crates/reflection-docblock/tests/unit/doc_block/tags/property_write_test.rs::testHasDescription
+tests/unit/DocBlock/Tags/PropertyWriteTest.php	PropertyWriteTest::testHasType	ported	crates/reflection-docblock/tests/unit/doc_block/tags/property_write_test.rs::testHasType
+tests/unit/DocBlock/Tags/PropertyWriteTest.php	PropertyWriteTest::testHasVariableName	ported	crates/reflection-docblock/tests/unit/doc_block/tags/property_write_test.rs::testHasVariableName
+tests/unit/DocBlock/Tags/PropertyWriteTest.php	PropertyWriteTest::testIfCorrectTagNameIsReturned	ported	crates/reflection-docblock/tests/unit/doc_block/tags/property_write_test.rs::testIfCorrectTagNameIsReturned
+tests/unit/DocBlock/Tags/PropertyWriteTest.php	PropertyWriteTest::testIfTagCanBeRenderedUsingDefaultFormatter	ported	crates/reflection-docblock/tests/unit/doc_block/tags/property_write_test.rs::testIfTagCanBeRenderedUsingDefaultFormatter
+tests/unit/DocBlock/Tags/PropertyWriteTest.php	PropertyWriteTest::testIfTagCanBeRenderedUsingSpecificFormatter	ported	crates/reflection-docblock/tests/unit/doc_block/tags/property_write_test.rs::testIfTagCanBeRenderedUsingSpecificFormatter
+tests/unit/DocBlock/Tags/PropertyWriteTest.php	PropertyWriteTest::testStringRepresentationIsReturned	ported	crates/reflection-docblock/tests/unit/doc_block/tags/property_write_test.rs::testStringRepresentationIsReturned
+tests/unit/DocBlock/Tags/ReturnTest.php	ReturnTest::testHasDescription	ported	crates/reflection-docblock/tests/unit/doc_block/tags/return_test.rs::testHasDescription
+tests/unit/DocBlock/Tags/ReturnTest.php	ReturnTest::testHasType	ported	crates/reflection-docblock/tests/unit/doc_block/tags/return_test.rs::testHasType
+tests/unit/DocBlock/Tags/ReturnTest.php	ReturnTest::testIfCorrectTagNameIsReturned	ported	crates/reflection-docblock/tests/unit/doc_block/tags/return_test.rs::testIfCorrectTagNameIsReturned
+tests/unit/DocBlock/Tags/ReturnTest.php	ReturnTest::testIfTagCanBeRenderedUsingDefaultFormatter	ported	crates/reflection-docblock/tests/unit/doc_block/tags/return_test.rs::testIfTagCanBeRenderedUsingDefaultFormatter
+tests/unit/DocBlock/Tags/ReturnTest.php	ReturnTest::testIfTagCanBeRenderedUsingSpecificFormatter	ported	crates/reflection-docblock/tests/unit/doc_block/tags/return_test.rs::testIfTagCanBeRenderedUsingSpecificFormatter
+tests/unit/DocBlock/Tags/ReturnTest.php	ReturnTest::testStringRepresentationIsReturned	ported	crates/reflection-docblock/tests/unit/doc_block/tags/return_test.rs::testStringRepresentationIsReturned
+tests/unit/DocBlock/Tags/ReturnTest.php	ReturnTest::testStringRepresentationIsReturnedWithoutDescription	ported	crates/reflection-docblock/tests/unit/doc_block/tags/return_test.rs::testStringRepresentationIsReturnedWithoutDescription
+tests/unit/DocBlock/Tags/SeeTest.php	SeeTest::testFactoryMethod	ported	crates/reflection-docblock/tests/unit/doc_block/tags/see_test.rs::testFactoryMethod
+tests/unit/DocBlock/Tags/SeeTest.php	SeeTest::testFactoryMethodFailsIfBodyIsNotEmpty	ported	crates/reflection-docblock/tests/unit/doc_block/tags/see_test.rs::testFactoryMethodFailsIfBodyIsNotEmpty
+tests/unit/DocBlock/Tags/SeeTest.php	SeeTest::testFactoryMethodFailsIfDescriptionFactoryIsNull	ported	crates/reflection-docblock/tests/unit/doc_block/tags/see_test.rs::testFactoryMethodFailsIfDescriptionFactoryIsNull
+tests/unit/DocBlock/Tags/SeeTest.php	SeeTest::testFactoryMethodFailsIfResolverIsNull	ported	crates/reflection-docblock/tests/unit/doc_block/tags/see_test.rs::testFactoryMethodFailsIfResolverIsNull
+tests/unit/DocBlock/Tags/SeeTest.php	SeeTest::testFactoryMethodWithNonClassFQSEN	ported	crates/reflection-docblock/tests/unit/doc_block/tags/see_test.rs::testFactoryMethodWithNonClassFQSEN
+tests/unit/DocBlock/Tags/SeeTest.php	SeeTest::testFactoryMethodWithUrl	ported	crates/reflection-docblock/tests/unit/doc_block/tags/see_test.rs::testFactoryMethodWithUrl
+tests/unit/DocBlock/Tags/SeeTest.php	SeeTest::testFactoryMethodWithoutUrl	ported	crates/reflection-docblock/tests/unit/doc_block/tags/see_test.rs::testFactoryMethodWithoutUrl
+tests/unit/DocBlock/Tags/SeeTest.php	SeeTest::testHasDescription	ported	crates/reflection-docblock/tests/unit/doc_block/tags/see_test.rs::testHasDescription
+tests/unit/DocBlock/Tags/SeeTest.php	SeeTest::testHasReferenceToFqsen	ported	crates/reflection-docblock/tests/unit/doc_block/tags/see_test.rs::testHasReferenceToFqsen
+tests/unit/DocBlock/Tags/SeeTest.php	SeeTest::testIfCorrectTagNameIsReturned	ported	crates/reflection-docblock/tests/unit/doc_block/tags/see_test.rs::testIfCorrectTagNameIsReturned
+tests/unit/DocBlock/Tags/SeeTest.php	SeeTest::testIfTagCanBeRenderedUsingDefaultFormatter	ported	crates/reflection-docblock/tests/unit/doc_block/tags/see_test.rs::testIfTagCanBeRenderedUsingDefaultFormatter
+tests/unit/DocBlock/Tags/SeeTest.php	SeeTest::testIfTagCanBeRenderedUsingSpecificFormatter	ported	crates/reflection-docblock/tests/unit/doc_block/tags/see_test.rs::testIfTagCanBeRenderedUsingSpecificFormatter
+tests/unit/DocBlock/Tags/SeeTest.php	SeeTest::testStringRepresentationIsReturned	ported	crates/reflection-docblock/tests/unit/doc_block/tags/see_test.rs::testStringRepresentationIsReturned
+tests/unit/DocBlock/Tags/SeeTest.php	SeeTest::testStringRepresentationIsReturnedWithoutDescription	ported	crates/reflection-docblock/tests/unit/doc_block/tags/see_test.rs::testStringRepresentationIsReturnedWithoutDescription
+tests/unit/DocBlock/Tags/SinceTest.php	SinceTest::testFactoryMethod	ported	crates/reflection-docblock/tests/unit/doc_block/tags/since_test.rs::testFactoryMethod
+tests/unit/DocBlock/Tags/SinceTest.php	SinceTest::testFactoryMethodCreatesEmptySinceTag	ported	crates/reflection-docblock/tests/unit/doc_block/tags/since_test.rs::testFactoryMethodCreatesEmptySinceTag
+tests/unit/DocBlock/Tags/SinceTest.php	SinceTest::testFactoryMethodReturnsNullIfBodyDoesNotMatchRegex	ported	crates/reflection-docblock/tests/unit/doc_block/tags/since_test.rs::testFactoryMethodReturnsNullIfBodyDoesNotMatchRegex
+tests/unit/DocBlock/Tags/SinceTest.php	SinceTest::testHasDescription	ported	crates/reflection-docblock/tests/unit/doc_block/tags/since_test.rs::testHasDescription
+tests/unit/DocBlock/Tags/SinceTest.php	SinceTest::testHasVersionNumber	ported	crates/reflection-docblock/tests/unit/doc_block/tags/since_test.rs::testHasVersionNumber
+tests/unit/DocBlock/Tags/SinceTest.php	SinceTest::testIfCorrectTagNameIsReturned	ported	crates/reflection-docblock/tests/unit/doc_block/tags/since_test.rs::testIfCorrectTagNameIsReturned
+tests/unit/DocBlock/Tags/SinceTest.php	SinceTest::testIfTagCanBeRenderedUsingDefaultFormatter	ported	crates/reflection-docblock/tests/unit/doc_block/tags/since_test.rs::testIfTagCanBeRenderedUsingDefaultFormatter
+tests/unit/DocBlock/Tags/SinceTest.php	SinceTest::testIfTagCanBeRenderedUsingSpecificFormatter	ported	crates/reflection-docblock/tests/unit/doc_block/tags/since_test.rs::testIfTagCanBeRenderedUsingSpecificFormatter
+tests/unit/DocBlock/Tags/SinceTest.php	SinceTest::testStringRepresentationIsReturned	ported	crates/reflection-docblock/tests/unit/doc_block/tags/since_test.rs::testStringRepresentationIsReturned
+tests/unit/DocBlock/Tags/SinceTest.php	SinceTest::testStringRepresentationIsReturnedWithoutDescription	ported	crates/reflection-docblock/tests/unit/doc_block/tags/since_test.rs::testStringRepresentationIsReturnedWithoutDescription
+tests/unit/DocBlock/Tags/SourceTest.php	SourceTest::testExceptionIsThrownIfLineCountIsNotIntegerOrNull	n/a: the line count is an Option<i64>; PHP checks a mixed argument	
+tests/unit/DocBlock/Tags/SourceTest.php	SourceTest::testExceptionIsThrownIfStartingLineIsNotInteger	n/a: the starting line is an i64; PHP checks a mixed argument	
+tests/unit/DocBlock/Tags/SourceTest.php	SourceTest::testFactoryMethod	ported	crates/reflection-docblock/tests/unit/doc_block/tags/source_test.rs::testFactoryMethod
+tests/unit/DocBlock/Tags/SourceTest.php	SourceTest::testFactoryMethodFailsIfDescriptionFactoryIsNull	ported	crates/reflection-docblock/tests/unit/doc_block/tags/source_test.rs::testFactoryMethodFailsIfDescriptionFactoryIsNull
+tests/unit/DocBlock/Tags/SourceTest.php	SourceTest::testFactoryMethodFailsIfEmptyBodyIsGiven	ported	crates/reflection-docblock/tests/unit/doc_block/tags/source_test.rs::testFactoryMethodFailsIfEmptyBodyIsGiven
+tests/unit/DocBlock/Tags/SourceTest.php	SourceTest::testHasDescription	ported	crates/reflection-docblock/tests/unit/doc_block/tags/source_test.rs::testHasDescription
+tests/unit/DocBlock/Tags/SourceTest.php	SourceTest::testHasLineCount	ported	crates/reflection-docblock/tests/unit/doc_block/tags/source_test.rs::testHasLineCount
+tests/unit/DocBlock/Tags/SourceTest.php	SourceTest::testHasStartingLine	ported	crates/reflection-docblock/tests/unit/doc_block/tags/source_test.rs::testHasStartingLine
+tests/unit/DocBlock/Tags/SourceTest.php	SourceTest::testIfCorrectTagNameIsReturned	ported	crates/reflection-docblock/tests/unit/doc_block/tags/source_test.rs::testIfCorrectTagNameIsReturned
+tests/unit/DocBlock/Tags/SourceTest.php	SourceTest::testIfTagCanBeRenderedUsingDefaultFormatter	ported	crates/reflection-docblock/tests/unit/doc_block/tags/source_test.rs::testIfTagCanBeRenderedUsingDefaultFormatter
+tests/unit/DocBlock/Tags/SourceTest.php	SourceTest::testIfTagCanBeRenderedUsingSpecificFormatter	ported	crates/reflection-docblock/tests/unit/doc_block/tags/source_test.rs::testIfTagCanBeRenderedUsingSpecificFormatter
+tests/unit/DocBlock/Tags/SourceTest.php	SourceTest::testStringRepresentationIsReturned	ported	crates/reflection-docblock/tests/unit/doc_block/tags/source_test.rs::testStringRepresentationIsReturned
+tests/unit/DocBlock/Tags/SourceTest.php	SourceTest::testStringRepresentationIsReturnedWithoutDescription	ported	crates/reflection-docblock/tests/unit/doc_block/tags/source_test.rs::testStringRepresentationIsReturnedWithoutDescription
+tests/unit/DocBlock/Tags/TemplateExtendsTest.php	TemplateExtendsTest::testExtendsCreatedCorrectly	ported	crates/reflection-docblock/tests/unit/doc_block/tags/template_extends_test.rs::testExtendsCreatedCorrectly
+tests/unit/DocBlock/Tags/TemplateExtendsTest.php	TemplateExtendsTest::testRendersCorrectly	ported	crates/reflection-docblock/tests/unit/doc_block/tags/template_extends_test.rs::testRendersCorrectly
+tests/unit/DocBlock/Tags/TemplateImplementsTest.php	TemplateImplementsTest::testCreatedCorrectly	ported	crates/reflection-docblock/tests/unit/doc_block/tags/template_implements_test.rs::testCreatedCorrectly
+tests/unit/DocBlock/Tags/TemplateImplementsTest.php	TemplateImplementsTest::testRendersCorrectly	ported	crates/reflection-docblock/tests/unit/doc_block/tags/template_implements_test.rs::testRendersCorrectly
+tests/unit/DocBlock/Tags/TemplateTest.php	TemplateTest::testRendersCorrectly	ported	crates/reflection-docblock/tests/unit/doc_block/tags/template_test.rs::testRendersCorrectly
+tests/unit/DocBlock/Tags/TemplateTest.php	TemplateTest::testTemplateCreatedCorrectly	ported	crates/reflection-docblock/tests/unit/doc_block/tags/template_test.rs::testTemplateCreatedCorrectly
+tests/unit/DocBlock/Tags/ThrowsTest.php	ThrowsTest::testHasDescription	ported	crates/reflection-docblock/tests/unit/doc_block/tags/throws_test.rs::testHasDescription
+tests/unit/DocBlock/Tags/ThrowsTest.php	ThrowsTest::testHasType	ported	crates/reflection-docblock/tests/unit/doc_block/tags/throws_test.rs::testHasType
+tests/unit/DocBlock/Tags/ThrowsTest.php	ThrowsTest::testIfCorrectTagNameIsReturned	ported	crates/reflection-docblock/tests/unit/doc_block/tags/throws_test.rs::testIfCorrectTagNameIsReturned
+tests/unit/DocBlock/Tags/ThrowsTest.php	ThrowsTest::testIfTagCanBeRenderedUsingDefaultFormatter	ported	crates/reflection-docblock/tests/unit/doc_block/tags/throws_test.rs::testIfTagCanBeRenderedUsingDefaultFormatter
+tests/unit/DocBlock/Tags/ThrowsTest.php	ThrowsTest::testIfTagCanBeRenderedUsingSpecificFormatter	ported	crates/reflection-docblock/tests/unit/doc_block/tags/throws_test.rs::testIfTagCanBeRenderedUsingSpecificFormatter
+tests/unit/DocBlock/Tags/ThrowsTest.php	ThrowsTest::testStringRepresentationIsReturned	ported	crates/reflection-docblock/tests/unit/doc_block/tags/throws_test.rs::testStringRepresentationIsReturned
+tests/unit/DocBlock/Tags/ThrowsTest.php	ThrowsTest::testStringRepresentationIsReturnedWithoutDescription	ported	crates/reflection-docblock/tests/unit/doc_block/tags/throws_test.rs::testStringRepresentationIsReturnedWithoutDescription
+tests/unit/DocBlock/Tags/UsesTest.php	UsesTest::testFactoryMethod	ported	crates/reflection-docblock/tests/unit/doc_block/tags/uses_test.rs::testFactoryMethod
+tests/unit/DocBlock/Tags/UsesTest.php	UsesTest::testFactoryMethodFailsIfBodyIsNotEmpty	ported	crates/reflection-docblock/tests/unit/doc_block/tags/uses_test.rs::testFactoryMethodFailsIfBodyIsNotEmpty
+tests/unit/DocBlock/Tags/UsesTest.php	UsesTest::testFactoryMethodFailsIfDescriptionFactoryIsNull	ported	crates/reflection-docblock/tests/unit/doc_block/tags/uses_test.rs::testFactoryMethodFailsIfDescriptionFactoryIsNull
+tests/unit/DocBlock/Tags/UsesTest.php	UsesTest::testFactoryMethodFailsIfResolverIsNull	ported	crates/reflection-docblock/tests/unit/doc_block/tags/uses_test.rs::testFactoryMethodFailsIfResolverIsNull
+tests/unit/DocBlock/Tags/UsesTest.php	UsesTest::testFactoryMethodWithSpaceBeforeClass	ported	crates/reflection-docblock/tests/unit/doc_block/tags/uses_test.rs::testFactoryMethodWithSpaceBeforeClass
+tests/unit/DocBlock/Tags/UsesTest.php	UsesTest::testFactoryMethodWithoutSpaceBeforeClass	ported	crates/reflection-docblock/tests/unit/doc_block/tags/uses_test.rs::testFactoryMethodWithoutSpaceBeforeClass
+tests/unit/DocBlock/Tags/UsesTest.php	UsesTest::testHasDescription	ported	crates/reflection-docblock/tests/unit/doc_block/tags/uses_test.rs::testHasDescription
+tests/unit/DocBlock/Tags/UsesTest.php	UsesTest::testHasReferenceToFqsen	ported	crates/reflection-docblock/tests/unit/doc_block/tags/uses_test.rs::testHasReferenceToFqsen
+tests/unit/DocBlock/Tags/UsesTest.php	UsesTest::testIfCorrectTagNameIsReturned	ported	crates/reflection-docblock/tests/unit/doc_block/tags/uses_test.rs::testIfCorrectTagNameIsReturned
+tests/unit/DocBlock/Tags/UsesTest.php	UsesTest::testIfTagCanBeRenderedUsingDefaultFormatter	ported	crates/reflection-docblock/tests/unit/doc_block/tags/uses_test.rs::testIfTagCanBeRenderedUsingDefaultFormatter
+tests/unit/DocBlock/Tags/UsesTest.php	UsesTest::testIfTagCanBeRenderedUsingSpecificFormatter	ported	crates/reflection-docblock/tests/unit/doc_block/tags/uses_test.rs::testIfTagCanBeRenderedUsingSpecificFormatter
+tests/unit/DocBlock/Tags/UsesTest.php	UsesTest::testStringRepresentationIsReturned	ported	crates/reflection-docblock/tests/unit/doc_block/tags/uses_test.rs::testStringRepresentationIsReturned
+tests/unit/DocBlock/Tags/UsesTest.php	UsesTest::testStringRepresentationIsReturnedWithoutDescription	ported	crates/reflection-docblock/tests/unit/doc_block/tags/uses_test.rs::testStringRepresentationIsReturnedWithoutDescription
+tests/unit/DocBlock/Tags/VarTest.php	VarTest::testHasDescription	ported	crates/reflection-docblock/tests/unit/doc_block/tags/var_test.rs::testHasDescription
+tests/unit/DocBlock/Tags/VarTest.php	VarTest::testHasType	ported	crates/reflection-docblock/tests/unit/doc_block/tags/var_test.rs::testHasType
+tests/unit/DocBlock/Tags/VarTest.php	VarTest::testHasVariableName	ported	crates/reflection-docblock/tests/unit/doc_block/tags/var_test.rs::testHasVariableName
+tests/unit/DocBlock/Tags/VarTest.php	VarTest::testIfCorrectTagNameIsReturned	ported	crates/reflection-docblock/tests/unit/doc_block/tags/var_test.rs::testIfCorrectTagNameIsReturned
+tests/unit/DocBlock/Tags/VarTest.php	VarTest::testIfTagCanBeRenderedUsingDefaultFormatter	ported	crates/reflection-docblock/tests/unit/doc_block/tags/var_test.rs::testIfTagCanBeRenderedUsingDefaultFormatter
+tests/unit/DocBlock/Tags/VarTest.php	VarTest::testIfTagCanBeRenderedUsingSpecificFormatter	ported	crates/reflection-docblock/tests/unit/doc_block/tags/var_test.rs::testIfTagCanBeRenderedUsingSpecificFormatter
+tests/unit/DocBlock/Tags/VarTest.php	VarTest::testIfVariableNameIsOmittedIfEmpty	ported	crates/reflection-docblock/tests/unit/doc_block/tags/var_test.rs::testIfVariableNameIsOmittedIfEmpty
+tests/unit/DocBlock/Tags/VarTest.php	VarTest::testStringRepresentationIsReturned	ported	crates/reflection-docblock/tests/unit/doc_block/tags/var_test.rs::testStringRepresentationIsReturned
+tests/unit/DocBlock/Tags/VarTest.php	VarTest::testStringRepresentationIsReturnedWithoutDescription	ported	crates/reflection-docblock/tests/unit/doc_block/tags/var_test.rs::testStringRepresentationIsReturnedWithoutDescription
+tests/unit/DocBlock/Tags/VersionTest.php	VersionTest::testFactoryMethod	ported	crates/reflection-docblock/tests/unit/doc_block/tags/version_test.rs::testFactoryMethod
+tests/unit/DocBlock/Tags/VersionTest.php	VersionTest::testFactoryMethodCreatesEmptyVersionTag	ported	crates/reflection-docblock/tests/unit/doc_block/tags/version_test.rs::testFactoryMethodCreatesEmptyVersionTag
+tests/unit/DocBlock/Tags/VersionTest.php	VersionTest::testFactoryMethodReturnsNullIfBodyDoesNotMatchRegex	ported	crates/reflection-docblock/tests/unit/doc_block/tags/version_test.rs::testFactoryMethodReturnsNullIfBodyDoesNotMatchRegex
+tests/unit/DocBlock/Tags/VersionTest.php	VersionTest::testHasDescription	ported	crates/reflection-docblock/tests/unit/doc_block/tags/version_test.rs::testHasDescription
+tests/unit/DocBlock/Tags/VersionTest.php	VersionTest::testHasVersionNumber	ported	crates/reflection-docblock/tests/unit/doc_block/tags/version_test.rs::testHasVersionNumber
+tests/unit/DocBlock/Tags/VersionTest.php	VersionTest::testIfCorrectTagNameIsReturned	ported	crates/reflection-docblock/tests/unit/doc_block/tags/version_test.rs::testIfCorrectTagNameIsReturned
+tests/unit/DocBlock/Tags/VersionTest.php	VersionTest::testIfTagCanBeRenderedUsingDefaultFormatter	ported	crates/reflection-docblock/tests/unit/doc_block/tags/version_test.rs::testIfTagCanBeRenderedUsingDefaultFormatter
+tests/unit/DocBlock/Tags/VersionTest.php	VersionTest::testIfTagCanBeRenderedUsingSpecificFormatter	ported	crates/reflection-docblock/tests/unit/doc_block/tags/version_test.rs::testIfTagCanBeRenderedUsingSpecificFormatter
+tests/unit/DocBlock/Tags/VersionTest.php	VersionTest::testStringRepresentationIsReturned	ported	crates/reflection-docblock/tests/unit/doc_block/tags/version_test.rs::testStringRepresentationIsReturned
+tests/unit/DocBlock/Tags/VersionTest.php	VersionTest::testStringRepresentationIsReturnedWithoutDescription	ported	crates/reflection-docblock/tests/unit/doc_block/tags/version_test.rs::testStringRepresentationIsReturnedWithoutDescription
+tests/unit/DocBlockFactoryTest.php	DocBlockFactoryTest::testCreateDocBlockFromReflection	ported	crates/reflection-docblock/tests/unit/doc_block_factory_test.rs::testCreateDocBlockFromReflection
+tests/unit/DocBlockFactoryTest.php	DocBlockFactoryTest::testCreateDocBlockFromStringWithDocComment	ported	crates/reflection-docblock/tests/unit/doc_block_factory_test.rs::testCreateDocBlockFromStringWithDocComment
+tests/unit/DocBlockFactoryTest.php	DocBlockFactoryTest::testCreateDocBlockFromStringWithoutDocComment	ported	crates/reflection-docblock/tests/unit/doc_block_factory_test.rs::testCreateDocBlockFromStringWithoutDocComment
+tests/unit/DocBlockFactoryTest.php	DocBlockFactoryTest::testCreateFactoryUsingFactoryMethod	ported	crates/reflection-docblock/tests/unit/doc_block_factory_test.rs::testCreateFactoryUsingFactoryMethod
+tests/unit/DocBlockFactoryTest.php	DocBlockFactoryTest::testDescriptionsRetainFormatting	ported	crates/reflection-docblock/tests/unit/doc_block_factory_test.rs::testDescriptionsRetainFormatting
+tests/unit/DocBlockFactoryTest.php	DocBlockFactoryTest::testSummaryAndDescriptionAreSeparated	ported	crates/reflection-docblock/tests/unit/doc_block_factory_test.rs::testSummaryAndDescriptionAreSeparated
+tests/unit/DocBlockFactoryTest.php	DocBlockFactoryTest::testTagsAreInterpretedUsingFactory	ported	crates/reflection-docblock/tests/unit/doc_block_factory_test.rs::testTagsAreInterpretedUsingFactory
+tests/unit/DocBlockFactoryTest.php	DocBlockFactoryTest::testTagsWithContextNamespace	ported	crates/reflection-docblock/tests/unit/doc_block_factory_test.rs::testTagsWithContextNamespace
+tests/unit/DocBlockTest.php	DocBlockTest::testCheckIfThereAreTagsWithAGivenName	ported	crates/reflection-docblock/tests/unit/doc_block_test.rs::testCheckIfThereAreTagsWithAGivenName
+tests/unit/DocBlockTest.php	DocBlockTest::testDocBlockAllowsOnlyTags	n/a: the tags are a Vec<Box<dyn Tag>>; PHP checks an array of mixed	
+tests/unit/DocBlockTest.php	DocBlockTest::testDocBlockCanHaveADescription	ported	crates/reflection-docblock/tests/unit/doc_block_test.rs::testDocBlockCanHaveADescription
+tests/unit/DocBlockTest.php	DocBlockTest::testDocBlockCanHaveASummary	ported	crates/reflection-docblock/tests/unit/doc_block_test.rs::testDocBlockCanHaveASummary
+tests/unit/DocBlockTest.php	DocBlockTest::testDocBlockCanHaveEllipsisInSummary	ported	crates/reflection-docblock/tests/unit/doc_block_test.rs::testDocBlockCanHaveEllipsisInSummary
+tests/unit/DocBlockTest.php	DocBlockTest::testDocBlockCanHaveTags	ported	crates/reflection-docblock/tests/unit/doc_block_test.rs::testDocBlockCanHaveTags
+tests/unit/DocBlockTest.php	DocBlockTest::testDocBlockIsNotATemplateByDefault	ported	crates/reflection-docblock/tests/unit/doc_block_test.rs::testDocBlockIsNotATemplateByDefault
+tests/unit/DocBlockTest.php	DocBlockTest::testDocBlockKnowsAtWhichLineItIs	ported	crates/reflection-docblock/tests/unit/doc_block_test.rs::testDocBlockKnowsAtWhichLineItIs
+tests/unit/DocBlockTest.php	DocBlockTest::testDocBlockKnowsIfItIsTheEndOfADocBlockTemplate	ported	crates/reflection-docblock/tests/unit/doc_block_test.rs::testDocBlockKnowsIfItIsTheEndOfADocBlockTemplate
+tests/unit/DocBlockTest.php	DocBlockTest::testDocBlockKnowsIfItIsTheStartOfADocBlockTemplate	ported	crates/reflection-docblock/tests/unit/doc_block_test.rs::testDocBlockKnowsIfItIsTheStartOfADocBlockTemplate
+tests/unit/DocBlockTest.php	DocBlockTest::testDocBlockKnowsInWhichNamespaceItIsAndWhichAliasesThereAre	ported	crates/reflection-docblock/tests/unit/doc_block_test.rs::testDocBlockKnowsInWhichNamespaceItIsAndWhichAliasesThereAre
+tests/unit/DocBlockTest.php	DocBlockTest::testFindTagsInDocBlockByName	ported	crates/reflection-docblock/tests/unit/doc_block_test.rs::testFindTagsInDocBlockByName
+tests/unit/DocBlockTest.php	DocBlockTest::testFindTagsWithTypeInDocBlockByName	ported	crates/reflection-docblock/tests/unit/doc_block_test.rs::testFindTagsWithTypeInDocBlockByName
+tests/unit/DocBlockTest.php	DocBlockTest::testRemoveTag	ported	crates/reflection-docblock/tests/unit/doc_block_test.rs::testRemoveTag
+tests/unit/Exception/PcreExceptionTest.php	PcreExceptionTest::testErrorConversion	ported	crates/reflection-docblock/tests/unit/exception/pcre_exception_test.rs::testErrorConversion
+tests/unit/PregSplitTest.php	PregSplitTest::testPregSplitThrowsOnError	n/a: Utils::preg_split() takes a compiled Pcre; an invalid pattern fails at Pcre::new()	
+tests/unit/PregSplitTest.php	PregSplitTest::testSimplePregSplit	ported	crates/reflection-docblock/tests/unit/preg_split_test.rs::testSimplePregSplit
