@@ -1,0 +1,7 @@
+# phpdocumentor/reflection-common at ee15a5a2022c8383906b225055e9496a6a5e6e3b: upstream file	classes	code lines	status	rust files
+src/Element.php	Element	7	ported	crates/reflection-common/src/element.rs
+src/File.php	File	8	ported	crates/reflection-common/src/file.rs
+src/Fqsen.php	Fqsen	45	ported	crates/reflection-common/src/fqsen.rs
+src/Location.php	Location	20	ported	crates/reflection-common/src/location.rs
+src/Project.php	Project	6	ported	crates/reflection-common/src/project.rs
+src/ProjectFactory.php	ProjectFactory	6	ported	crates/reflection-common/src/project_factory.rs

@@ -1,0 +1,4 @@
+# phpdocumentor/reflection-common at ee15a5a2022c8383906b225055e9496a6a5e6e3b: upstream test	method	status	rust test
+tests/unit/FqsenTest.php	FqsenTest::testInValidFormats	ported	crates/reflection-common/tests/fqsen_test.rs::testInValidFormats
+tests/unit/FqsenTest.php	FqsenTest::testToString	ported	crates/reflection-common/tests/fqsen_test.rs::testToString
+tests/unit/FqsenTest.php	FqsenTest::testValidFormats	ported	crates/reflection-common/tests/fqsen_test.rs::testValidFormats

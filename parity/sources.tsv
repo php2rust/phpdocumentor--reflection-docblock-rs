@@ -1,0 +1,8 @@
+# rust file	package	upstream path	reference
+crates/reflection-common/src/element.rs	phpdocumentor/reflection-common	src/Element.php	ee15a5a2022c8383906b225055e9496a6a5e6e3b
+crates/reflection-common/src/file.rs	phpdocumentor/reflection-common	src/File.php	ee15a5a2022c8383906b225055e9496a6a5e6e3b
+crates/reflection-common/src/fqsen.rs	phpdocumentor/reflection-common	src/Fqsen.php	ee15a5a2022c8383906b225055e9496a6a5e6e3b
+crates/reflection-common/src/location.rs	phpdocumentor/reflection-common	src/Location.php	ee15a5a2022c8383906b225055e9496a6a5e6e3b
+crates/reflection-common/src/project.rs	phpdocumentor/reflection-common	src/Project.php	ee15a5a2022c8383906b225055e9496a6a5e6e3b
+crates/reflection-common/src/project_factory.rs	phpdocumentor/reflection-common	src/ProjectFactory.php	ee15a5a2022c8383906b225055e9496a6a5e6e3b
+crates/reflection-common/tests/fqsen_test.rs	phpdocumentor/reflection-common	tests/unit/FqsenTest.php	ee15a5a2022c8383906b225055e9496a6a5e6e3b

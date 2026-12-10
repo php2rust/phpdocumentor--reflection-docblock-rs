@@ -1,0 +1,9 @@
+# Upstream packages, checked out at upstream/<package> by
+# scripts/fetch-upstream.sh. The pins are the latest releases when the
+# port started (December 10, 2026); symfony/property-info 8.1 accepts
+# reflection-docblock ^5.2|^6.0, and 6.0 needs type-resolver ^2.0 and
+# reflection-common ^2.2.
+# package	version	reference	repository
+phpdocumentor/reflection-common	2.2.1	ee15a5a2022c8383906b225055e9496a6a5e6e3b	https://github.com/phpDocumentor/ReflectionCommon.git
+phpdocumentor/type-resolver	2.1.0	dbe2133bb23e2e33a6834f4ed417f24a1b167769	https://github.com/phpDocumentor/TypeResolver.git
+phpdocumentor/reflection-docblock	6.0.3	7bae67520aa9f5ecc506d646810bd40d9da54582	https://github.com/phpDocumentor/ReflectionDocBlock.git

@@ -1,0 +1,12 @@
+# phpdocumentor-reflection-common
+
+A Rust port of [phpdocumentor/reflection-common](https://github.com/phpDocumentor/ReflectionCommon)
+2.2.1 (`parity/packages.tsv`). Library name: `reflection_common`.
+
+## Contract
+
+| Upstream | Rust | Evidence |
+| --- | --- | --- |
+| `Fqsen` | `Fqsen` | FqsenTest (3). `new()` returns the `InvalidArgumentException` as a `Thrown`; `__toString()` is `Display`. |
+| `Location` | `Location` | `new(line, 0)` is PHP's default column. |
+| `Element`, `File`, `Project`, `ProjectFactory` | traits of the same names | Interfaces only. |
