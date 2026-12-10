@@ -1,0 +1,28 @@
+[package]
+name = "phpdocumentor-type-resolver"
+version = "0.1.0"
+edition = "2024"
+license = "MIT"
+publish = false
+description = "Port of phpdocumentor/type-resolver"
+# The integration tests build as one binary (tests/main.rs).
+autotests = false
+
+[lib]
+name = "type_resolver"
+
+[[test]]
+name = "integration"
+path = "tests/main.rs"
+
+[dependencies]
+php-pcre = { workspace = true }
+php-value = { workspace = true }
+phpdocumentor-reflection-common = { workspace = true }
+phpstan-phpdoc-parser = { workspace = true }
+
+[dev-dependencies]
+rstest = { workspace = true }
+
+[lints]
+workspace = true

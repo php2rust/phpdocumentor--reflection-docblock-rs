@@ -1,180 +1,180 @@
 # phpdocumentor/type-resolver at dbe2133bb23e2e33a6834f4ed417f24a1b167769: upstream test	method	status	rust test
-tests/unit/CollectionResolverTest.php	CollectionResolverTest::testBadCollectionClass	pending	
-tests/unit/CollectionResolverTest.php	CollectionResolverTest::testGoodArrayCollectionKey	pending	
-tests/unit/CollectionResolverTest.php	CollectionResolverTest::testMissingEndCollection	pending	
-tests/unit/CollectionResolverTest.php	CollectionResolverTest::testMissingStartCollection	pending	
-tests/unit/CollectionResolverTest.php	CollectionResolverTest::testResolvingArrayCollection	pending	
-tests/unit/CollectionResolverTest.php	CollectionResolverTest::testResolvingArrayCollectionWithKey	pending	
-tests/unit/CollectionResolverTest.php	CollectionResolverTest::testResolvingArrayCollectionWithKeyAndWhitespace	pending	
-tests/unit/CollectionResolverTest.php	CollectionResolverTest::testResolvingCollection	pending	
-tests/unit/CollectionResolverTest.php	CollectionResolverTest::testResolvingCollectionAsArray	pending	
-tests/unit/CollectionResolverTest.php	CollectionResolverTest::testResolvingCollectionOfCollection	pending	
-tests/unit/CollectionResolverTest.php	CollectionResolverTest::testResolvingCollectionWithKeyType	pending	
-tests/unit/CollectionResolverTest.php	CollectionResolverTest::testResolvingList	pending	
-tests/unit/CollectionResolverTest.php	CollectionResolverTest::testResolvingNonEmptyList	pending	
-tests/unit/CollectionResolverTest.php	CollectionResolverTest::testResolvingNullableArray	pending	
-tests/unit/FqsenResolverTest.php	FqsenResolverTest::testResolveFqsen	pending	
-tests/unit/FqsenResolverTest.php	FqsenResolverTest::testResolveFqsenWithEmoji	pending	
-tests/unit/FqsenResolverTest.php	FqsenResolverTest::testResolveFromAlias	pending	
-tests/unit/FqsenResolverTest.php	FqsenResolverTest::testResolveFromPartialAlias	pending	
-tests/unit/FqsenResolverTest.php	FqsenResolverTest::testResolveThrowsExceptionWhenGarbageInputIsPassed	pending	
-tests/unit/FqsenResolverTest.php	FqsenResolverTest::testResolveWithoutContext	pending	
-tests/unit/IntegerRangeResolverTest.php	IntegerRangeResolverTest::testResolvingIntRange	pending	
-tests/unit/IntegerRangeResolverTest.php	IntegerRangeResolverTest::testResolvingIntRangeErrorMisingComma	pending	
-tests/unit/IntegerRangeResolverTest.php	IntegerRangeResolverTest::testResolvingIntRangeErrorMisingMinValue	pending	
-tests/unit/IntegerRangeResolverTest.php	IntegerRangeResolverTest::testResolvingIntRangeErrorMissingEnd	pending	
-tests/unit/IntegerRangeResolverTest.php	IntegerRangeResolverTest::testResolvingIntRangeErrorMissingMaxValue	pending	
-tests/unit/IntegerRangeResolverTest.php	IntegerRangeResolverTest::testResolvingIntRangeWithKeywords	pending	
-tests/unit/NumericResolverTest.php	NumericResolverTest::testResolvingIntRange	pending	
-tests/unit/PseudoTypes/ArrayKeyTest.php	ArrayKeyTest::testArrayKeyCanBeIterated	pending	
-tests/unit/PseudoTypes/ArrayKeyTest.php	ArrayKeyTest::testCreate	pending	
-tests/unit/PseudoTypes/ArrayKeyTest.php	ArrayKeyTest::testToString	pending	
-tests/unit/PseudoTypes/ArrayShapeItemTest.php	ArrayShapeItemTest::testCreate	pending	
-tests/unit/PseudoTypes/ArrayShapeTest.php	ArrayShapeTest::testCreate	pending	
-tests/unit/PseudoTypes/ArrayShapeTest.php	ArrayShapeTest::testToString	pending	
-tests/unit/PseudoTypes/CallableArrayTest.php	CallableArrayTest::testCreate	pending	
-tests/unit/PseudoTypes/CallableArrayTest.php	CallableArrayTest::testToString	pending	
-tests/unit/PseudoTypes/CallableStringTest.php	CallableStringTest::testCreate	pending	
-tests/unit/PseudoTypes/CallableStringTest.php	CallableStringTest::testToString	pending	
-tests/unit/PseudoTypes/ClassStringTest.php	ClassStringTest::testCreate	pending	
-tests/unit/PseudoTypes/ClassStringTest.php	ClassStringTest::testToString	pending	
-tests/unit/PseudoTypes/ClosedResourceTest.php	ClosedResourceTest::testCreate	pending	
-tests/unit/PseudoTypes/ClosedResourceTest.php	ClosedResourceTest::testToString	pending	
-tests/unit/PseudoTypes/ConditionalForParameterTest.php	ConditionalForParameterTest::testCreate	pending	
-tests/unit/PseudoTypes/ConditionalForParameterTest.php	ConditionalForParameterTest::testToString	pending	
-tests/unit/PseudoTypes/ConditionalTest.php	ConditionalTest::testCreate	pending	
-tests/unit/PseudoTypes/ConditionalTest.php	ConditionalTest::testToString	pending	
-tests/unit/PseudoTypes/ConstExpressionTest.php	ConstExpressionTest::testCreate	pending	
-tests/unit/PseudoTypes/DecimalIntStringTest.php	DecimalIntStringTest::testCreate	pending	
-tests/unit/PseudoTypes/DecimalIntStringTest.php	DecimalIntStringTest::testToString	pending	
-tests/unit/PseudoTypes/EnumStringTest.php	EnumStringTest::testCreate	pending	
-tests/unit/PseudoTypes/EnumStringTest.php	EnumStringTest::testToString	pending	
-tests/unit/PseudoTypes/FalseTest.php	FalseTest::testExposesUnderlyingType	pending	
-tests/unit/PseudoTypes/FalseTest.php	FalseTest::testFalseStringifyCorrectly	pending	
-tests/unit/PseudoTypes/FloatValueTest.php	FloatValueTest::testCreate	pending	
-tests/unit/PseudoTypes/FloatValueTest.php	FloatValueTest::testToString	pending	
-tests/unit/PseudoTypes/GenericTest.php	GenericTest::testCreate	pending	
-tests/unit/PseudoTypes/GenericTest.php	GenericTest::testToString	pending	
-tests/unit/PseudoTypes/HtmlEscapedStringTest.php	HtmlEscapedStringTest::testCreate	pending	
-tests/unit/PseudoTypes/HtmlEscapedStringTest.php	HtmlEscapedStringTest::testToString	pending	
-tests/unit/PseudoTypes/IntMaskOfTest.php	IntMaskOfTest::testCreate	pending	
-tests/unit/PseudoTypes/IntMaskOfTest.php	IntMaskOfTest::testToString	pending	
-tests/unit/PseudoTypes/IntMaskTest.php	IntMaskTest::testCreate	pending	
-tests/unit/PseudoTypes/IntMaskTest.php	IntMaskTest::testToString	pending	
-tests/unit/PseudoTypes/IntegerRangeTest.php	IntegerRangeTest::testCreate	pending	
-tests/unit/PseudoTypes/IntegerRangeTest.php	IntegerRangeTest::testToString	pending	
-tests/unit/PseudoTypes/IntegerValueTest.php	IntegerValueTest::testCreate	pending	
-tests/unit/PseudoTypes/IntegerValueTest.php	IntegerValueTest::testToString	pending	
-tests/unit/PseudoTypes/InterfaceStringTest.php	InterfaceStringTest::testCreate	pending	
-tests/unit/PseudoTypes/InterfaceStringTest.php	InterfaceStringTest::testToString	pending	
-tests/unit/PseudoTypes/KeyOfTest.php	KeyOfTest::testCreate	pending	
-tests/unit/PseudoTypes/KeyOfTest.php	KeyOfTest::testToString	pending	
-tests/unit/PseudoTypes/ListShapeTest.php	ListShapeTest::testToString	pending	
-tests/unit/PseudoTypes/ListTest.php	ListTest::testCreateWithoutParams	pending	
-tests/unit/PseudoTypes/ListTest.php	ListTest::testToString	pending	
-tests/unit/PseudoTypes/LiteralStringTest.php	LiteralStringTest::testCreate	pending	
-tests/unit/PseudoTypes/LiteralStringTest.php	LiteralStringTest::testToString	pending	
-tests/unit/PseudoTypes/LowercaseStringTest.php	LowercaseStringTest::testCreate	pending	
-tests/unit/PseudoTypes/LowercaseStringTest.php	LowercaseStringTest::testToString	pending	
-tests/unit/PseudoTypes/NegativeIntegerTest.php	NegativeIntegerTest::testCreate	pending	
-tests/unit/PseudoTypes/NegativeIntegerTest.php	NegativeIntegerTest::testToString	pending	
-tests/unit/PseudoTypes/NeverReturnTest.php	NeverReturnTest::testCreate	pending	
-tests/unit/PseudoTypes/NeverReturnTest.php	NeverReturnTest::testToString	pending	
-tests/unit/PseudoTypes/NeverReturnsTest.php	NeverReturnsTest::testCreate	pending	
-tests/unit/PseudoTypes/NeverReturnsTest.php	NeverReturnsTest::testToString	pending	
-tests/unit/PseudoTypes/NoReturnTest.php	NoReturnTest::testCreate	pending	
-tests/unit/PseudoTypes/NoReturnTest.php	NoReturnTest::testToString	pending	
-tests/unit/PseudoTypes/NonDecimalIntStringTest.php	NonDecimalIntStringTest::testCreate	pending	
-tests/unit/PseudoTypes/NonDecimalIntStringTest.php	NonDecimalIntStringTest::testToString	pending	
-tests/unit/PseudoTypes/NonEmptyArrayTest.php	NonEmptyArrayTest::testCreateWithoutParams	pending	
-tests/unit/PseudoTypes/NonEmptyArrayTest.php	NonEmptyArrayTest::testToString	pending	
-tests/unit/PseudoTypes/NonEmptyListTest.php	NonEmptyListTest::testCreateWithoutParams	pending	
-tests/unit/PseudoTypes/NonEmptyListTest.php	NonEmptyListTest::testToString	pending	
-tests/unit/PseudoTypes/NonEmptyLowercaseStringTest.php	NonEmptyLowercaseStringTest::testCreate	pending	
-tests/unit/PseudoTypes/NonEmptyLowercaseStringTest.php	NonEmptyLowercaseStringTest::testToString	pending	
-tests/unit/PseudoTypes/NonEmptyStringTest.php	NonEmptyStringTest::testCreate	pending	
-tests/unit/PseudoTypes/NonEmptyStringTest.php	NonEmptyStringTest::testToString	pending	
-tests/unit/PseudoTypes/NonFalsyStringTest.php	NonFalsyStringTest::testCreate	pending	
-tests/unit/PseudoTypes/NonFalsyStringTest.php	NonFalsyStringTest::testToString	pending	
-tests/unit/PseudoTypes/NonNegativeIntegerTest.php	NonNegativeIntegerTest::testCreate	pending	
-tests/unit/PseudoTypes/NonNegativeIntegerTest.php	NonNegativeIntegerTest::testToString	pending	
-tests/unit/PseudoTypes/NonPositiveIntegerTest.php	NonPositiveIntegerTest::testCreate	pending	
-tests/unit/PseudoTypes/NonPositiveIntegerTest.php	NonPositiveIntegerTest::testToString	pending	
-tests/unit/PseudoTypes/NonZeroIntegerTest.php	NonZeroIntegerTest::testCreate	pending	
-tests/unit/PseudoTypes/NonZeroIntegerTest.php	NonZeroIntegerTest::testToString	pending	
-tests/unit/PseudoTypes/NumericStringTest.php	NumericStringTest::testCreate	pending	
-tests/unit/PseudoTypes/NumericStringTest.php	NumericStringTest::testToString	pending	
-tests/unit/PseudoTypes/ObjectShapeTest.php	ObjectShapeTest::testCreate	pending	
-tests/unit/PseudoTypes/ObjectShapeTest.php	ObjectShapeTest::testToString	pending	
-tests/unit/PseudoTypes/OffsetAccessTest.php	OffsetAccessTest::testCreate	pending	
-tests/unit/PseudoTypes/OffsetAccessTest.php	OffsetAccessTest::testToString	pending	
-tests/unit/PseudoTypes/OpenResourceTest.php	OpenResourceTest::testCreate	pending	
-tests/unit/PseudoTypes/OpenResourceTest.php	OpenResourceTest::testToString	pending	
-tests/unit/PseudoTypes/PositiveIntegerTest.php	PositiveIntegerTest::testCreate	pending	
-tests/unit/PseudoTypes/PositiveIntegerTest.php	PositiveIntegerTest::testToString	pending	
-tests/unit/PseudoTypes/PrivatePropertiesOfTest.php	PrivatePropertiesOfTest::testToString	pending	
-tests/unit/PseudoTypes/PropertiesOfTest.php	PropertiesOfTest::testCreate	pending	
-tests/unit/PseudoTypes/PropertiesOfTest.php	PropertiesOfTest::testToString	pending	
-tests/unit/PseudoTypes/ProtectedPropertiesOfTest.php	ProtectedPropertiesOfTest::testToString	pending	
-tests/unit/PseudoTypes/PublicPropertiesOfTest.php	PublicPropertiesOfTest::testToString	pending	
-tests/unit/PseudoTypes/ScalarTest.php	ScalarTest::testCreate	pending	
-tests/unit/PseudoTypes/ScalarTest.php	ScalarTest::testToString	pending	
-tests/unit/PseudoTypes/StringValueTest.php	StringValueTest::testCreate	pending	
-tests/unit/PseudoTypes/StringValueTest.php	StringValueTest::testToString	pending	
-tests/unit/PseudoTypes/TraitStringTest.php	TraitStringTest::testCreate	pending	
-tests/unit/PseudoTypes/TraitStringTest.php	TraitStringTest::testToString	pending	
-tests/unit/PseudoTypes/TrueTest.php	TrueTest::testExposesUnderlyingType	pending	
-tests/unit/PseudoTypes/TrueTest.php	TrueTest::testTrueStringifyCorrectly	pending	
-tests/unit/PseudoTypes/TruthyStringTest.php	TruthyStringTest::testCreate	pending	
-tests/unit/PseudoTypes/TruthyStringTest.php	TruthyStringTest::testToString	pending	
-tests/unit/PseudoTypes/ValueOfTest.php	ValueOfTest::testCreate	pending	
-tests/unit/PseudoTypes/ValueOfTest.php	ValueOfTest::testToString	pending	
-tests/unit/TypeResolverTest.php	TypeResolverTest::testAddingAKeyword	pending	
-tests/unit/TypeResolverTest.php	TypeResolverTest::testAddingAKeywordFailsIfTypeClassDoesNotExist	pending	
-tests/unit/TypeResolverTest.php	TypeResolverTest::testAddingAKeywordFailsIfTypeClassDoesNotImplementTypeInterface	pending	
-tests/unit/TypeResolverTest.php	TypeResolverTest::testArrayKeyValueSpecification	pending	
-tests/unit/TypeResolverTest.php	TypeResolverTest::testCreateTypeFromNull	pending	
-tests/unit/TypeResolverTest.php	TypeResolverTest::testExceptionIsThrownIfTypeIsEmpty	pending	
-tests/unit/TypeResolverTest.php	TypeResolverTest::testInvalidArrayOperator	pending	
-tests/unit/TypeResolverTest.php	TypeResolverTest::testResolvingAmpersandCompoundTypes	pending	
-tests/unit/TypeResolverTest.php	TypeResolverTest::testResolvingArrayExpressionObjectsTypes	pending	
-tests/unit/TypeResolverTest.php	TypeResolverTest::testResolvingArrayExpressionOrCompoundTypes	pending	
-tests/unit/TypeResolverTest.php	TypeResolverTest::testResolvingArrayExpressionSimpleTypes	pending	
-tests/unit/TypeResolverTest.php	TypeResolverTest::testResolvingArrayOfArrayExpressionTypes	pending	
-tests/unit/TypeResolverTest.php	TypeResolverTest::testResolvingCompoundTypedArrayTypes	pending	
-tests/unit/TypeResolverTest.php	TypeResolverTest::testResolvingCompoundTypes	pending	
-tests/unit/TypeResolverTest.php	TypeResolverTest::testResolvingCompoundTypesWithTwoArrays	pending	
-tests/unit/TypeResolverTest.php	TypeResolverTest::testResolvingFQSENs	pending	
-tests/unit/TypeResolverTest.php	TypeResolverTest::testResolvingIterableExpressionSimpleTypes	pending	
-tests/unit/TypeResolverTest.php	TypeResolverTest::testResolvingKeywords	pending	
-tests/unit/TypeResolverTest.php	TypeResolverTest::testResolvingMixedCompoundTypes	pending	
-tests/unit/TypeResolverTest.php	TypeResolverTest::testResolvingNestedTypedArrays	pending	
-tests/unit/TypeResolverTest.php	TypeResolverTest::testResolvingNullableTypes	pending	
-tests/unit/TypeResolverTest.php	TypeResolverTest::testResolvingRelativeQSENsBasedOnNamespace	pending	
-tests/unit/TypeResolverTest.php	TypeResolverTest::testResolvingRelativeQSENsBasedOnNamespaceAlias	pending	
-tests/unit/TypeResolverTest.php	TypeResolverTest::testResolvingTypedArrays	pending	
-tests/unit/TypeResolverTest.php	TypeResolverTest::testReturnEmptyCompoundOnAnUnclosedArrayExpressionType	pending	
-tests/unit/TypeResolverTest.php	TypeResolverTest::testTypeBuilding	pending	
-tests/unit/TypeResolverTest.php	TypeResolverTest::testTypeBuildingThrowsError	pending	
-tests/unit/Types/ArrayTest.php	ArrayTest::testCreateWithParams	pending	
-tests/unit/Types/ArrayTest.php	ArrayTest::testCreateWithoutParams	pending	
-tests/unit/Types/ArrayTest.php	ArrayTest::testToString	pending	
-tests/unit/Types/BooleanTest.php	BooleanTest::testToString	pending	
-tests/unit/Types/CallableParameterTest.php	CallableParameterTest::testCreate	pending	
-tests/unit/Types/CallableTest.php	CallableTest::testCreate	pending	
-tests/unit/Types/CallableTest.php	CallableTest::testToString	pending	
-tests/unit/Types/CompoundTest.php	CompoundTest::testCompoundCanBeIterated	pending	
-tests/unit/Types/CompoundTest.php	CompoundTest::testCompoundCannotBeConstructedFromType	pending	
-tests/unit/Types/CompoundTest.php	CompoundTest::testCompoundContainsType	pending	
-tests/unit/Types/CompoundTest.php	CompoundTest::testCompoundDoesNotContainDuplicates	pending	
-tests/unit/Types/CompoundTest.php	CompoundTest::testCompoundDoesNotContainType	pending	
-tests/unit/Types/CompoundTest.php	CompoundTest::testCompoundDoesNotHasIndex	pending	
-tests/unit/Types/CompoundTest.php	CompoundTest::testCompoundGetNotExistingType	pending	
-tests/unit/Types/CompoundTest.php	CompoundTest::testCompoundGetType	pending	
-tests/unit/Types/CompoundTest.php	CompoundTest::testCompoundHasIndex	pending	
-tests/unit/Types/CompoundTest.php	CompoundTest::testCompoundIsMergedOnMergedWithIntersection	pending	
-tests/unit/Types/CompoundTest.php	CompoundTest::testCompoundIsMergedWithCompound	pending	
-tests/unit/Types/CompoundTest.php	CompoundTest::testToString	pending	
+tests/unit/CollectionResolverTest.php	CollectionResolverTest::testBadCollectionClass	ported	crates/type-resolver/tests/collection_resolver_test.rs::testBadCollectionClass
+tests/unit/CollectionResolverTest.php	CollectionResolverTest::testGoodArrayCollectionKey	ported	crates/type-resolver/tests/collection_resolver_test.rs::testGoodArrayCollectionKey
+tests/unit/CollectionResolverTest.php	CollectionResolverTest::testMissingEndCollection	ported	crates/type-resolver/tests/collection_resolver_test.rs::testMissingEndCollection
+tests/unit/CollectionResolverTest.php	CollectionResolverTest::testMissingStartCollection	ported	crates/type-resolver/tests/collection_resolver_test.rs::testMissingStartCollection
+tests/unit/CollectionResolverTest.php	CollectionResolverTest::testResolvingArrayCollection	ported	crates/type-resolver/tests/collection_resolver_test.rs::testResolvingArrayCollection
+tests/unit/CollectionResolverTest.php	CollectionResolverTest::testResolvingArrayCollectionWithKey	ported	crates/type-resolver/tests/collection_resolver_test.rs::testResolvingArrayCollectionWithKey
+tests/unit/CollectionResolverTest.php	CollectionResolverTest::testResolvingArrayCollectionWithKeyAndWhitespace	ported	crates/type-resolver/tests/collection_resolver_test.rs::testResolvingArrayCollectionWithKeyAndWhitespace
+tests/unit/CollectionResolverTest.php	CollectionResolverTest::testResolvingCollection	ported	crates/type-resolver/tests/collection_resolver_test.rs::testResolvingCollection
+tests/unit/CollectionResolverTest.php	CollectionResolverTest::testResolvingCollectionAsArray	ported	crates/type-resolver/tests/collection_resolver_test.rs::testResolvingCollectionAsArray
+tests/unit/CollectionResolverTest.php	CollectionResolverTest::testResolvingCollectionOfCollection	ported	crates/type-resolver/tests/collection_resolver_test.rs::testResolvingCollectionOfCollection
+tests/unit/CollectionResolverTest.php	CollectionResolverTest::testResolvingCollectionWithKeyType	ported	crates/type-resolver/tests/collection_resolver_test.rs::testResolvingCollectionWithKeyType
+tests/unit/CollectionResolverTest.php	CollectionResolverTest::testResolvingList	ported	crates/type-resolver/tests/collection_resolver_test.rs::testResolvingList
+tests/unit/CollectionResolverTest.php	CollectionResolverTest::testResolvingNonEmptyList	ported	crates/type-resolver/tests/collection_resolver_test.rs::testResolvingNonEmptyList
+tests/unit/CollectionResolverTest.php	CollectionResolverTest::testResolvingNullableArray	ported	crates/type-resolver/tests/collection_resolver_test.rs::testResolvingNullableArray
+tests/unit/FqsenResolverTest.php	FqsenResolverTest::testResolveFqsen	ported	crates/type-resolver/tests/fqsen_resolver_test.rs::testResolveFqsen
+tests/unit/FqsenResolverTest.php	FqsenResolverTest::testResolveFqsenWithEmoji	ported	crates/type-resolver/tests/fqsen_resolver_test.rs::testResolveFqsenWithEmoji
+tests/unit/FqsenResolverTest.php	FqsenResolverTest::testResolveFromAlias	ported	crates/type-resolver/tests/fqsen_resolver_test.rs::testResolveFromAlias
+tests/unit/FqsenResolverTest.php	FqsenResolverTest::testResolveFromPartialAlias	ported	crates/type-resolver/tests/fqsen_resolver_test.rs::testResolveFromPartialAlias
+tests/unit/FqsenResolverTest.php	FqsenResolverTest::testResolveThrowsExceptionWhenGarbageInputIsPassed	ported	crates/type-resolver/tests/fqsen_resolver_test.rs::testResolveThrowsExceptionWhenGarbageInputIsPassed
+tests/unit/FqsenResolverTest.php	FqsenResolverTest::testResolveWithoutContext	ported	crates/type-resolver/tests/fqsen_resolver_test.rs::testResolveWithoutContext
+tests/unit/IntegerRangeResolverTest.php	IntegerRangeResolverTest::testResolvingIntRange	ported	crates/type-resolver/tests/integer_range_resolver_test.rs::testResolvingIntRange
+tests/unit/IntegerRangeResolverTest.php	IntegerRangeResolverTest::testResolvingIntRangeErrorMisingComma	ported	crates/type-resolver/tests/integer_range_resolver_test.rs::testResolvingIntRangeErrorMisingComma
+tests/unit/IntegerRangeResolverTest.php	IntegerRangeResolverTest::testResolvingIntRangeErrorMisingMinValue	ported	crates/type-resolver/tests/integer_range_resolver_test.rs::testResolvingIntRangeErrorMisingMinValue
+tests/unit/IntegerRangeResolverTest.php	IntegerRangeResolverTest::testResolvingIntRangeErrorMissingEnd	ported	crates/type-resolver/tests/integer_range_resolver_test.rs::testResolvingIntRangeErrorMissingEnd
+tests/unit/IntegerRangeResolverTest.php	IntegerRangeResolverTest::testResolvingIntRangeErrorMissingMaxValue	ported	crates/type-resolver/tests/integer_range_resolver_test.rs::testResolvingIntRangeErrorMissingMaxValue
+tests/unit/IntegerRangeResolverTest.php	IntegerRangeResolverTest::testResolvingIntRangeWithKeywords	ported	crates/type-resolver/tests/integer_range_resolver_test.rs::testResolvingIntRangeWithKeywords
+tests/unit/NumericResolverTest.php	NumericResolverTest::testResolvingIntRange	ported	crates/type-resolver/tests/numeric_resolver_test.rs::testResolvingIntRange
+tests/unit/PseudoTypes/ArrayKeyTest.php	ArrayKeyTest::testArrayKeyCanBeIterated	ported	crates/type-resolver/tests/pseudo_types/array_key_test.rs::testArrayKeyCanBeIterated
+tests/unit/PseudoTypes/ArrayKeyTest.php	ArrayKeyTest::testCreate	ported	crates/type-resolver/tests/pseudo_types/array_key_test.rs::testCreate
+tests/unit/PseudoTypes/ArrayKeyTest.php	ArrayKeyTest::testToString	ported	crates/type-resolver/tests/pseudo_types/array_key_test.rs::testToString
+tests/unit/PseudoTypes/ArrayShapeItemTest.php	ArrayShapeItemTest::testCreate	ported	crates/type-resolver/tests/pseudo_types/array_shape_item_test.rs::testCreate
+tests/unit/PseudoTypes/ArrayShapeTest.php	ArrayShapeTest::testCreate	ported	crates/type-resolver/tests/pseudo_types/array_shape_test.rs::testCreate
+tests/unit/PseudoTypes/ArrayShapeTest.php	ArrayShapeTest::testToString	ported	crates/type-resolver/tests/pseudo_types/array_shape_test.rs::testToString
+tests/unit/PseudoTypes/CallableArrayTest.php	CallableArrayTest::testCreate	ported	crates/type-resolver/tests/pseudo_types/callable_array_test.rs::testCreate
+tests/unit/PseudoTypes/CallableArrayTest.php	CallableArrayTest::testToString	ported	crates/type-resolver/tests/pseudo_types/callable_array_test.rs::testToString
+tests/unit/PseudoTypes/CallableStringTest.php	CallableStringTest::testCreate	ported	crates/type-resolver/tests/pseudo_types/callable_string_test.rs::testCreate
+tests/unit/PseudoTypes/CallableStringTest.php	CallableStringTest::testToString	ported	crates/type-resolver/tests/pseudo_types/callable_string_test.rs::testToString
+tests/unit/PseudoTypes/ClassStringTest.php	ClassStringTest::testCreate	ported	crates/type-resolver/tests/pseudo_types/class_string_test.rs::testCreate
+tests/unit/PseudoTypes/ClassStringTest.php	ClassStringTest::testToString	ported	crates/type-resolver/tests/pseudo_types/class_string_test.rs::testToString
+tests/unit/PseudoTypes/ClosedResourceTest.php	ClosedResourceTest::testCreate	ported	crates/type-resolver/tests/pseudo_types/closed_resource_test.rs::testCreate
+tests/unit/PseudoTypes/ClosedResourceTest.php	ClosedResourceTest::testToString	ported	crates/type-resolver/tests/pseudo_types/closed_resource_test.rs::testToString
+tests/unit/PseudoTypes/ConditionalForParameterTest.php	ConditionalForParameterTest::testCreate	ported	crates/type-resolver/tests/pseudo_types/conditional_for_parameter_test.rs::testCreate
+tests/unit/PseudoTypes/ConditionalForParameterTest.php	ConditionalForParameterTest::testToString	ported	crates/type-resolver/tests/pseudo_types/conditional_for_parameter_test.rs::testToString
+tests/unit/PseudoTypes/ConditionalTest.php	ConditionalTest::testCreate	ported	crates/type-resolver/tests/pseudo_types/conditional_test.rs::testCreate
+tests/unit/PseudoTypes/ConditionalTest.php	ConditionalTest::testToString	ported	crates/type-resolver/tests/pseudo_types/conditional_test.rs::testToString
+tests/unit/PseudoTypes/ConstExpressionTest.php	ConstExpressionTest::testCreate	ported	crates/type-resolver/tests/pseudo_types/const_expression_test.rs::testCreate
+tests/unit/PseudoTypes/DecimalIntStringTest.php	DecimalIntStringTest::testCreate	ported	crates/type-resolver/tests/pseudo_types/decimal_int_string_test.rs::testCreate
+tests/unit/PseudoTypes/DecimalIntStringTest.php	DecimalIntStringTest::testToString	ported	crates/type-resolver/tests/pseudo_types/decimal_int_string_test.rs::testToString
+tests/unit/PseudoTypes/EnumStringTest.php	EnumStringTest::testCreate	ported	crates/type-resolver/tests/pseudo_types/enum_string_test.rs::testCreate
+tests/unit/PseudoTypes/EnumStringTest.php	EnumStringTest::testToString	ported	crates/type-resolver/tests/pseudo_types/enum_string_test.rs::testToString
+tests/unit/PseudoTypes/FalseTest.php	FalseTest::testExposesUnderlyingType	ported	crates/type-resolver/tests/pseudo_types/false_test.rs::testExposesUnderlyingType
+tests/unit/PseudoTypes/FalseTest.php	FalseTest::testFalseStringifyCorrectly	ported	crates/type-resolver/tests/pseudo_types/false_test.rs::testFalseStringifyCorrectly
+tests/unit/PseudoTypes/FloatValueTest.php	FloatValueTest::testCreate	ported	crates/type-resolver/tests/pseudo_types/float_value_test.rs::testCreate
+tests/unit/PseudoTypes/FloatValueTest.php	FloatValueTest::testToString	ported	crates/type-resolver/tests/pseudo_types/float_value_test.rs::testToString
+tests/unit/PseudoTypes/GenericTest.php	GenericTest::testCreate	ported	crates/type-resolver/tests/pseudo_types/generic_test.rs::testCreate
+tests/unit/PseudoTypes/GenericTest.php	GenericTest::testToString	ported	crates/type-resolver/tests/pseudo_types/generic_test.rs::testToString
+tests/unit/PseudoTypes/HtmlEscapedStringTest.php	HtmlEscapedStringTest::testCreate	ported	crates/type-resolver/tests/pseudo_types/html_escaped_string_test.rs::testCreate
+tests/unit/PseudoTypes/HtmlEscapedStringTest.php	HtmlEscapedStringTest::testToString	ported	crates/type-resolver/tests/pseudo_types/html_escaped_string_test.rs::testToString
+tests/unit/PseudoTypes/IntMaskOfTest.php	IntMaskOfTest::testCreate	ported	crates/type-resolver/tests/pseudo_types/int_mask_of_test.rs::testCreate
+tests/unit/PseudoTypes/IntMaskOfTest.php	IntMaskOfTest::testToString	ported	crates/type-resolver/tests/pseudo_types/int_mask_of_test.rs::testToString
+tests/unit/PseudoTypes/IntMaskTest.php	IntMaskTest::testCreate	ported	crates/type-resolver/tests/pseudo_types/int_mask_test.rs::testCreate
+tests/unit/PseudoTypes/IntMaskTest.php	IntMaskTest::testToString	ported	crates/type-resolver/tests/pseudo_types/int_mask_test.rs::testToString
+tests/unit/PseudoTypes/IntegerRangeTest.php	IntegerRangeTest::testCreate	ported	crates/type-resolver/tests/pseudo_types/integer_range_test.rs::testCreate
+tests/unit/PseudoTypes/IntegerRangeTest.php	IntegerRangeTest::testToString	ported	crates/type-resolver/tests/pseudo_types/integer_range_test.rs::testToString
+tests/unit/PseudoTypes/IntegerValueTest.php	IntegerValueTest::testCreate	ported	crates/type-resolver/tests/pseudo_types/integer_value_test.rs::testCreate
+tests/unit/PseudoTypes/IntegerValueTest.php	IntegerValueTest::testToString	ported	crates/type-resolver/tests/pseudo_types/integer_value_test.rs::testToString
+tests/unit/PseudoTypes/InterfaceStringTest.php	InterfaceStringTest::testCreate	ported	crates/type-resolver/tests/pseudo_types/interface_string_test.rs::testCreate
+tests/unit/PseudoTypes/InterfaceStringTest.php	InterfaceStringTest::testToString	ported	crates/type-resolver/tests/pseudo_types/interface_string_test.rs::testToString
+tests/unit/PseudoTypes/KeyOfTest.php	KeyOfTest::testCreate	ported	crates/type-resolver/tests/pseudo_types/key_of_test.rs::testCreate
+tests/unit/PseudoTypes/KeyOfTest.php	KeyOfTest::testToString	ported	crates/type-resolver/tests/pseudo_types/key_of_test.rs::testToString
+tests/unit/PseudoTypes/ListShapeTest.php	ListShapeTest::testToString	ported	crates/type-resolver/tests/pseudo_types/list_shape_test.rs::testToString
+tests/unit/PseudoTypes/ListTest.php	ListTest::testCreateWithoutParams	ported	crates/type-resolver/tests/pseudo_types/list_test.rs::testCreateWithoutParams
+tests/unit/PseudoTypes/ListTest.php	ListTest::testToString	ported	crates/type-resolver/tests/pseudo_types/list_test.rs::testToString
+tests/unit/PseudoTypes/LiteralStringTest.php	LiteralStringTest::testCreate	ported	crates/type-resolver/tests/pseudo_types/literal_string_test.rs::testCreate
+tests/unit/PseudoTypes/LiteralStringTest.php	LiteralStringTest::testToString	ported	crates/type-resolver/tests/pseudo_types/literal_string_test.rs::testToString
+tests/unit/PseudoTypes/LowercaseStringTest.php	LowercaseStringTest::testCreate	ported	crates/type-resolver/tests/pseudo_types/lowercase_string_test.rs::testCreate
+tests/unit/PseudoTypes/LowercaseStringTest.php	LowercaseStringTest::testToString	ported	crates/type-resolver/tests/pseudo_types/lowercase_string_test.rs::testToString
+tests/unit/PseudoTypes/NegativeIntegerTest.php	NegativeIntegerTest::testCreate	ported	crates/type-resolver/tests/pseudo_types/negative_integer_test.rs::testCreate
+tests/unit/PseudoTypes/NegativeIntegerTest.php	NegativeIntegerTest::testToString	ported	crates/type-resolver/tests/pseudo_types/negative_integer_test.rs::testToString
+tests/unit/PseudoTypes/NeverReturnTest.php	NeverReturnTest::testCreate	ported	crates/type-resolver/tests/pseudo_types/never_return_test.rs::testCreate
+tests/unit/PseudoTypes/NeverReturnTest.php	NeverReturnTest::testToString	ported	crates/type-resolver/tests/pseudo_types/never_return_test.rs::testToString
+tests/unit/PseudoTypes/NeverReturnsTest.php	NeverReturnsTest::testCreate	ported	crates/type-resolver/tests/pseudo_types/never_returns_test.rs::testCreate
+tests/unit/PseudoTypes/NeverReturnsTest.php	NeverReturnsTest::testToString	ported	crates/type-resolver/tests/pseudo_types/never_returns_test.rs::testToString
+tests/unit/PseudoTypes/NoReturnTest.php	NoReturnTest::testCreate	ported	crates/type-resolver/tests/pseudo_types/no_return_test.rs::testCreate
+tests/unit/PseudoTypes/NoReturnTest.php	NoReturnTest::testToString	ported	crates/type-resolver/tests/pseudo_types/no_return_test.rs::testToString
+tests/unit/PseudoTypes/NonDecimalIntStringTest.php	NonDecimalIntStringTest::testCreate	ported	crates/type-resolver/tests/pseudo_types/non_decimal_int_string_test.rs::testCreate
+tests/unit/PseudoTypes/NonDecimalIntStringTest.php	NonDecimalIntStringTest::testToString	ported	crates/type-resolver/tests/pseudo_types/non_decimal_int_string_test.rs::testToString
+tests/unit/PseudoTypes/NonEmptyArrayTest.php	NonEmptyArrayTest::testCreateWithoutParams	ported	crates/type-resolver/tests/pseudo_types/non_empty_array_test.rs::testCreateWithoutParams
+tests/unit/PseudoTypes/NonEmptyArrayTest.php	NonEmptyArrayTest::testToString	ported	crates/type-resolver/tests/pseudo_types/non_empty_array_test.rs::testToString
+tests/unit/PseudoTypes/NonEmptyListTest.php	NonEmptyListTest::testCreateWithoutParams	ported	crates/type-resolver/tests/pseudo_types/non_empty_list_test.rs::testCreateWithoutParams
+tests/unit/PseudoTypes/NonEmptyListTest.php	NonEmptyListTest::testToString	ported	crates/type-resolver/tests/pseudo_types/non_empty_list_test.rs::testToString
+tests/unit/PseudoTypes/NonEmptyLowercaseStringTest.php	NonEmptyLowercaseStringTest::testCreate	ported	crates/type-resolver/tests/pseudo_types/non_empty_lowercase_string_test.rs::testCreate
+tests/unit/PseudoTypes/NonEmptyLowercaseStringTest.php	NonEmptyLowercaseStringTest::testToString	ported	crates/type-resolver/tests/pseudo_types/non_empty_lowercase_string_test.rs::testToString
+tests/unit/PseudoTypes/NonEmptyStringTest.php	NonEmptyStringTest::testCreate	ported	crates/type-resolver/tests/pseudo_types/non_empty_string_test.rs::testCreate
+tests/unit/PseudoTypes/NonEmptyStringTest.php	NonEmptyStringTest::testToString	ported	crates/type-resolver/tests/pseudo_types/non_empty_string_test.rs::testToString
+tests/unit/PseudoTypes/NonFalsyStringTest.php	NonFalsyStringTest::testCreate	ported	crates/type-resolver/tests/pseudo_types/non_falsy_string_test.rs::testCreate
+tests/unit/PseudoTypes/NonFalsyStringTest.php	NonFalsyStringTest::testToString	ported	crates/type-resolver/tests/pseudo_types/non_falsy_string_test.rs::testToString
+tests/unit/PseudoTypes/NonNegativeIntegerTest.php	NonNegativeIntegerTest::testCreate	ported	crates/type-resolver/tests/pseudo_types/non_negative_integer_test.rs::testCreate
+tests/unit/PseudoTypes/NonNegativeIntegerTest.php	NonNegativeIntegerTest::testToString	ported	crates/type-resolver/tests/pseudo_types/non_negative_integer_test.rs::testToString
+tests/unit/PseudoTypes/NonPositiveIntegerTest.php	NonPositiveIntegerTest::testCreate	ported	crates/type-resolver/tests/pseudo_types/non_positive_integer_test.rs::testCreate
+tests/unit/PseudoTypes/NonPositiveIntegerTest.php	NonPositiveIntegerTest::testToString	ported	crates/type-resolver/tests/pseudo_types/non_positive_integer_test.rs::testToString
+tests/unit/PseudoTypes/NonZeroIntegerTest.php	NonZeroIntegerTest::testCreate	ported	crates/type-resolver/tests/pseudo_types/non_zero_integer_test.rs::testCreate
+tests/unit/PseudoTypes/NonZeroIntegerTest.php	NonZeroIntegerTest::testToString	ported	crates/type-resolver/tests/pseudo_types/non_zero_integer_test.rs::testToString
+tests/unit/PseudoTypes/NumericStringTest.php	NumericStringTest::testCreate	ported	crates/type-resolver/tests/pseudo_types/numeric_string_test.rs::testCreate
+tests/unit/PseudoTypes/NumericStringTest.php	NumericStringTest::testToString	ported	crates/type-resolver/tests/pseudo_types/numeric_string_test.rs::testToString
+tests/unit/PseudoTypes/ObjectShapeTest.php	ObjectShapeTest::testCreate	ported	crates/type-resolver/tests/pseudo_types/object_shape_test.rs::testCreate
+tests/unit/PseudoTypes/ObjectShapeTest.php	ObjectShapeTest::testToString	ported	crates/type-resolver/tests/pseudo_types/object_shape_test.rs::testToString
+tests/unit/PseudoTypes/OffsetAccessTest.php	OffsetAccessTest::testCreate	ported	crates/type-resolver/tests/pseudo_types/offset_access_test.rs::testCreate
+tests/unit/PseudoTypes/OffsetAccessTest.php	OffsetAccessTest::testToString	ported	crates/type-resolver/tests/pseudo_types/offset_access_test.rs::testToString
+tests/unit/PseudoTypes/OpenResourceTest.php	OpenResourceTest::testCreate	ported	crates/type-resolver/tests/pseudo_types/open_resource_test.rs::testCreate
+tests/unit/PseudoTypes/OpenResourceTest.php	OpenResourceTest::testToString	ported	crates/type-resolver/tests/pseudo_types/open_resource_test.rs::testToString
+tests/unit/PseudoTypes/PositiveIntegerTest.php	PositiveIntegerTest::testCreate	ported	crates/type-resolver/tests/pseudo_types/positive_integer_test.rs::testCreate
+tests/unit/PseudoTypes/PositiveIntegerTest.php	PositiveIntegerTest::testToString	ported	crates/type-resolver/tests/pseudo_types/positive_integer_test.rs::testToString
+tests/unit/PseudoTypes/PrivatePropertiesOfTest.php	PrivatePropertiesOfTest::testToString	ported	crates/type-resolver/tests/pseudo_types/private_properties_of_test.rs::testToString
+tests/unit/PseudoTypes/PropertiesOfTest.php	PropertiesOfTest::testCreate	ported	crates/type-resolver/tests/pseudo_types/properties_of_test.rs::testCreate
+tests/unit/PseudoTypes/PropertiesOfTest.php	PropertiesOfTest::testToString	ported	crates/type-resolver/tests/pseudo_types/properties_of_test.rs::testToString
+tests/unit/PseudoTypes/ProtectedPropertiesOfTest.php	ProtectedPropertiesOfTest::testToString	ported	crates/type-resolver/tests/pseudo_types/protected_properties_of_test.rs::testToString
+tests/unit/PseudoTypes/PublicPropertiesOfTest.php	PublicPropertiesOfTest::testToString	ported	crates/type-resolver/tests/pseudo_types/public_properties_of_test.rs::testToString
+tests/unit/PseudoTypes/ScalarTest.php	ScalarTest::testCreate	ported	crates/type-resolver/tests/pseudo_types/scalar_test.rs::testCreate
+tests/unit/PseudoTypes/ScalarTest.php	ScalarTest::testToString	ported	crates/type-resolver/tests/pseudo_types/scalar_test.rs::testToString
+tests/unit/PseudoTypes/StringValueTest.php	StringValueTest::testCreate	ported	crates/type-resolver/tests/pseudo_types/string_value_test.rs::testCreate
+tests/unit/PseudoTypes/StringValueTest.php	StringValueTest::testToString	ported	crates/type-resolver/tests/pseudo_types/string_value_test.rs::testToString
+tests/unit/PseudoTypes/TraitStringTest.php	TraitStringTest::testCreate	ported	crates/type-resolver/tests/pseudo_types/trait_string_test.rs::testCreate
+tests/unit/PseudoTypes/TraitStringTest.php	TraitStringTest::testToString	ported	crates/type-resolver/tests/pseudo_types/trait_string_test.rs::testToString
+tests/unit/PseudoTypes/TrueTest.php	TrueTest::testExposesUnderlyingType	ported	crates/type-resolver/tests/pseudo_types/true_test.rs::testExposesUnderlyingType
+tests/unit/PseudoTypes/TrueTest.php	TrueTest::testTrueStringifyCorrectly	ported	crates/type-resolver/tests/pseudo_types/true_test.rs::testTrueStringifyCorrectly
+tests/unit/PseudoTypes/TruthyStringTest.php	TruthyStringTest::testCreate	ported	crates/type-resolver/tests/pseudo_types/truthy_string_test.rs::testCreate
+tests/unit/PseudoTypes/TruthyStringTest.php	TruthyStringTest::testToString	ported	crates/type-resolver/tests/pseudo_types/truthy_string_test.rs::testToString
+tests/unit/PseudoTypes/ValueOfTest.php	ValueOfTest::testCreate	ported	crates/type-resolver/tests/pseudo_types/value_of_test.rs::testCreate
+tests/unit/PseudoTypes/ValueOfTest.php	ValueOfTest::testToString	ported	crates/type-resolver/tests/pseudo_types/value_of_test.rs::testToString
+tests/unit/TypeResolverTest.php	TypeResolverTest::testAddingAKeyword	ported	crates/type-resolver/tests/type_resolver_test.rs::testAddingAKeyword
+tests/unit/TypeResolverTest.php	TypeResolverTest::testAddingAKeywordFailsIfTypeClassDoesNotExist	n/a: add_keyword() takes a constructor function, not a class name	
+tests/unit/TypeResolverTest.php	TypeResolverTest::testAddingAKeywordFailsIfTypeClassDoesNotImplementTypeInterface	n/a: add_keyword() takes a constructor function, not a class name	
+tests/unit/TypeResolverTest.php	TypeResolverTest::testArrayKeyValueSpecification	ported	crates/type-resolver/tests/type_resolver_test.rs::testArrayKeyValueSpecification
+tests/unit/TypeResolverTest.php	TypeResolverTest::testCreateTypeFromNull	ported	crates/type-resolver/tests/type_resolver_test.rs::testCreateTypeFromNull
+tests/unit/TypeResolverTest.php	TypeResolverTest::testExceptionIsThrownIfTypeIsEmpty	ported	crates/type-resolver/tests/type_resolver_test.rs::testExceptionIsThrownIfTypeIsEmpty
+tests/unit/TypeResolverTest.php	TypeResolverTest::testInvalidArrayOperator	ported	crates/type-resolver/tests/type_resolver_test.rs::testInvalidArrayOperator
+tests/unit/TypeResolverTest.php	TypeResolverTest::testResolvingAmpersandCompoundTypes	ported	crates/type-resolver/tests/type_resolver_test.rs::testResolvingAmpersandCompoundTypes
+tests/unit/TypeResolverTest.php	TypeResolverTest::testResolvingArrayExpressionObjectsTypes	ported	crates/type-resolver/tests/type_resolver_test.rs::testResolvingArrayExpressionObjectsTypes
+tests/unit/TypeResolverTest.php	TypeResolverTest::testResolvingArrayExpressionOrCompoundTypes	ported	crates/type-resolver/tests/type_resolver_test.rs::testResolvingArrayExpressionOrCompoundTypes
+tests/unit/TypeResolverTest.php	TypeResolverTest::testResolvingArrayExpressionSimpleTypes	ported	crates/type-resolver/tests/type_resolver_test.rs::testResolvingArrayExpressionSimpleTypes
+tests/unit/TypeResolverTest.php	TypeResolverTest::testResolvingArrayOfArrayExpressionTypes	ported	crates/type-resolver/tests/type_resolver_test.rs::testResolvingArrayOfArrayExpressionTypes
+tests/unit/TypeResolverTest.php	TypeResolverTest::testResolvingCompoundTypedArrayTypes	ported	crates/type-resolver/tests/type_resolver_test.rs::testResolvingCompoundTypedArrayTypes
+tests/unit/TypeResolverTest.php	TypeResolverTest::testResolvingCompoundTypes	ported	crates/type-resolver/tests/type_resolver_test.rs::testResolvingCompoundTypes
+tests/unit/TypeResolverTest.php	TypeResolverTest::testResolvingCompoundTypesWithTwoArrays	ported	crates/type-resolver/tests/type_resolver_test.rs::testResolvingCompoundTypesWithTwoArrays
+tests/unit/TypeResolverTest.php	TypeResolverTest::testResolvingFQSENs	ported	crates/type-resolver/tests/type_resolver_test.rs::testResolvingFQSENs
+tests/unit/TypeResolverTest.php	TypeResolverTest::testResolvingIterableExpressionSimpleTypes	ported	crates/type-resolver/tests/type_resolver_test.rs::testResolvingIterableExpressionSimpleTypes
+tests/unit/TypeResolverTest.php	TypeResolverTest::testResolvingKeywords	ported	crates/type-resolver/tests/type_resolver_test.rs::testResolvingKeywords
+tests/unit/TypeResolverTest.php	TypeResolverTest::testResolvingMixedCompoundTypes	ported	crates/type-resolver/tests/type_resolver_test.rs::testResolvingMixedCompoundTypes
+tests/unit/TypeResolverTest.php	TypeResolverTest::testResolvingNestedTypedArrays	ported	crates/type-resolver/tests/type_resolver_test.rs::testResolvingNestedTypedArrays
+tests/unit/TypeResolverTest.php	TypeResolverTest::testResolvingNullableTypes	ported	crates/type-resolver/tests/type_resolver_test.rs::testResolvingNullableTypes
+tests/unit/TypeResolverTest.php	TypeResolverTest::testResolvingRelativeQSENsBasedOnNamespace	ported	crates/type-resolver/tests/type_resolver_test.rs::testResolvingRelativeQSENsBasedOnNamespace
+tests/unit/TypeResolverTest.php	TypeResolverTest::testResolvingRelativeQSENsBasedOnNamespaceAlias	ported	crates/type-resolver/tests/type_resolver_test.rs::testResolvingRelativeQSENsBasedOnNamespaceAlias
+tests/unit/TypeResolverTest.php	TypeResolverTest::testResolvingTypedArrays	ported	crates/type-resolver/tests/type_resolver_test.rs::testResolvingTypedArrays
+tests/unit/TypeResolverTest.php	TypeResolverTest::testReturnEmptyCompoundOnAnUnclosedArrayExpressionType	ported	crates/type-resolver/tests/type_resolver_test.rs::testReturnEmptyCompoundOnAnUnclosedArrayExpressionType
+tests/unit/TypeResolverTest.php	TypeResolverTest::testTypeBuilding	ported	crates/type-resolver/tests/type_resolver_test.rs::testTypeBuilding
+tests/unit/TypeResolverTest.php	TypeResolverTest::testTypeBuildingThrowsError	ported	crates/type-resolver/tests/type_resolver_test.rs::testTypeBuildingThrowsError
+tests/unit/Types/ArrayTest.php	ArrayTest::testCreateWithParams	ported	crates/type-resolver/tests/types/array_test.rs::testCreateWithParams
+tests/unit/Types/ArrayTest.php	ArrayTest::testCreateWithoutParams	ported	crates/type-resolver/tests/types/array_test.rs::testCreateWithoutParams
+tests/unit/Types/ArrayTest.php	ArrayTest::testToString	ported	crates/type-resolver/tests/types/array_test.rs::testToString
+tests/unit/Types/BooleanTest.php	BooleanTest::testToString	ported	crates/type-resolver/tests/types/boolean_test.rs::testToString
+tests/unit/Types/CallableParameterTest.php	CallableParameterTest::testCreate	ported	crates/type-resolver/tests/types/callable_parameter_test.rs::testCreate
+tests/unit/Types/CallableTest.php	CallableTest::testCreate	ported	crates/type-resolver/tests/types/callable_test.rs::testCreate
+tests/unit/Types/CallableTest.php	CallableTest::testToString	ported	crates/type-resolver/tests/types/callable_test.rs::testToString
+tests/unit/Types/CompoundTest.php	CompoundTest::testCompoundCanBeIterated	ported	crates/type-resolver/tests/types/compound_test.rs::testCompoundCanBeIterated
+tests/unit/Types/CompoundTest.php	CompoundTest::testCompoundCannotBeConstructedFromType	n/a: PHP TypeError for a non-Type item; Type::compound() takes Vec<Type>	
+tests/unit/Types/CompoundTest.php	CompoundTest::testCompoundContainsType	ported	crates/type-resolver/tests/types/compound_test.rs::testCompoundContainsType
+tests/unit/Types/CompoundTest.php	CompoundTest::testCompoundDoesNotContainDuplicates	ported	crates/type-resolver/tests/types/compound_test.rs::testCompoundDoesNotContainDuplicates
+tests/unit/Types/CompoundTest.php	CompoundTest::testCompoundDoesNotContainType	ported	crates/type-resolver/tests/types/compound_test.rs::testCompoundDoesNotContainType
+tests/unit/Types/CompoundTest.php	CompoundTest::testCompoundDoesNotHasIndex	ported	crates/type-resolver/tests/types/compound_test.rs::testCompoundDoesNotHasIndex
+tests/unit/Types/CompoundTest.php	CompoundTest::testCompoundGetNotExistingType	ported	crates/type-resolver/tests/types/compound_test.rs::testCompoundGetNotExistingType
+tests/unit/Types/CompoundTest.php	CompoundTest::testCompoundGetType	ported	crates/type-resolver/tests/types/compound_test.rs::testCompoundGetType
+tests/unit/Types/CompoundTest.php	CompoundTest::testCompoundHasIndex	ported	crates/type-resolver/tests/types/compound_test.rs::testCompoundHasIndex
+tests/unit/Types/CompoundTest.php	CompoundTest::testCompoundIsMergedOnMergedWithIntersection	ported	crates/type-resolver/tests/types/compound_test.rs::testCompoundIsMergedOnMergedWithIntersection
+tests/unit/Types/CompoundTest.php	CompoundTest::testCompoundIsMergedWithCompound	ported	crates/type-resolver/tests/types/compound_test.rs::testCompoundIsMergedWithCompound
+tests/unit/Types/CompoundTest.php	CompoundTest::testToString	ported	crates/type-resolver/tests/types/compound_test.rs::testToString
 tests/unit/Types/ContextFactoryTest.php	ContextFactoryTest::testAllOpeningBracesAreCheckedWhenSearchingForEndOfClass	pending	
 tests/unit/Types/ContextFactoryTest.php	ContextFactoryTest::testCreateFromClassConstantReflection	pending	
 tests/unit/Types/ContextFactoryTest.php	ContextFactoryTest::testCreateFromClassReflection	pending	
@@ -187,20 +187,20 @@ tests/unit/Types/ContextFactoryTest.php	ContextFactoryTest::testReadsAliasesFrom
 tests/unit/Types/ContextFactoryTest.php	ContextFactoryTest::testReadsNamespaceFromProvidedNamespaceAndContent	pending	
 tests/unit/Types/ContextFactoryTest.php	ContextFactoryTest::testTraitContainsClosureWithUseStatement	pending	
 tests/unit/Types/ContextFactoryTest.php	ContextFactoryTest::testTraitUseIsNotDetectedAsNamespaceUse	pending	
-tests/unit/Types/ContextTest.php	ContextTest::testInterpretsNamespaceNamedDefaultAsRootNamespace	pending	
-tests/unit/Types/ContextTest.php	ContextTest::testInterpretsNamespaceNamedGlobalAsRootNamespace	pending	
-tests/unit/Types/ContextTest.php	ContextTest::testProvidesANormalizedNamespace	pending	
-tests/unit/Types/ContextTest.php	ContextTest::testProvidesNormalizedNamespaceAliases	pending	
-tests/unit/Types/IterableTest.php	IterableTest::testToString	pending	
-tests/unit/Types/NeverTest.php	NeverTest::testToString	pending	
-tests/unit/Types/NullableTest.php	NullableTest::testCreate	pending	
-tests/unit/Types/NullableTest.php	NullableTest::testToString	pending	
-tests/unit/Types/ObjectTest.php	ObjectTest::testCreateWithInvalidFqsen	pending	
-tests/unit/Types/ParentTest.php	ParentTest::testToString	pending	
-tests/unit/Types/ResourceTest.php	ResourceTest::testToString	pending	
-tests/unit/Types/SelfTest.php	SelfTest::testCreate	pending	
-tests/unit/Types/SelfTest.php	SelfTest::testToString	pending	
-tests/unit/Types/StaticTest.php	StaticTest::testCreate	pending	
-tests/unit/Types/StaticTest.php	StaticTest::testToString	pending	
-tests/unit/Types/ThisTest.php	ThisTest::testToString	pending	
-tests/unit/Types/VoidTest.php	VoidTest::testToString	pending	
+tests/unit/Types/ContextTest.php	ContextTest::testInterpretsNamespaceNamedDefaultAsRootNamespace	ported	crates/type-resolver/tests/types/context_test.rs::testInterpretsNamespaceNamedDefaultAsRootNamespace
+tests/unit/Types/ContextTest.php	ContextTest::testInterpretsNamespaceNamedGlobalAsRootNamespace	ported	crates/type-resolver/tests/types/context_test.rs::testInterpretsNamespaceNamedGlobalAsRootNamespace
+tests/unit/Types/ContextTest.php	ContextTest::testProvidesANormalizedNamespace	ported	crates/type-resolver/tests/types/context_test.rs::testProvidesANormalizedNamespace
+tests/unit/Types/ContextTest.php	ContextTest::testProvidesNormalizedNamespaceAliases	ported	crates/type-resolver/tests/types/context_test.rs::testProvidesNormalizedNamespaceAliases
+tests/unit/Types/IterableTest.php	IterableTest::testToString	ported	crates/type-resolver/tests/types/iterable_test.rs::testToString
+tests/unit/Types/NeverTest.php	NeverTest::testToString	ported	crates/type-resolver/tests/types/never_test.rs::testToString
+tests/unit/Types/NullableTest.php	NullableTest::testCreate	ported	crates/type-resolver/tests/types/nullable_test.rs::testCreate
+tests/unit/Types/NullableTest.php	NullableTest::testToString	ported	crates/type-resolver/tests/types/nullable_test.rs::testToString
+tests/unit/Types/ObjectTest.php	ObjectTest::testCreateWithInvalidFqsen	ported	crates/type-resolver/tests/types/object_test.rs::testCreateWithInvalidFqsen
+tests/unit/Types/ParentTest.php	ParentTest::testToString	ported	crates/type-resolver/tests/types/parent_test.rs::testToString
+tests/unit/Types/ResourceTest.php	ResourceTest::testToString	ported	crates/type-resolver/tests/types/resource_test.rs::testToString
+tests/unit/Types/SelfTest.php	SelfTest::testCreate	ported	crates/type-resolver/tests/types/self_test.rs::testCreate
+tests/unit/Types/SelfTest.php	SelfTest::testToString	ported	crates/type-resolver/tests/types/self_test.rs::testToString
+tests/unit/Types/StaticTest.php	StaticTest::testCreate	ported	crates/type-resolver/tests/types/static_test.rs::testCreate
+tests/unit/Types/StaticTest.php	StaticTest::testToString	ported	crates/type-resolver/tests/types/static_test.rs::testToString
+tests/unit/Types/ThisTest.php	ThisTest::testToString	ported	crates/type-resolver/tests/types/this_test.rs::testToString
+tests/unit/Types/VoidTest.php	VoidTest::testToString	ported	crates/type-resolver/tests/types/void_test.rs::testToString

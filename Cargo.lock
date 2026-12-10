@@ -129,6 +129,26 @@ dependencies = [
 ]
 
 [[package]]
+name = "phpdocumentor-type-resolver"
+version = "0.1.0"
+dependencies = [
+ "php2rust-regex",
+ "php2rust-value",
+ "phpdocumentor-reflection-common",
+ "phpstan-phpdoc-parser",
+ "rstest",
+]
+
+[[package]]
+name = "phpstan-phpdoc-parser"
+version = "0.1.0"
+source = "git+https://github.com/php2rust/phpstan--phpdoc-parser-rs?rev=09ef49ce82f0ccc860978029557b527bc5df34c0#09ef49ce82f0ccc860978029557b527bc5df34c0"
+dependencies = [
+ "php2rust-regex",
+ "php2rust-value",
+]
+
+[[package]]
 name = "portable-atomic"
 version = "1.15.0"
 source = "registry+https://github.com/rust-lang/crates.io-index"
