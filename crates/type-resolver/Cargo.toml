@@ -16,12 +16,16 @@ name = "integration"
 path = "tests/main.rs"
 
 [dependencies]
+mago-database = { workspace = true }
+mago-syntax = { workspace = true }
+mago-syntax-core = { workspace = true }
 php-pcre = { workspace = true }
 php-value = { workspace = true }
 phpdocumentor-reflection-common = { workspace = true }
 phpstan-phpdoc-parser = { workspace = true }
 
 [dev-dependencies]
+serde_json = { workspace = true }
 rstest = { workspace = true }
 
 [lints]

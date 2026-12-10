@@ -13,9 +13,17 @@ A Rust port of [phpdocumentor/type-resolver](https://github.com/phpDocumentor/Ty
 | `Types\Context` | `Context` | ContextTest (4). Aliases are `(alias, namespace)` pairs in order. |
 | `FqsenResolver` | `FqsenResolver` | FqsenResolverTest (6). |
 | `TypeResolver` | `TypeResolver` | TypeResolverTest, CollectionResolverTest, IntegerRangeResolverTest, NumericResolverTest. Errors are `Thrown` (`InvalidArgumentException`, `RuntimeException`). `addKeyword()` takes a function that makes the `Type`. |
-| `Types\ContextFactory` | not ported | Needs PHP's `token_get_all()` (12 tests pending). |
+| `Types\ContextFactory` | `ContextFactory` | ContextFactoryTest (12), and 15 sources recorded from PHP (`tests/data/context_factory.json`, `scripts/record.sh type-resolver context_factory`). `createFromReflector()` takes a `Reflector` enum: a class, or a member given by its declaring class (`ReflectionClass`: namespace name and file name). `createForNamespace()` takes the file contents as bytes. |
 
 ## Differences
+
+- `ContextFactory` reads PHP tokens with mago-syntax's lexer, not PHP's
+  `token_get_all()`. The tokens are mapped back to PHP's kinds where they
+  differ (`self`, `parent`, `true`, `false`, `null`, `from`, a keyword
+  after `->`, `enum` and `readonly(` used as names, `namespace\Foo`). At a
+  lexer error (for example an unclosed string) the token list ends; PHP's
+  tokenizer goes on. A `Reflector` that is none of the five classes
+  (PHP's `UnexpectedValueException`) cannot be made.
 
 - `Deprecation::trigger()` for a legacy nullable type (`?A|B`) does
   nothing: doctrine/deprecations is not ported. The resolved type is the

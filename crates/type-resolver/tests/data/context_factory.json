@@ -1,0 +1,319 @@
+[
+    {
+        "namespace": "Foo",
+        "source": "<?php\nnamespace Foo;\nuse A\\{B, C as D, E\\F};\nuse function G\\h;\nuse const I\\J;\nuse K, L\\M as N;\n",
+        "context_namespace": "Foo",
+        "aliases": [
+            [
+                "B",
+                "A\\B"
+            ],
+            [
+                "D",
+                "A\\C"
+            ],
+            [
+                "h",
+                "G\\h"
+            ],
+            [
+                "J",
+                "I\\J"
+            ],
+            [
+                "K",
+                "K"
+            ],
+            [
+                "N",
+                "L\\M"
+            ]
+        ]
+    },
+    {
+        "namespace": "Foo",
+        "source": "<?php\nnamespace Foo;\nuse A\\B\\{C, D};\nuse \\E\\F;\nuse G as H;\nuse G as I;\nuse X\\G;\n",
+        "context_namespace": "Foo",
+        "aliases": [
+            [
+                "C",
+                "A\\B\\C"
+            ],
+            [
+                "D",
+                "A\\B\\D"
+            ],
+            [
+                "F",
+                "E\\F"
+            ],
+            [
+                "H",
+                "G"
+            ],
+            [
+                "I",
+                "G"
+            ],
+            [
+                "G",
+                "X\\G"
+            ]
+        ]
+    },
+    {
+        "namespace": "Foo",
+        "source": "<?php\nnamespace Foo;\n$x->class;\nuse A;\n$y?->trait;\nuse B;\n",
+        "context_namespace": "Foo",
+        "aliases": [
+            [
+                "A",
+                "A"
+            ],
+            [
+                "B",
+                "B"
+            ]
+        ]
+    },
+    {
+        "namespace": "Foo",
+        "source": "<?php\nnamespace Foo;\necho Bar::class;\nuse A;\nfunction f() {}\nuse B;\n",
+        "context_namespace": "Foo",
+        "aliases": [
+            [
+                "B",
+                "B"
+            ]
+        ]
+    },
+    {
+        "namespace": "Foo",
+        "source": "<?php\nnamespace Foo;\nuse namespace\\A;\nuse self, parent, true;\nuse enum;\nuse readonly;\nuse from;\n",
+        "context_namespace": "Foo",
+        "aliases": [
+            [
+                "self",
+                "self"
+            ],
+            [
+                "parent",
+                "parent"
+            ],
+            [
+                "true",
+                "true"
+            ],
+            [
+                "enum",
+                "enum"
+            ],
+            [
+                "from",
+                "from"
+            ]
+        ]
+    },
+    {
+        "namespace": "Foo",
+        "source": "<?php\nnamespace Foo;\nenum E { case A; }\nuse A;\ninterface I { }\nuse B;\n",
+        "context_namespace": "Foo",
+        "aliases": [
+            [
+                "A",
+                "A"
+            ],
+            [
+                "B",
+                "B"
+            ]
+        ]
+    },
+    {
+        "namespace": "Foo",
+        "source": "<?php\nnamespace Foo;\nclass C { function f() { return \"{$a} ${b} {$c->d}\"; } }\nuse A;\n$h = <<<EOT\n{$x} ${y}\nEOT;\nuse B;\n",
+        "context_namespace": "Foo",
+        "aliases": [
+            [
+                "A",
+                "A"
+            ],
+            [
+                "B",
+                "B"
+            ]
+        ]
+    },
+    {
+        "namespace": "Bar",
+        "source": "<?php\nnamespace Foo { use A; }\nnamespace Bar { use B; use C\\D; }\nnamespace { use E; }\n",
+        "context_namespace": "Bar",
+        "aliases": [
+            [
+                "B",
+                "B"
+            ],
+            [
+                "D",
+                "C\\D"
+            ]
+        ]
+    },
+    {
+        "namespace": "",
+        "source": "<?php\nuse A\\B;\nnamespace Foo;\nuse C;\n",
+        "context_namespace": "",
+        "aliases": [
+            [
+                "B",
+                "A\\B"
+            ]
+        ]
+    },
+    {
+        "namespace": "Foo",
+        "source": "<html><?php namespace Foo; ?>use Bad;<?php use Good; // use Comment;\n/* use Comment2; */ use Last;",
+        "context_namespace": "Foo",
+        "aliases": [
+            [
+                "Good",
+                "Good"
+            ],
+            [
+                "Last",
+                "Last"
+            ]
+        ]
+    },
+    {
+        "namespace": "Foo",
+        "source": "<?php\nnamespace Foo;\n$f = function () use ($a) { };\nuse A;\n",
+        "context_namespace": "Foo",
+        "aliases": [
+            [
+                "A",
+                "A"
+            ]
+        ]
+    },
+    {
+        "namespace": "\\Foo\\",
+        "source": "<?php\nnamespace Foo;\nuse A;\n",
+        "context_namespace": "Foo",
+        "aliases": [
+            [
+                "A",
+                "A"
+            ]
+        ]
+    },
+    {
+        "namespace": "Foo",
+        "source": "<?php\nnamespace Foo;\nuse A\\{B, C};\nuse D\\{E as F};\nuse G\\{H as I, J};\n",
+        "context_namespace": "Foo",
+        "aliases": [
+            [
+                "B",
+                "A\\B"
+            ],
+            [
+                "C",
+                "A\\C"
+            ],
+            [
+                "F",
+                "D\\E"
+            ],
+            [
+                "I",
+                "G\\H"
+            ],
+            [
+                "J",
+                "G\\J"
+            ]
+        ]
+    },
+    {
+        "namespace": "Foo",
+        "source": "<?php\nnamespace Foo;\nuse A, B, C as D;\nuse List\\Foo;\nuse Array;\n",
+        "context_namespace": "Foo",
+        "aliases": [
+            [
+                "A",
+                "A"
+            ],
+            [
+                "B",
+                "B"
+            ],
+            [
+                "D",
+                "C"
+            ],
+            [
+                "Foo",
+                "List\\Foo"
+            ]
+        ]
+    },
+    {
+        "namespace": "phpDocumentor\\Reflection\\Types",
+        "source": null,
+        "context_namespace": "phpDocumentor\\Reflection\\Types",
+        "aliases": [
+            [
+                "m",
+                "phpDocumentor\\Reflection\\Fqsen"
+            ],
+            [
+                "phpDocumentor",
+                "phpDocumentor"
+            ],
+            [
+                "DocBlock",
+                "phpDocumentor\\Reflection\\DocBlock"
+            ],
+            [
+                "Tag",
+                "phpDocumentor\\Reflection\\DocBlock\\Tag"
+            ],
+            [
+                "TestCase",
+                "PHPUnit\\Framework\\TestCase"
+            ],
+            [
+                "Assert",
+                "PHPUnit\\Framework\\Assert"
+            ],
+            [
+                "e",
+                "PHPUnit\\Framework\\Exception"
+            ],
+            [
+                "ReflectionClass",
+                "ReflectionClass"
+            ],
+            [
+                "ReflectionClassConstant",
+                "ReflectionClassConstant"
+            ],
+            [
+                "ReflectionMethod",
+                "ReflectionMethod"
+            ],
+            [
+                "ReflectionParameter",
+                "ReflectionParameter"
+            ],
+            [
+                "ReflectionProperty",
+                "ReflectionProperty"
+            ],
+            [
+                "stdClass",
+                "stdClass"
+            ]
+        ]
+    }
+]
