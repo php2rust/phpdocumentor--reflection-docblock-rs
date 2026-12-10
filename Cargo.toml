@@ -1,6 +1,7 @@
 [workspace]
 members = [
     "crates/reflection-common",
+    "crates/type-resolver",
 ]
 resolver = "3"
 

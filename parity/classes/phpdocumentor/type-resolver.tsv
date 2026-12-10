@@ -1,89 +1,89 @@
 # phpdocumentor/type-resolver at dbe2133bb23e2e33a6834f4ed417f24a1b167769: upstream file	classes	code lines	status	rust files
-src/FqsenResolver.php	FqsenResolver	39	pending	
-src/PseudoType.php	PseudoType	6	pending	
-src/PseudoTypes/ArrayKey.php	ArrayKey	23	pending	
-src/PseudoTypes/ArrayShape.php	ArrayShape	28	pending	
-src/PseudoTypes/ArrayShapeItem.php	ArrayShapeItem	5	pending	
-src/PseudoTypes/CallableArray.php	CallableArray	22	pending	
-src/PseudoTypes/CallableString.php	CallableString	16	pending	
-src/PseudoTypes/ClassString.php	ClassString	28	pending	
-src/PseudoTypes/ClosedResource.php	ClosedResource	16	pending	
-src/PseudoTypes/Conditional.php	Conditional	57	pending	
-src/PseudoTypes/ConditionalForParameter.php	ConditionalForParameter	57	pending	
-src/PseudoTypes/ConstExpression.php	ConstExpression	32	pending	
-src/PseudoTypes/DecimalIntString.php	DecimalIntString	16	pending	
-src/PseudoTypes/EnumString.php	EnumString	28	pending	
-src/PseudoTypes/False_.php	False_	16	pending	
-src/PseudoTypes/FloatValue.php	FloatValue	25	pending	
-src/PseudoTypes/Generic.php	Generic	24	pending	
-src/PseudoTypes/HtmlEscapedString.php	HtmlEscapedString	16	pending	
-src/PseudoTypes/IntMask.php	IntMask	26	pending	
-src/PseudoTypes/IntMaskOf.php	IntMaskOf	25	pending	
-src/PseudoTypes/IntegerRange.php	IntegerRange	31	pending	
-src/PseudoTypes/IntegerValue.php	IntegerValue	25	pending	
-src/PseudoTypes/InterfaceString.php	InterfaceString	28	pending	
-src/PseudoTypes/KeyOf.php	KeyOf	24	pending	
-src/PseudoTypes/ListShape.php	ListShape	10	pending	
-src/PseudoTypes/ListShapeItem.php	ListShapeItem	5	pending	
-src/PseudoTypes/List_.php	List_	24	pending	
-src/PseudoTypes/LiteralString.php	LiteralString	16	pending	
-src/PseudoTypes/LowercaseString.php	LowercaseString	16	pending	
-src/PseudoTypes/NegativeInteger.php	NegativeInteger	16	pending	
-src/PseudoTypes/NeverReturn.php	NeverReturn	16	pending	
-src/PseudoTypes/NeverReturns.php	NeverReturns	16	pending	
-src/PseudoTypes/NoReturn.php	NoReturn	16	pending	
-src/PseudoTypes/NonDecimalIntString.php	NonDecimalIntString	16	pending	
-src/PseudoTypes/NonEmptyArray.php	NonEmptyArray	22	pending	
-src/PseudoTypes/NonEmptyList.php	NonEmptyList	24	pending	
-src/PseudoTypes/NonEmptyLowercaseString.php	NonEmptyLowercaseString	16	pending	
-src/PseudoTypes/NonEmptyString.php	NonEmptyString	16	pending	
-src/PseudoTypes/NonFalsyString.php	NonFalsyString	16	pending	
-src/PseudoTypes/NonNegativeInteger.php	NonNegativeInteger	16	pending	
-src/PseudoTypes/NonPositiveInteger.php	NonPositiveInteger	16	pending	
-src/PseudoTypes/NonZeroInteger.php	NonZeroInteger	16	pending	
-src/PseudoTypes/NumericString.php	NumericString	16	pending	
-src/PseudoTypes/Numeric_.php	Numeric_	23	pending	
-src/PseudoTypes/ObjectShape.php	ObjectShape	26	pending	
-src/PseudoTypes/ObjectShapeItem.php	ObjectShapeItem	5	pending	
-src/PseudoTypes/OffsetAccess.php	OffsetAccess	40	pending	
-src/PseudoTypes/OpenResource.php	OpenResource	16	pending	
-src/PseudoTypes/PositiveInteger.php	PositiveInteger	16	pending	
-src/PseudoTypes/PrivatePropertiesOf.php	PrivatePropertiesOf	9	pending	
-src/PseudoTypes/PropertiesOf.php	PropertiesOf	28	pending	
-src/PseudoTypes/ProtectedPropertiesOf.php	ProtectedPropertiesOf	9	pending	
-src/PseudoTypes/PublicPropertiesOf.php	PublicPropertiesOf	9	pending	
-src/PseudoTypes/Scalar.php	Scalar	20	pending	
-src/PseudoTypes/ShapeItem.php	ShapeItem	41	pending	
-src/PseudoTypes/StringValue.php	StringValue	26	pending	
-src/PseudoTypes/TraitString.php	TraitString	28	pending	
-src/PseudoTypes/True_.php	True_	16	pending	
-src/PseudoTypes/TruthyString.php	TruthyString	16	pending	
-src/PseudoTypes/ValueOf.php	ValueOf	25	pending	
-src/Type.php	Type	6	pending	
-src/TypeResolver.php	TypeResolver	515	pending	
-src/Types/AbstractList.php	AbstractList	33	pending	
-src/Types/AggregatedType.php	AggregatedType	60	pending	
-src/Types/Array_.php	Array_	21	pending	
-src/Types/Boolean.php	Boolean	10	pending	
-src/Types/CallableParameter.php	CallableParameter	53	pending	
-src/Types/Callable_.php	Callable_	43	pending	
-src/Types/Compound.php	Compound	10	pending	
-src/Types/Context.php	Context	34	pending	
+src/FqsenResolver.php	FqsenResolver	39	ported	crates/type-resolver/src/fqsen_resolver.rs
+src/PseudoType.php	PseudoType	6	ported	crates/type-resolver/src/types.rs
+src/PseudoTypes/ArrayKey.php	ArrayKey	23	ported	crates/type-resolver/src/types.rs
+src/PseudoTypes/ArrayShape.php	ArrayShape	28	ported	crates/type-resolver/src/types.rs
+src/PseudoTypes/ArrayShapeItem.php	ArrayShapeItem	5	ported	crates/type-resolver/src/types.rs
+src/PseudoTypes/CallableArray.php	CallableArray	22	ported	crates/type-resolver/src/types.rs
+src/PseudoTypes/CallableString.php	CallableString	16	ported	crates/type-resolver/src/types.rs
+src/PseudoTypes/ClassString.php	ClassString	28	ported	crates/type-resolver/src/types.rs
+src/PseudoTypes/ClosedResource.php	ClosedResource	16	ported	crates/type-resolver/src/types.rs
+src/PseudoTypes/Conditional.php	Conditional	57	ported	crates/type-resolver/src/types.rs
+src/PseudoTypes/ConditionalForParameter.php	ConditionalForParameter	57	ported	crates/type-resolver/src/types.rs
+src/PseudoTypes/ConstExpression.php	ConstExpression	32	ported	crates/type-resolver/src/types.rs
+src/PseudoTypes/DecimalIntString.php	DecimalIntString	16	ported	crates/type-resolver/src/types.rs
+src/PseudoTypes/EnumString.php	EnumString	28	ported	crates/type-resolver/src/types.rs
+src/PseudoTypes/False_.php	False_	16	ported	crates/type-resolver/src/types.rs
+src/PseudoTypes/FloatValue.php	FloatValue	25	ported	crates/type-resolver/src/types.rs
+src/PseudoTypes/Generic.php	Generic	24	ported	crates/type-resolver/src/types.rs
+src/PseudoTypes/HtmlEscapedString.php	HtmlEscapedString	16	ported	crates/type-resolver/src/types.rs
+src/PseudoTypes/IntMask.php	IntMask	26	ported	crates/type-resolver/src/types.rs
+src/PseudoTypes/IntMaskOf.php	IntMaskOf	25	ported	crates/type-resolver/src/types.rs
+src/PseudoTypes/IntegerRange.php	IntegerRange	31	ported	crates/type-resolver/src/types.rs
+src/PseudoTypes/IntegerValue.php	IntegerValue	25	ported	crates/type-resolver/src/types.rs
+src/PseudoTypes/InterfaceString.php	InterfaceString	28	ported	crates/type-resolver/src/types.rs
+src/PseudoTypes/KeyOf.php	KeyOf	24	ported	crates/type-resolver/src/types.rs
+src/PseudoTypes/ListShape.php	ListShape	10	ported	crates/type-resolver/src/types.rs
+src/PseudoTypes/ListShapeItem.php	ListShapeItem	5	ported	crates/type-resolver/src/types.rs
+src/PseudoTypes/List_.php	List_	24	ported	crates/type-resolver/src/types.rs
+src/PseudoTypes/LiteralString.php	LiteralString	16	ported	crates/type-resolver/src/types.rs
+src/PseudoTypes/LowercaseString.php	LowercaseString	16	ported	crates/type-resolver/src/types.rs
+src/PseudoTypes/NegativeInteger.php	NegativeInteger	16	ported	crates/type-resolver/src/types.rs
+src/PseudoTypes/NeverReturn.php	NeverReturn	16	ported	crates/type-resolver/src/types.rs
+src/PseudoTypes/NeverReturns.php	NeverReturns	16	ported	crates/type-resolver/src/types.rs
+src/PseudoTypes/NoReturn.php	NoReturn	16	ported	crates/type-resolver/src/types.rs
+src/PseudoTypes/NonDecimalIntString.php	NonDecimalIntString	16	ported	crates/type-resolver/src/types.rs
+src/PseudoTypes/NonEmptyArray.php	NonEmptyArray	22	ported	crates/type-resolver/src/types.rs
+src/PseudoTypes/NonEmptyList.php	NonEmptyList	24	ported	crates/type-resolver/src/types.rs
+src/PseudoTypes/NonEmptyLowercaseString.php	NonEmptyLowercaseString	16	ported	crates/type-resolver/src/types.rs
+src/PseudoTypes/NonEmptyString.php	NonEmptyString	16	ported	crates/type-resolver/src/types.rs
+src/PseudoTypes/NonFalsyString.php	NonFalsyString	16	ported	crates/type-resolver/src/types.rs
+src/PseudoTypes/NonNegativeInteger.php	NonNegativeInteger	16	ported	crates/type-resolver/src/types.rs
+src/PseudoTypes/NonPositiveInteger.php	NonPositiveInteger	16	ported	crates/type-resolver/src/types.rs
+src/PseudoTypes/NonZeroInteger.php	NonZeroInteger	16	ported	crates/type-resolver/src/types.rs
+src/PseudoTypes/NumericString.php	NumericString	16	ported	crates/type-resolver/src/types.rs
+src/PseudoTypes/Numeric_.php	Numeric_	23	ported	crates/type-resolver/src/types.rs
+src/PseudoTypes/ObjectShape.php	ObjectShape	26	ported	crates/type-resolver/src/types.rs
+src/PseudoTypes/ObjectShapeItem.php	ObjectShapeItem	5	ported	crates/type-resolver/src/types.rs
+src/PseudoTypes/OffsetAccess.php	OffsetAccess	40	ported	crates/type-resolver/src/types.rs
+src/PseudoTypes/OpenResource.php	OpenResource	16	ported	crates/type-resolver/src/types.rs
+src/PseudoTypes/PositiveInteger.php	PositiveInteger	16	ported	crates/type-resolver/src/types.rs
+src/PseudoTypes/PrivatePropertiesOf.php	PrivatePropertiesOf	9	ported	crates/type-resolver/src/types.rs
+src/PseudoTypes/PropertiesOf.php	PropertiesOf	28	ported	crates/type-resolver/src/types.rs
+src/PseudoTypes/ProtectedPropertiesOf.php	ProtectedPropertiesOf	9	ported	crates/type-resolver/src/types.rs
+src/PseudoTypes/PublicPropertiesOf.php	PublicPropertiesOf	9	ported	crates/type-resolver/src/types.rs
+src/PseudoTypes/Scalar.php	Scalar	20	ported	crates/type-resolver/src/types.rs
+src/PseudoTypes/ShapeItem.php	ShapeItem	41	ported	crates/type-resolver/src/types.rs
+src/PseudoTypes/StringValue.php	StringValue	26	ported	crates/type-resolver/src/types.rs
+src/PseudoTypes/TraitString.php	TraitString	28	ported	crates/type-resolver/src/types.rs
+src/PseudoTypes/True_.php	True_	16	ported	crates/type-resolver/src/types.rs
+src/PseudoTypes/TruthyString.php	TruthyString	16	ported	crates/type-resolver/src/types.rs
+src/PseudoTypes/ValueOf.php	ValueOf	25	ported	crates/type-resolver/src/types.rs
+src/Type.php	Type	6	ported	crates/type-resolver/src/types.rs
+src/TypeResolver.php	TypeResolver	515	ported	crates/type-resolver/src/type_resolver.rs
+src/Types/AbstractList.php	AbstractList	33	ported	crates/type-resolver/src/types.rs
+src/Types/AggregatedType.php	AggregatedType	60	ported	crates/type-resolver/src/types.rs
+src/Types/Array_.php	Array_	21	ported	crates/type-resolver/src/types.rs
+src/Types/Boolean.php	Boolean	10	ported	crates/type-resolver/src/types.rs
+src/Types/CallableParameter.php	CallableParameter	53	ported	crates/type-resolver/src/types.rs
+src/Types/Callable_.php	Callable_	43	ported	crates/type-resolver/src/types.rs
+src/Types/Compound.php	Compound	10	ported	crates/type-resolver/src/types.rs
+src/Types/Context.php	Context	34	ported	crates/type-resolver/src/context.rs
 src/Types/ContextFactory.php	ContextFactory	290	pending	
-src/Types/Expression.php	Expression	19	pending	
-src/Types/Float_.php	Float_	10	pending	
-src/Types/Integer.php	Integer	10	pending	
-src/Types/Intersection.php	Intersection	10	pending	
-src/Types/Iterable_.php	Iterable_	15	pending	
-src/Types/Mixed_.php	Mixed_	10	pending	
-src/Types/Never_.php	Never_	10	pending	
-src/Types/Null_.php	Null_	10	pending	
-src/Types/Nullable.php	Nullable	19	pending	
-src/Types/Object_.php	Object_	31	pending	
-src/Types/Parent_.php	Parent_	10	pending	
-src/Types/Resource_.php	Resource_	10	pending	
-src/Types/Self_.php	Self_	23	pending	
-src/Types/Static_.php	Static_	23	pending	
-src/Types/String_.php	String_	10	pending	
-src/Types/This.php	This	10	pending	
-src/Types/Void_.php	Void_	10	pending	
+src/Types/Expression.php	Expression	19	ported	crates/type-resolver/src/types.rs
+src/Types/Float_.php	Float_	10	ported	crates/type-resolver/src/types.rs
+src/Types/Integer.php	Integer	10	ported	crates/type-resolver/src/types.rs
+src/Types/Intersection.php	Intersection	10	ported	crates/type-resolver/src/types.rs
+src/Types/Iterable_.php	Iterable_	15	ported	crates/type-resolver/src/types.rs
+src/Types/Mixed_.php	Mixed_	10	ported	crates/type-resolver/src/types.rs
+src/Types/Never_.php	Never_	10	ported	crates/type-resolver/src/types.rs
+src/Types/Null_.php	Null_	10	ported	crates/type-resolver/src/types.rs
+src/Types/Nullable.php	Nullable	19	ported	crates/type-resolver/src/types.rs
+src/Types/Object_.php	Object_	31	ported	crates/type-resolver/src/types.rs
+src/Types/Parent_.php	Parent_	10	ported	crates/type-resolver/src/types.rs
+src/Types/Resource_.php	Resource_	10	ported	crates/type-resolver/src/types.rs
+src/Types/Self_.php	Self_	23	ported	crates/type-resolver/src/types.rs
+src/Types/Static_.php	Static_	23	ported	crates/type-resolver/src/types.rs
+src/Types/String_.php	String_	10	ported	crates/type-resolver/src/types.rs
+src/Types/This.php	This	10	ported	crates/type-resolver/src/types.rs
+src/Types/Void_.php	Void_	10	ported	crates/type-resolver/src/types.rs
