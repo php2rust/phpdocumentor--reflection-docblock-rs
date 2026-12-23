@@ -6,17 +6,18 @@ members = [
 ]
 resolver = "3"
 
-# PHP behaviour crates from php2rust/compatibility-tools, pinned to the
-# commit symfony--symfony-rs uses (its property-info crate depends on
-# these crates). The aliases keep `php_value::` and `php_pcre::`
-# in code. To work on several repositories, override a git source with a
-# local path in an uncommitted .cargo/config.toml.
+# PHP behaviour crates from php2rust/compatibility-tools. The php2rust
+# repositories name each other by `branch = "main"`, so a build has one copy
+# of each crate; Cargo.lock records the commits. The aliases keep
+# `php_value::` and `php_pcre::` in code. To work on several repositories,
+# override a git source with a local path in an uncommitted
+# .cargo/config.toml.
 [workspace.dependencies]
-php-value = { package = "php2rust-value", git = "https://github.com/php2rust/compatibility-tools", rev = "69f64a930d9f5b473893ce6e0006012a23f39c55" }
-php-pcre = { package = "php2rust-regex", git = "https://github.com/php2rust/compatibility-tools", rev = "69f64a930d9f5b473893ce6e0006012a23f39c55" }
+php-value = { package = "php2rust-value", git = "https://github.com/php2rust/compatibility-tools", branch = "main" }
+php-pcre = { package = "php2rust-regex", git = "https://github.com/php2rust/compatibility-tools", branch = "main" }
 # phpstan/phpdoc-parser, ported in php2rust/phpstan--phpdoc-parser-rs
-# (library `phpdoc_parser`), at the commit symfony--symfony-rs pins.
-phpstan-phpdoc-parser = { git = "https://github.com/php2rust/phpstan--phpdoc-parser-rs", rev = "09ef49ce82f0ccc860978029557b527bc5df34c0" }
+# (library `phpdoc_parser`).
+phpstan-phpdoc-parser = { git = "https://github.com/php2rust/phpstan--phpdoc-parser-rs", branch = "main" }
 phpdocumentor-reflection-common = { path = "crates/reflection-common" }
 phpdocumentor-type-resolver = { path = "crates/type-resolver" }
 # PHP's tokenizer (token_get_all) for Types\ContextFactory: mago-syntax's
