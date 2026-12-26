@@ -12,7 +12,7 @@ Review: tests and source compared with the PHP source on 2026-12-26
 results as PHP 8.4. In the review, more than 50,000 more generated types and doc comments and
 about 30,000 PHP source files were compared with PHP; they are not in the repository. They gave no
 difference that is not in this list.
-Not yet approved by the owner.
+Approved by the owner on 2026-12-26.
 
 ## All three packages
 
