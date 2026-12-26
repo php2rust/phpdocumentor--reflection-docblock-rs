@@ -5,7 +5,7 @@
 
 use std::fmt;
 
-use php_value::Thrown;
+use php2rs_compatibility_tools::value::Thrown;
 
 use crate::assert;
 
@@ -13,7 +13,7 @@ use crate::assert;
 #[derive(Debug, Clone, PartialEq, Eq)]
 pub enum Reference {
     /// `Reference\Fqsen`.
-    Fqsen(reflection_common::Fqsen),
+    Fqsen(php2rs_phpdocumentor_reflection_common::Fqsen),
     /// `Reference\Url`.
     Url(Url),
 }

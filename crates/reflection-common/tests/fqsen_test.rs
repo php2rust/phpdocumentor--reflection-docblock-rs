@@ -2,7 +2,7 @@
 //!
 //! Upstream: phpdocumentor/reflection-common tests/unit/FqsenTest.php
 
-use reflection_common::Fqsen;
+use php2rs_phpdocumentor_reflection_common::Fqsen;
 use rstest::rstest;
 
 #[rstest]

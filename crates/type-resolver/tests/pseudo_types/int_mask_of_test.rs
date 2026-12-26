@@ -2,7 +2,7 @@
 //!
 //! Upstream: phpdocumentor/type-resolver tests/unit/PseudoTypes/IntMaskOfTest.php
 
-use type_resolver::Type;
+use php2rs_phpdocumentor_type_resolver::Type;
 
 fn child_type() -> Type {
     Type::compound(vec![

@@ -11,7 +11,7 @@
 use std::any::Any;
 use std::fmt;
 
-use type_resolver::Type;
+use php2rs_phpdocumentor_type_resolver::Type;
 
 use crate::doc_block::description::Description;
 use crate::doc_block::tags::formatter::{Formatter, PassthroughFormatter};

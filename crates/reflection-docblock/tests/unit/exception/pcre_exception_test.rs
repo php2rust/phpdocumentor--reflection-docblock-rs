@@ -1,6 +1,8 @@
 //! Upstream: phpdocumentor/reflection-docblock tests/unit/Exception/PcreExceptionTest.php
 
-use reflection_docblock::exception::{PregError, pcre_exception_from_php_error};
+use php2rs_phpdocumentor_reflection_docblock::exception::{
+    PregError, pcre_exception_from_php_error,
+};
 use rstest::rstest;
 
 #[rstest]

@@ -1,6 +1,6 @@
 //! Upstream: phpdocumentor/reflection-docblock tests/unit/PregSplitTest.php
 
-use reflection_docblock::utils::{pattern, preg_split};
+use php2rs_phpdocumentor_reflection_docblock::utils::{pattern, preg_split};
 
 #[test]
 fn testSimplePregSplit() {

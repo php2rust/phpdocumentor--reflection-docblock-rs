@@ -3,9 +3,9 @@
 //! PHP mocks the description factory; here it is a real one, which makes
 //! the same description from a text without inline tags.
 
-use reflection_docblock::doc_block::description_factory::DescriptionFactory;
-use reflection_docblock::doc_block::tag::Tag;
-use reflection_docblock::doc_block::tags::Deprecated;
+use php2rs_phpdocumentor_reflection_docblock::doc_block::description_factory::DescriptionFactory;
+use php2rs_phpdocumentor_reflection_docblock::doc_block::tag::Tag;
+use php2rs_phpdocumentor_reflection_docblock::doc_block::tags::Deprecated;
 
 use crate::common::{RenderedOutput, context, description, tag_factory};
 

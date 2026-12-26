@@ -1,7 +1,7 @@
 //! Upstream: phpdocumentor/reflection-docblock tests/integration/DocblockSeeTagResolvingTest.php
 
-use reflection_docblock::doc_block::tags::See;
-use type_resolver::Context;
+use php2rs_phpdocumentor_reflection_docblock::doc_block::tags::See;
+use php2rs_phpdocumentor_type_resolver::Context;
 
 use crate::common::{doc_block_factory, downcast};
 

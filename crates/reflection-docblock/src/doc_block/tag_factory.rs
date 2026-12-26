@@ -11,7 +11,7 @@
 use std::any::Any;
 use std::sync::Arc;
 
-use php_value::{Thrown, Value};
+use php2rs_compatibility_tools::value::{Thrown, Value};
 
 use crate::doc_block::standard_tag_factory::TagHandler;
 use crate::doc_block::tags::factory::Factory;

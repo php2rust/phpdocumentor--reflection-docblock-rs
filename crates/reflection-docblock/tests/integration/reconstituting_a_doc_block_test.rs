@@ -1,7 +1,7 @@
 //! Upstream: phpdocumentor/reflection-docblock tests/integration/ReconstitutingADocBlockTest.php
 
-use reflection_docblock::doc_block::serializer::Serializer;
-use type_resolver::Context;
+use php2rs_phpdocumentor_reflection_docblock::doc_block::serializer::Serializer;
+use php2rs_phpdocumentor_type_resolver::Context;
 
 use crate::common::doc_block_factory;
 

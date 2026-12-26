@@ -1,9 +1,9 @@
 //! Upstream: phpdocumentor/reflection-docblock tests/unit/DocBlock/Tags/MethodTest.php
 
-use reflection_docblock::doc_block::tag::Tag;
-use reflection_docblock::doc_block::tags::{Method, MethodParameter};
-use reflection_docblock::exception::CANNOT_CREATE_TAG;
-use type_resolver::Type;
+use php2rs_phpdocumentor_reflection_docblock::doc_block::tag::Tag;
+use php2rs_phpdocumentor_reflection_docblock::doc_block::tags::{Method, MethodParameter};
+use php2rs_phpdocumentor_reflection_docblock::exception::CANNOT_CREATE_TAG;
+use php2rs_phpdocumentor_type_resolver::Type;
 
 use crate::common::{RenderedOutput, description};
 

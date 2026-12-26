@@ -3,8 +3,8 @@
 //!
 //! Upstream: phpdocumentor/reflection-docblock src/Exception/CannotCreateTag.php src/Exception/ParserException.php src/Exception/PcreException.php src/Exception/ReflectionDocblockException.php
 
-use php_value::Thrown;
-use phpdoc_parser::parser::ParserException;
+use php2rs_compatibility_tools::value::Thrown;
+use php2rs_phpstan_phpdoc_parser::parser::ParserException;
 
 /// `Exception\CannotCreateTag` (a `LogicException`).
 pub const CANNOT_CREATE_TAG: &str = "phpDocumentor\\Reflection\\Exception\\CannotCreateTag";

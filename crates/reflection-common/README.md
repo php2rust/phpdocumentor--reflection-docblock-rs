@@ -1,7 +1,8 @@
-# phpdocumentor-reflection-common
+# php2rs-phpdocumentor-reflection-common
 
 A Rust port of [phpdocumentor/reflection-common](https://github.com/phpDocumentor/ReflectionCommon)
-2.2.1 (`parity/packages.tsv`). Library name: `reflection_common`.
+2.2.1 (`parity/packages.tsv`). Library name:
+`php2rs_phpdocumentor_reflection_common`.
 
 ## Contract
 

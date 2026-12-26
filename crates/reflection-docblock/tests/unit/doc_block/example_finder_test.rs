@@ -1,7 +1,7 @@
 //! Upstream: phpdocumentor/reflection-docblock tests/unit/DocBlock/ExampleFinderTest.php
 
-use reflection_docblock::doc_block::example_finder::ExampleFinder;
-use reflection_docblock::doc_block::tags::Example;
+use php2rs_phpdocumentor_reflection_docblock::doc_block::example_finder::ExampleFinder;
+use php2rs_phpdocumentor_reflection_docblock::doc_block::tags::Example;
 use rstest::{fixture, rstest};
 
 #[fixture]

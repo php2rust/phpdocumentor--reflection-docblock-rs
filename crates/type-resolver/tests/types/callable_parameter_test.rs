@@ -2,7 +2,7 @@
 //!
 //! Upstream: phpdocumentor/type-resolver tests/unit/Types/CallableParameterTest.php
 
-use type_resolver::types::{CallableParameter, ParameterFlags};
+use php2rs_phpdocumentor_type_resolver::types::{CallableParameter, ParameterFlags};
 
 use crate::common::object;
 

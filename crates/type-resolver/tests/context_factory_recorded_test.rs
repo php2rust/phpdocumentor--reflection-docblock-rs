@@ -8,9 +8,9 @@
 use std::fs;
 use std::path::PathBuf;
 
+use php2rs_phpdocumentor_type_resolver::ContextFactory;
 use rstest::rstest;
 use serde_json::Value;
-use type_resolver::ContextFactory;
 
 fn data(name: &str) -> PathBuf {
     PathBuf::from(env!("CARGO_MANIFEST_DIR"))
@@ -78,5 +78,30 @@ fn create_for_namespace_matches_php(#[case] index: usize) {
             context.get_namespace(),
             context.get_namespace_aliases().to_vec()
         )
+    );
+}
+
+/// `scripts/record.sh type-resolver context_factory_generated`.
+#[test]
+fn generated_sources_match_php() {
+    let path = data("context_factory_generated.json");
+    let cases: Vec<Value> = serde_json::from_str(&fs::read_to_string(path).unwrap()).unwrap();
+    let mut failures = Vec::new();
+    for case in &cases {
+        let source = case["source"].as_str().unwrap();
+        let namespace = case["namespace"].as_str().unwrap();
+        let context = ContextFactory::new().create_for_namespace(namespace, source.as_bytes());
+        if case["context_namespace"].as_str() != Some(context.get_namespace())
+            || aliases(case) != context.get_namespace_aliases()
+        {
+            failures.push(format!("{case}\n  Rust: {context:?}"));
+        }
+    }
+    assert!(
+        failures.is_empty(),
+        "{} of {} differ:\n{}",
+        failures.len(),
+        cases.len(),
+        failures.join("\n")
     );
 }

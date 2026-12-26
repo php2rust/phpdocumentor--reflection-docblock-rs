@@ -16,7 +16,7 @@ use mago_syntax::lexer::Lexer;
 use mago_syntax::settings::LexerSettings;
 use mago_syntax::token::TokenKind;
 use mago_syntax_core::input::Input;
-use php_value::Thrown;
+use php2rs_compatibility_tools::value::Thrown;
 
 use crate::Context;
 
@@ -138,7 +138,7 @@ impl ContextFactory {
                         if brace_level <= 0 && first_brace_found {
                             break;
                         }
-                        if matches!(current_token, Tok::OpenBrace) {
+                        if matches!(current_token, Tok::OpenBrace | Tok::DollarOpenBrace) {
                             first_brace_found = true;
                             brace_level += 1;
                         }
@@ -344,9 +344,11 @@ enum Tok {
     NameQualified(String),
     /// `T_NAME_FULLY_QUALIFIED`
     NameFullyQualified(String),
-    /// `'{'`, `T_CURLY_OPEN` or `T_DOLLAR_OPEN_CURLY_BRACES`: the class
-    /// scan and the `use` scan treat them the same.
+    /// `'{'` or `T_CURLY_OPEN`: the class scan and the `use` scan treat
+    /// them the same.
     OpenBrace,
+    /// `T_DOLLAR_OPEN_CURLY_BRACES`: only the class scan looks at it.
+    DollarOpenBrace,
     /// A one-character token (`'}'`, `','`, `';'`, ...).
     Char(String),
     /// Any other token.
@@ -451,10 +453,6 @@ fn php_token(
         {
             Tok::String(value.to_owned())
         }
-        // `readonly(` is a function call: `T_STRING`.
-        TokenKind::Readonly if next == Some(TokenKind::LeftParenthesis) => {
-            Tok::String(value.to_owned())
-        }
         TokenKind::NamespaceSeparator => Tok::NsSeparator(value.to_owned()),
         // `namespace\Foo` is `T_NAME_RELATIVE`.
         TokenKind::QualifiedIdentifier
@@ -466,7 +464,8 @@ fn php_token(
         }
         TokenKind::QualifiedIdentifier => Tok::NameQualified(value.to_owned()),
         TokenKind::FullyQualifiedIdentifier => Tok::NameFullyQualified(value.to_owned()),
-        TokenKind::LeftBrace | TokenKind::DollarLeftBrace => Tok::OpenBrace,
+        TokenKind::LeftBrace => Tok::OpenBrace,
+        TokenKind::DollarLeftBrace => Tok::DollarOpenBrace,
         TokenKind::RightBrace
         | TokenKind::Comma
         | TokenKind::Semicolon

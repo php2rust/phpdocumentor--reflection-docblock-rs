@@ -5,14 +5,14 @@
 
 use std::cell::RefCell;
 
-use php_value::Thrown;
-use reflection_docblock::doc_block::description::Description;
-use reflection_docblock::doc_block::description_factory::DescriptionFactory;
-use reflection_docblock::doc_block::tag::Tag;
-use reflection_docblock::doc_block::tags::factory::Factory;
-use reflection_docblock::doc_block::tags::{InvalidTag, Link};
+use php2rs_compatibility_tools::value::Thrown;
+use php2rs_phpdocumentor_reflection_docblock::doc_block::description::Description;
+use php2rs_phpdocumentor_reflection_docblock::doc_block::description_factory::DescriptionFactory;
+use php2rs_phpdocumentor_reflection_docblock::doc_block::tag::Tag;
+use php2rs_phpdocumentor_reflection_docblock::doc_block::tags::factory::Factory;
+use php2rs_phpdocumentor_reflection_docblock::doc_block::tags::{InvalidTag, Link};
+use php2rs_phpdocumentor_type_resolver::Context;
 use rstest::rstest;
-use type_resolver::Context;
 
 use crate::common::{context, description};
 

@@ -1,10 +1,10 @@
 //! Upstream: phpdocumentor/reflection-docblock tests/unit/DocBlock/Tags/Factory/MethodFactoryTest.php
 
-use php_value::Value;
-use reflection_docblock::doc_block::tags::factory::MethodFactory;
-use reflection_docblock::doc_block::tags::{Method, MethodParameter};
+use php2rs_compatibility_tools::value::Value;
+use php2rs_phpdocumentor_reflection_docblock::doc_block::tags::factory::MethodFactory;
+use php2rs_phpdocumentor_reflection_docblock::doc_block::tags::{Method, MethodParameter};
+use php2rs_phpdocumentor_type_resolver::Type;
 use rstest::rstest;
-use type_resolver::Type;
 
 use super::{give_type_resolver, supports_and_create};
 use crate::common::{boxed, description};

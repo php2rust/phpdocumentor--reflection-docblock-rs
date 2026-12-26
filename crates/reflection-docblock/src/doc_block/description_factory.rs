@@ -3,20 +3,23 @@
 //! factory.
 //!
 //! PHP's pattern for an inline tag matches nested braces with a
-//! recursive group (`(?1)`), which php2rust-regex does not translate;
-//! [`inline_tag_end()`] matches the same text by hand.
+//! recursive group (`(?1)`), which the module `regex` of
+//! `php2rs-compatibility-tools` does not translate; [`InlineTags`] matches
+//! the same text by hand.
 //!
 //! Upstream: phpdocumentor/reflection-docblock src/DocBlock/DescriptionFactory.php
 
+use std::collections::{HashMap, HashSet};
 use std::fmt;
 use std::sync::LazyLock;
 
-use php_pcre::Pcre;
-use php_value::Thrown;
-use type_resolver::Context;
+use php2rs_compatibility_tools::regex::Pcre;
+use php2rs_compatibility_tools::value::Thrown;
+use php2rs_phpdocumentor_type_resolver::Context;
 
 use crate::doc_block::description::Description;
 use crate::doc_block::tags::factory::Factory;
+use crate::stack::with_room;
 use crate::utils;
 
 static LINE_BREAK: LazyLock<Pcre> = LazyLock::new(|| utils::pattern("/\r\n?|\n/"));
@@ -51,7 +54,7 @@ impl<'a> DescriptionFactory<'a> {
         let mut tokens = lex(contents)?;
         let mut tags = Vec::new();
         for (tag_count, i) in (1..tokens.len()).step_by(2).enumerate() {
-            tags.push(self.tag_factory.create(&tokens[i], context)?);
+            tags.push(with_room(|| self.tag_factory.create(&tokens[i], context))?);
             tokens[i] = format!("%{}$s", tag_count + 1);
         }
         // In order to allow "literal" inline tags, the otherwise invalid
@@ -83,12 +86,13 @@ fn lex(contents: &str) -> Result<Vec<String>, Thrown> {
     if !contents.contains("{@") {
         return Ok(vec![contents]);
     }
+    let mut inline_tags = InlineTags::new(&contents);
     let mut tokens = Vec::new();
     let mut last = 0;
     let mut offset = 0;
     while let Some(found) = contents[offset..].find('{') {
         let start = offset + found;
-        match inline_tag_end(&contents, start) {
+        match inline_tags.end(start) {
             Some(end) => {
                 tokens.push(contents[last..start].to_owned());
                 tokens.push(contents[start + 1..end - 1].to_owned());
@@ -102,8 +106,7 @@ fn lex(contents: &str) -> Result<Vec<String>, Thrown> {
     Ok(tokens)
 }
 
-/// The end (after the `}`) of an inline tag that starts with the `{` at
-/// `start`, as PHP's pattern matches it:
+/// The ends of the inline tags in a text, as PHP's pattern matches them:
 ///
 /// ```text
 /// \{ (?!(?:@\}|@\*\}) ) (\@ [^{}]* (?: (?: \{(?1)?\} | \{ ) [^{}]* )* ) \}
@@ -112,63 +115,126 @@ fn lex(contents: &str) -> Result<Vec<String>, Thrown> {
 /// The group is greedy and backtracks: a nested `{` takes its matching
 /// `}` when it can, else stands alone; the tag ends at the last `}` that
 /// lets the whole pattern match.
-fn inline_tag_end(contents: &str, start: usize) -> Option<usize> {
-    let bytes = contents.as_bytes();
-    let rest = &bytes[start + 1..];
-    if rest.starts_with(b"@}") || rest.starts_with(b"@*}") || !rest.starts_with(b"@") {
-        return None;
+struct InlineTags<'a> {
+    bytes: &'a [u8],
+    /// For each `{` that was needed: the first of its ends. The answers
+    /// are kept, because a search without them takes a time that doubles
+    /// with each pair of braces.
+    first: HashMap<usize, Option<usize>>,
+    /// For each `{` that was needed: each `}` before which the repetitions
+    /// of the group can end when they start at this `{`, greediest first
+    /// (PCRE's backtracking order).
+    ends: HashMap<usize, Vec<usize>>,
+}
+
+impl<'a> InlineTags<'a> {
+    fn new(contents: &'a str) -> Self {
+        Self {
+            bytes: contents.as_bytes(),
+            first: HashMap::new(),
+            ends: HashMap::new(),
+        }
     }
-    // Every way group 1 can end, starting after the `@`; the pattern then
-    // needs a `}` there. The first (greediest) one wins.
-    group_ends(bytes, start + 2)
-        .into_iter()
-        .find(|&end| bytes.get(end) == Some(&b'}'))
-        .map(|end| end + 1)
-}
 
-/// The positions where `[^{}]* (?: (?: \{(?1)?\} | \{ ) [^{}]* )*` can
-/// end when it starts at `pos`, greediest first (PCRE's backtracking
-/// order).
-fn group_ends(bytes: &[u8], pos: usize) -> Vec<usize> {
-    let mut ends = Vec::new();
-    let text_end = skip_text(bytes, pos);
-    repetitions(bytes, text_end, &mut ends);
-    ends
-}
-
-/// `[^{}]*`: possessive in effect (no `{` or `}` can follow inside).
-const fn skip_text(bytes: &[u8], mut pos: usize) -> usize {
-    while pos < bytes.len() && bytes[pos] != b'{' && bytes[pos] != b'}' {
-        pos += 1;
+    /// The end (after the `}`) of an inline tag that starts with the `{`
+    /// at `start`.
+    fn end(&mut self, start: usize) -> Option<usize> {
+        let rest = &self.bytes[start + 1..];
+        if rest.starts_with(b"@}") || rest.starts_with(b"@*}") || !rest.starts_with(b"@") {
+            return None;
+        }
+        self.first_from(start + 2).map(|end| end + 1)
     }
-    pos
-}
 
-/// `(?: (?: \{(?1)?\} | \{ ) [^{}]* )*` from `pos`: the ends of every
-/// number of repetitions, most repetitions (and the first alternatives)
-/// first; zero repetitions (`pos`) last.
-fn repetitions(bytes: &[u8], pos: usize, ends: &mut Vec<usize>) {
-    if bytes.get(pos) == Some(&b'{') {
-        // `\{(?1)\}` for each way the recursion can end, then `\{\}`, then
-        // a lone `\{`.
-        let mut after_braces = Vec::new();
-        if bytes.get(pos + 1) == Some(&b'@') {
-            for end in group_ends(bytes, pos + 2) {
-                if bytes.get(end) == Some(&b'}') {
-                    after_braces.push(end + 1);
+    /// The position of the next `{` or `}`.
+    fn next_brace(&self, position: usize) -> Option<usize> {
+        self.bytes[position..]
+            .iter()
+            .position(|&b| b == b'{' || b == b'}')
+            .map(|i| position + i)
+    }
+
+    /// The first end of `[^{}]* (?: (?: \{(?1)?\} | \{ ) [^{}]* )*` from
+    /// `position`: where the group ends if nothing after it fails.
+    fn first_from(&mut self, position: usize) -> Option<usize> {
+        let brace = self.next_brace(position)?;
+        if self.bytes[brace] == b'}' {
+            return Some(brace);
+        }
+        if let Some(&first) = self.first.get(&brace) {
+            return first;
+        }
+        let first = with_room(|| self.find_first(brace));
+        self.first.insert(brace, first);
+        first
+    }
+
+    /// The first end for the `{` at `position`: after `\{(?1)\}` for each
+    /// way the recursion can end, then after `\{\}`, then after a lone
+    /// `\{`.
+    fn find_first(&mut self, position: usize) -> Option<usize> {
+        match self.bytes.get(position + 1) {
+            Some(b'@') => {
+                if let Some(end) = self.first_from(position + 2) {
+                    if let Some(first) = self.first_from(end + 1) {
+                        return Some(first);
+                    }
+                    for end in self.ends_from(position + 2).into_iter().skip(1) {
+                        if let Some(first) = self.first_from(end + 1) {
+                            return Some(first);
+                        }
+                    }
                 }
             }
+            Some(b'}') => {
+                if let Some(first) = self.first_from(position + 2) {
+                    return Some(first);
+                }
+            }
+            _ => {}
         }
-        if bytes.get(pos + 1) == Some(&b'}') {
-            after_braces.push(pos + 2);
-        }
-        after_braces.push(pos + 1);
-        for after in after_braces {
-            let text_end = skip_text(bytes, after);
-            repetitions(bytes, text_end, ends);
-        }
+        self.first_from(position + 1)
     }
-    ends.push(pos);
+
+    /// All the ends from `position`, in the order of
+    /// [`InlineTags::find_first`].
+    fn ends_from(&mut self, position: usize) -> Vec<usize> {
+        let Some(brace) = self.next_brace(position) else {
+            return Vec::new();
+        };
+        if self.bytes[brace] == b'}' {
+            return vec![brace];
+        }
+        if let Some(ends) = self.ends.get(&brace) {
+            return ends.clone();
+        }
+        let ends = with_room(|| self.find_ends(brace));
+        self.ends.insert(brace, ends.clone());
+        ends
+    }
+
+    /// All the ends for the `{` at `position`.
+    fn find_ends(&mut self, position: usize) -> Vec<usize> {
+        let mut after_braces = Vec::new();
+        match self.bytes.get(position + 1) {
+            Some(b'@') => {
+                after_braces.extend(self.ends_from(position + 2).iter().map(|end| end + 1));
+            }
+            Some(b'}') => after_braces.push(position + 2),
+            _ => {}
+        }
+        after_braces.push(position + 1);
+        let mut seen = HashSet::new();
+        let mut ends = Vec::new();
+        for after in after_braces {
+            ends.extend(
+                self.ends_from(after)
+                    .into_iter()
+                    .filter(|&end| seen.insert(end)),
+            );
+        }
+        ends
+    }
 }
 
 /// `removeSuperfluousStartingWhitespace($contents)`: the common

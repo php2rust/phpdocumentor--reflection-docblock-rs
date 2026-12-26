@@ -10,7 +10,7 @@ macro_rules! variable_tag {
         #[derive(Debug, Clone, PartialEq)]
         pub struct $name {
             variable_name: String,
-            r#type: Option<::type_resolver::Type>,
+            r#type: Option<::php2rs_phpdocumentor_type_resolver::Type>,
             description: Option<$crate::doc_block::description::Description>,
         }
 
@@ -19,7 +19,7 @@ macro_rules! variable_tag {
             #[must_use]
             pub fn new(
                 variable_name: &str,
-                r#type: Option<::type_resolver::Type>,
+                r#type: Option<::php2rs_phpdocumentor_type_resolver::Type>,
                 description: Option<$crate::doc_block::description::Description>,
             ) -> Self {
                 Self {
@@ -40,7 +40,7 @@ macro_rules! variable_tag {
             /// # Errors
             ///
             /// Always: a `CannotCreateTag`.
-            pub fn create(body: &str) -> Result<Self, ::php_value::Thrown> {
+            pub fn create(body: &str) -> Result<Self, ::php2rs_compatibility_tools::value::Thrown> {
                 Err($crate::doc_block::tags::typed::create_typed_tag(body))
             }
         }
@@ -79,7 +79,7 @@ macro_rules! variable_tag {
         }
 
         impl $crate::doc_block::tag::TagWithType for $name {
-            fn get_type(&self) -> Option<&::type_resolver::Type> {
+            fn get_type(&self) -> Option<&::php2rs_phpdocumentor_type_resolver::Type> {
                 self.r#type.as_ref()
             }
         }

@@ -6,13 +6,15 @@
 
 use std::fmt;
 
-use php_value::Thrown;
-use phpdoc_parser::ParserConfig;
-use phpdoc_parser::ast::php_doc::PhpDocTagValueNode;
-use phpdoc_parser::ast::{AttributeValue, Node};
-use phpdoc_parser::lexer::{Lexer, Token, TokenKind};
-use phpdoc_parser::parser::{ConstExprParser, PhpDocParser, TokenIterator, TypeParser};
-use type_resolver::Context;
+use php2rs_compatibility_tools::value::Thrown;
+use php2rs_phpdocumentor_type_resolver::Context;
+use php2rs_phpstan_phpdoc_parser::ParserConfig;
+use php2rs_phpstan_phpdoc_parser::ast::php_doc::PhpDocTagValueNode;
+use php2rs_phpstan_phpdoc_parser::ast::{AttributeValue, Node};
+use php2rs_phpstan_phpdoc_parser::lexer::{Lexer, Token, TokenKind};
+use php2rs_phpstan_phpdoc_parser::parser::{
+    ConstExprParser, PhpDocParser, TokenIterator, TypeParser,
+};
 
 use crate::doc_block::description_factory::DescriptionFactory;
 use crate::doc_block::tag::Tag;

@@ -1,8 +1,8 @@
 //! Upstream: phpdocumentor/reflection-docblock tests/unit/DocBlock/Tags/ExampleTest.php
 
-use reflection_docblock::doc_block::tag::Tag;
-use reflection_docblock::doc_block::tags::Example;
-use reflection_docblock::exception::is_invalid_argument;
+use php2rs_phpdocumentor_reflection_docblock::doc_block::tag::Tag;
+use php2rs_phpdocumentor_reflection_docblock::doc_block::tags::Example;
+use php2rs_phpdocumentor_reflection_docblock::exception::is_invalid_argument;
 use rstest::rstest;
 
 #[expect(

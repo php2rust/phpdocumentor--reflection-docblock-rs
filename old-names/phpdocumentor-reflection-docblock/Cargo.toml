@@ -1,0 +1,16 @@
+[package]
+name = "phpdocumentor-reflection-docblock"
+version = "0.1.0"
+edition = "2024"
+license = "MIT"
+publish = false
+description = "The old name of php2rs-phpdocumentor-reflection-docblock; use that crate instead"
+
+[lib]
+name = "reflection_docblock"
+
+[dependencies]
+php2rs-phpdocumentor-reflection-docblock = { path = "../../crates/reflection-docblock", default-features = false }
+
+[lints]
+workspace = true

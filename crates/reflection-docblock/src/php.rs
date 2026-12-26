@@ -1,16 +1,15 @@
-//! PHP functions that php2rust-compatibility-tools does not have.
+//! PHP functions that `php2rs-compatibility-tools` does not have.
 //!
-//! At the pinned revision these are `preg_split()`, `vsprintf()`
-//! with `%s` conversions, `wordwrap()`, `var_export()` of a scalar and
-//! `filter_var($value, FILTER_VALIDATE_EMAIL)`. Written from PHP's manual
-//! and checked against PHP 8.4.27 (tests/data/php.json). What is not
+//! At the pinned revision these are `preg_split()`, `vsprintf()` with `%s`
+//! conversions, `wordwrap()` and `var_export()` of a scalar. Written from PHP's manual
+//! and checked against PHP 8.4.27 (`tests/data/doc_blocks.json`). What is not
 //! reproduced is refused, never approximated.
 //!
 //! Upstream: none
 
-use php_pcre::Pcre;
-use php_value::Thrown;
-use php_value::numeric::var_export_float;
+use php2rs_compatibility_tools::regex::Pcre;
+use php2rs_compatibility_tools::value::Thrown;
+use php2rs_compatibility_tools::value::numeric::var_export_float;
 
 use crate::exception::{PregError, pcre_exception_from_php_error};
 
@@ -195,45 +194,4 @@ pub fn var_export(value: Scalar<'_>) -> String {
             format!("'{}'", escaped.replace('\0', "' . \"\\0\" . '"))
         }
     }
-}
-
-/// `filter_var($email, FILTER_VALIDATE_EMAIL) !== false`.
-///
-/// This port knows an address with a dot-atom local part and a host name: at most 64 bytes before
-/// the `@`, ASCII "atext" characters in dot-separated atoms, then labels
-/// of letters, digits and inner hyphens (at most 63 bytes each).
-///
-/// # Errors
-///
-/// An `Unsupported` error for a quoted local part (`"..."@`) or an
-/// address literal (`@[...]`), which PHP also accepts but this port does
-/// not reproduce.
-pub fn validate_email(email: &str) -> Result<bool, Thrown> {
-    let Some((local, domain)) = email.rsplit_once('@') else {
-        return Ok(false);
-    };
-    if local.starts_with('"') || domain.starts_with('[') {
-        return Err(Thrown::new(
-            "Unsupported",
-            format!(
-                "FILTER_VALIDATE_EMAIL of a quoted local part or an address literal is not reproduced by this port: {email}"
-            ),
-            0,
-        ));
-    }
-    let atext = |c: char| c.is_ascii_alphanumeric() || "!#$%&'*+/=?^_`{|}~-".contains(c);
-    let local_ok = !local.is_empty()
-        && local.len() <= 64
-        && local
-            .split('.')
-            .all(|atom| !atom.is_empty() && atom.chars().all(atext));
-    let label_ok = |label: &str| {
-        !label.is_empty()
-            && label.len() <= 63
-            && !label.starts_with('-')
-            && !label.ends_with('-')
-            && label.chars().all(|c| c.is_ascii_alphanumeric() || c == '-')
-    };
-    let domain_ok = !domain.is_empty() && domain.len() <= 253 && domain.split('.').all(label_ok);
-    Ok(local_ok && domain_ok)
 }

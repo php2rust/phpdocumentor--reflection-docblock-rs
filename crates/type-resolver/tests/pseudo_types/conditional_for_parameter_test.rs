@@ -2,9 +2,9 @@
 //!
 //! Upstream: phpdocumentor/type-resolver tests/unit/PseudoTypes/ConditionalForParameterTest.php
 
+use php2rs_phpdocumentor_type_resolver::Type;
+use php2rs_phpdocumentor_type_resolver::types::ConditionalForParameter;
 use rstest::rstest;
-use type_resolver::Type;
-use type_resolver::types::ConditionalForParameter;
 
 fn conditional(negated: bool, parameter_name: &str) -> Type {
     Type::ConditionalForParameter(ConditionalForParameter {

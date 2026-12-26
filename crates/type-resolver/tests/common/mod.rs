@@ -7,8 +7,8 @@
     reason = "test helpers may panic, as test functions may"
 )]
 
-use reflection_common::Fqsen;
-use type_resolver::Type;
+use php2rs_phpdocumentor_reflection_common::Fqsen;
+use php2rs_phpdocumentor_type_resolver::Type;
 
 /// `new Fqsen($fqsen)`.
 pub fn fqsen(fqsen: &str) -> Fqsen {

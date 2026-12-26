@@ -1,8 +1,8 @@
 //! Upstream: phpdocumentor/reflection-docblock tests/unit/DocBlock/Tags/AuthorTest.php
 
-use reflection_docblock::doc_block::tag::Tag;
-use reflection_docblock::doc_block::tags::Author;
-use reflection_docblock::exception::is_invalid_argument;
+use php2rs_phpdocumentor_reflection_docblock::doc_block::tag::Tag;
+use php2rs_phpdocumentor_reflection_docblock::doc_block::tags::Author;
+use php2rs_phpdocumentor_reflection_docblock::exception::is_invalid_argument;
 use rstest::rstest;
 
 use crate::common::RenderedOutput;

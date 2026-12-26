@@ -21,15 +21,17 @@ mod template_factory_test;
 mod throws_factory_test;
 mod var_factory_test;
 
-use phpdoc_parser::ParserConfig;
-use phpdoc_parser::ast::php_doc::{PhpDocTagNode, PhpDocTagValueNode};
-use phpdoc_parser::ast::{AttributeValue, Node};
-use phpdoc_parser::lexer::Lexer;
-use phpdoc_parser::parser::{ConstExprParser, PhpDocParser, TokenIterator, TypeParser};
-use reflection_docblock::doc_block::description_factory::DescriptionFactory;
-use reflection_docblock::doc_block::tag::Tag;
-use reflection_docblock::doc_block::tags::factory::PHPStanFactory;
-use type_resolver::{Context, FqsenResolver, TypeResolver};
+use php2rs_phpdocumentor_reflection_docblock::doc_block::description_factory::DescriptionFactory;
+use php2rs_phpdocumentor_reflection_docblock::doc_block::tag::Tag;
+use php2rs_phpdocumentor_reflection_docblock::doc_block::tags::factory::PHPStanFactory;
+use php2rs_phpdocumentor_type_resolver::{Context, FqsenResolver, TypeResolver};
+use php2rs_phpstan_phpdoc_parser::ParserConfig;
+use php2rs_phpstan_phpdoc_parser::ast::php_doc::{PhpDocTagNode, PhpDocTagValueNode};
+use php2rs_phpstan_phpdoc_parser::ast::{AttributeValue, Node};
+use php2rs_phpstan_phpdoc_parser::lexer::Lexer;
+use php2rs_phpstan_phpdoc_parser::parser::{
+    ConstExprParser, PhpDocParser, TokenIterator, TypeParser,
+};
 
 use crate::common::tag_factory;
 

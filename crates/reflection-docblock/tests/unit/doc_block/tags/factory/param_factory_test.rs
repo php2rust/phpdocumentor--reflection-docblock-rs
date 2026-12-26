@@ -1,10 +1,10 @@
 //! Upstream: phpdocumentor/reflection-docblock tests/unit/DocBlock/Tags/Factory/ParamFactoryTest.php
 
-use reflection_docblock::doc_block::tag::Tag;
-use reflection_docblock::doc_block::tags::factory::ParamFactory;
-use reflection_docblock::doc_block::tags::{InvalidTag, Param};
+use php2rs_phpdocumentor_reflection_docblock::doc_block::tag::Tag;
+use php2rs_phpdocumentor_reflection_docblock::doc_block::tags::factory::ParamFactory;
+use php2rs_phpdocumentor_reflection_docblock::doc_block::tags::{InvalidTag, Param};
+use php2rs_phpdocumentor_type_resolver::Type;
 use rstest::rstest;
-use type_resolver::Type;
 
 use super::{give_type_resolver, supports_and_create};
 use crate::common::{boxed, description, object};

@@ -4,8 +4,8 @@
 //!
 //! Upstream: phpdocumentor/type-resolver src/FqsenResolver.php
 
-use php_value::Thrown;
-use reflection_common::Fqsen;
+use php2rs_compatibility_tools::value::Thrown;
+use php2rs_phpdocumentor_reflection_common::Fqsen;
 
 use crate::Context;
 

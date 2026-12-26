@@ -7,10 +7,10 @@
 //!
 //! Upstream: phpdocumentor/reflection-docblock src/DocBlock/Tags/Factory/ExtendsFactory.php src/DocBlock/Tags/Factory/ImplementsFactory.php src/DocBlock/Tags/Factory/MixinFactory.php src/DocBlock/Tags/Factory/ReturnFactory.php src/DocBlock/Tags/Factory/ThrowsFactory.php src/DocBlock/Tags/Factory/PropertyFactory.php src/DocBlock/Tags/Factory/PropertyReadFactory.php src/DocBlock/Tags/Factory/PropertyWriteFactory.php src/DocBlock/Tags/Factory/VarFactory.php
 
-use php_value::Thrown;
-use phpdoc_parser::ast::php_doc::{PhpDocTagNode, PhpDocTagValueNode};
-use phpdoc_parser::ast::types::TypeNode;
-use type_resolver::{Context, TypeResolver};
+use php2rs_compatibility_tools::value::Thrown;
+use php2rs_phpdocumentor_type_resolver::{Context, TypeResolver};
+use php2rs_phpstan_phpdoc_parser::ast::php_doc::{PhpDocTagNode, PhpDocTagValueNode};
+use php2rs_phpstan_phpdoc_parser::ast::types::TypeNode;
 
 use crate::doc_block::description_factory::DescriptionFactory;
 use crate::doc_block::tag::Tag;

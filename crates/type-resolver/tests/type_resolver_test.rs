@@ -1,10 +1,5 @@
 //! Port of TypeResolverTest.php.
 //!
-//! The deprecation checks of `testTypeBuilding` and
-//! `testTypeBuildingThrowsError` (`VerifyDeprecations`) are left out:
-//! doctrine/deprecations is not ported, and the resolver reports nothing.
-//! The resolved types are checked as upstream does.
-//!
 //! Upstream: phpdocumentor/type-resolver tests/unit/TypeResolverTest.php
 
 #![expect(
@@ -12,14 +7,30 @@
     reason = "test helpers may panic, as test functions may"
 )]
 
-use rstest::rstest;
-use type_resolver::types::{
+use php2rs_doctrine_deprecations::VerifyDeprecations;
+use php2rs_phpdocumentor_type_resolver::types::{
     Callable, CallableParameter, Conditional, ConditionalForParameter, ParameterFlags, ShapeItem,
     aggregated_get,
 };
-use type_resolver::{Context, Type, TypeResolver};
+use php2rs_phpdocumentor_type_resolver::{Context, Type, TypeResolver};
+use rstest::rstest;
 
 use crate::common::{fqsen, object};
+
+/// The link of the deprecation of a legacy nullable type.
+const LEGACY_NULLABLE: &str = "https://github.com/phpDocumentor/TypeResolver/issues/184";
+
+/// `$fixture->resolve($type, new Context('phpDocumentor'))`, with the checks
+/// of the `VerifyDeprecations` trait around it.
+fn resolve(ty: &str, expect: fn(&mut VerifyDeprecations, &str)) -> Type {
+    let mut verify = VerifyDeprecations::enable_deprecation_tracking();
+    expect(&mut verify, LEGACY_NULLABLE);
+    let actual = TypeResolver::default()
+        .resolve(ty, Some(&context("phpDocumentor")))
+        .unwrap();
+    verify.verify_deprecations_are_triggered();
+    actual
+}
 
 fn context(namespace: &str) -> Context {
     Context::new(namespace, Vec::new())
@@ -855,11 +866,10 @@ fn testArrayKeyValueSpecification() {
     Type::ListShape(vec![ShapeItem::new(None, Some(Type::IntegerValue(1)), false)])
 )]
 fn testTypeBuilding(#[case] ty: &str, #[case] expected: Type) {
-    let fixture = TypeResolver::default();
-
-    let actual = fixture
-        .resolve(ty, Some(&context("phpDocumentor")))
-        .unwrap();
+    let actual = resolve(
+        ty,
+        VerifyDeprecations::expect_no_deprecation_with_identifier,
+    );
 
     assert_eq!(actual, expected);
 }
@@ -873,11 +883,7 @@ fn testTypeBuilding(#[case] ty: &str, #[case] expected: Type) {
 #[case::nullable_and_bool_or_class("?string&bool|Foo")]
 #[case::nullable_and_nullable_or_null("?string&?bool|null")]
 fn testTypeBuildingThrowsError(#[case] ty: &str) {
-    let fixture = TypeResolver::default();
-
-    let actual = fixture
-        .resolve(ty, Some(&context("phpDocumentor")))
-        .unwrap();
+    let actual = resolve(ty, VerifyDeprecations::expect_deprecation_with_identifier);
 
     assert_eq!(actual, Type::nullable(Type::String));
 }
@@ -890,4 +896,15 @@ fn testCreateTypeFromNull() {
         fixture.create_type(None, &context("")).unwrap(),
         Type::Mixed
     );
+}
+
+/// PHP has no limit for the nesting of a type. A thread's stack has one.
+#[test]
+fn a_type_can_be_nested_deeply() {
+    let depth = 1000;
+    let text = format!("{}int{}", "list<".repeat(depth), ">".repeat(depth));
+
+    let ty = TypeResolver::default().resolve(&text, None).unwrap();
+
+    assert_eq!(text, ty.to_string());
 }

@@ -9,16 +9,18 @@
 
 use std::collections::HashMap;
 
-use php_value::Thrown;
-use php_value::numeric::{string_to_float, string_to_int};
-use phpdoc_parser::ParserConfig;
-use phpdoc_parser::ast::const_expr::ConstExprNode;
-use phpdoc_parser::ast::types::{
+use php2rs_compatibility_tools::value::Thrown;
+use php2rs_compatibility_tools::value::numeric::{string_to_float, string_to_int};
+use php2rs_doctrine_deprecations::Deprecation;
+use php2rs_phpstan_phpdoc_parser::ParserConfig;
+use php2rs_phpstan_phpdoc_parser::ast::const_expr::ConstExprNode;
+use php2rs_phpstan_phpdoc_parser::ast::types::{
     ArrayShapeKind, CallableTypeNode, ConstTypeNode, GenericTypeNode, TypeNode,
 };
-use phpdoc_parser::lexer::Lexer;
-use phpdoc_parser::parser::{ConstExprParser, TokenIterator, TypeParser};
+use php2rs_phpstan_phpdoc_parser::lexer::{Lexer, TokenKind};
+use php2rs_phpstan_phpdoc_parser::parser::{ConstExprParser, TokenIterator, TypeParser};
 
+use crate::stack::with_room;
 use crate::types::{
     Callable, CallableParameter, Conditional, ConditionalForParameter, ListTypes, ParameterFlags,
     ShapeItem,
@@ -154,7 +156,18 @@ impl TypeResolver {
             .type_parser
             .parse(&mut tokens)
             .map_err(|e| runtime_exception(e.get_message().to_owned()))?;
-        self.create_type(Some(&ast), context)
+        let ty = self.create_type(Some(&ast), context)?;
+
+        if tokens.is_current_token_type(&[TokenKind::Union, TokenKind::Intersection]) {
+            Deprecation::trigger(
+                "phpdocumentor/type-resolver",
+                "https://github.com/phpDocumentor/TypeResolver/issues/184",
+                "Legacy nullable type detected, please update your code as
+                you are using nullable types in a docblock. support is removed in v2.0.0",
+            )?;
+        }
+
+        Ok(ty)
     }
 
     /// `createType($type, $context)`.
@@ -166,15 +179,21 @@ impl TypeResolver {
         let Some(ty) = ty else {
             return Ok(Type::Mixed);
         };
+        with_room(|| self.create(ty, context))
+    }
+
+    fn create(&self, ty: &TypeNode, context: &Context) -> Result<Type, Thrown> {
         Ok(match ty {
-            TypeNode::Array(node) => Type::array(Some(self.create(&node.r#type, context)?), None),
+            TypeNode::Array(node) => {
+                Type::array(Some(self.create_type(Some(&node.r#type), context)?), None)
+            }
             TypeNode::ArrayShape(node) => match node.kind {
                 ArrayShapeKind::Array => Type::ArrayShape(
                     node.items
                         .iter()
                         .map(|item| {
                             let key = item.key_name.as_ref().map(ToString::to_string);
-                            let value = self.create(&item.value_type, context)?;
+                            let value = self.create_type(Some(&item.value_type), context)?;
                             Ok(ShapeItem::new(key.as_deref(), Some(value), item.optional))
                         })
                         .collect::<Result<_, Thrown>>()?,
@@ -183,7 +202,7 @@ impl TypeResolver {
                     node.items
                         .iter()
                         .map(|item| {
-                            let value = self.create(&item.value_type, context)?;
+                            let value = self.create_type(Some(&item.value_type), context)?;
                             Ok(ShapeItem::new(None, Some(value), item.optional))
                         })
                         .collect::<Result<_, Thrown>>()?,
@@ -197,7 +216,7 @@ impl TypeResolver {
                     .iter()
                     .map(|item| {
                         let key = item.key_name.to_string();
-                        let value = self.create(&item.value_type, context)?;
+                        let value = self.create_type(Some(&item.value_type), context)?;
                         Ok(ShapeItem::new(Some(&key), Some(value), item.optional))
                     })
                     .collect::<Result<_, Thrown>>()?,
@@ -209,37 +228,35 @@ impl TypeResolver {
             TypeNode::Intersection(node) => {
                 Type::intersection(self.create_aggregated_parts(&node.types, context)?)
             }
-            TypeNode::Nullable(node) => Type::nullable(self.create(&node.r#type, context)?),
+            TypeNode::Nullable(node) => {
+                Type::nullable(self.create_type(Some(&node.r#type), context)?)
+            }
             TypeNode::Union(node) => {
                 Type::compound(self.create_aggregated_parts(&node.types, context)?)
             }
             TypeNode::This(_) => Type::This,
             TypeNode::Conditional(node) => Type::Conditional(Conditional {
                 negated: node.negated,
-                subject_type: Box::new(self.create(&node.subject_type, context)?),
-                target_type: Box::new(self.create(&node.target_type, context)?),
-                if_type: Box::new(self.create(&node.r#if, context)?),
-                else_type: Box::new(self.create(&node.r#else, context)?),
+                subject_type: Box::new(self.create_type(Some(&node.subject_type), context)?),
+                target_type: Box::new(self.create_type(Some(&node.target_type), context)?),
+                if_type: Box::new(self.create_type(Some(&node.r#if), context)?),
+                else_type: Box::new(self.create_type(Some(&node.r#else), context)?),
             }),
             TypeNode::ConditionalForParameter(node) => {
                 Type::ConditionalForParameter(ConditionalForParameter {
                     negated: node.negated,
                     parameter_name: node.parameter_name.get(1..).unwrap_or_default().to_owned(),
-                    target_type: Box::new(self.create(&node.target_type, context)?),
-                    if_type: Box::new(self.create(&node.r#if, context)?),
-                    else_type: Box::new(self.create(&node.r#else, context)?),
+                    target_type: Box::new(self.create_type(Some(&node.target_type), context)?),
+                    if_type: Box::new(self.create_type(Some(&node.r#if), context)?),
+                    else_type: Box::new(self.create_type(Some(&node.r#else), context)?),
                 })
             }
             TypeNode::OffsetAccess(node) => Type::OffsetAccess {
-                ty: Box::new(self.create(&node.r#type, context)?),
-                offset: Box::new(self.create(&node.offset, context)?),
+                ty: Box::new(self.create_type(Some(&node.r#type), context)?),
+                offset: Box::new(self.create_type(Some(&node.offset), context)?),
             },
             _ => Type::Mixed,
         })
-    }
-
-    fn create(&self, ty: &TypeNode, context: &Context) -> Result<Type, Thrown> {
-        self.create_type(Some(ty), context)
     }
 
     /// The parts of a union or intersection: a union or intersection
@@ -252,7 +269,7 @@ impl TypeResolver {
         nodes
             .iter()
             .map(|node| {
-                let ty = self.create(node, context)?;
+                let ty = self.create_type(Some(node), context)?;
                 Ok(if ty.is_aggregated_type() {
                     Type::expression(ty)
                 } else {
@@ -311,7 +328,7 @@ impl TypeResolver {
             "static" => Type::Static(self.create_types(&ty.generic_types, context)?),
             "self" => Type::SelfType(self.create_types(&ty.generic_types, context)?),
             _ => {
-                let main_type = self.create(&ty.r#type, context)?;
+                let main_type = self.create_type(Some(&ty.r#type), context)?;
                 let Type::Object(fqsen) = main_type else {
                     return Err(runtime_exception(format!(
                         "{main_type} is an unsupported generic"
@@ -346,7 +363,7 @@ impl TypeResolver {
             .map(|param| {
                 let name = param.parameter_name.trim_matches('$');
                 Ok(CallableParameter::new(
-                    self.create(&param.r#type, context)?,
+                    self.create_type(Some(&param.r#type), context)?,
                     (!param.parameter_name.is_empty()).then_some(name),
                     ParameterFlags {
                         is_reference: param.is_reference,
@@ -359,7 +376,7 @@ impl TypeResolver {
         Ok(Type::Callable(Callable::new(
             &ty.identifier.to_string(),
             parameters,
-            Some(self.create(&ty.return_type, context)?),
+            Some(self.create_type(Some(&ty.return_type), context)?),
         )))
     }
 
@@ -412,7 +429,7 @@ impl TypeResolver {
     fn create_types(&self, nodes: &[TypeNode], context: &Context) -> Result<Vec<Type>, Thrown> {
         nodes
             .iter()
-            .map(|node| self.create(node, context))
+            .map(|node| self.create_type(Some(node), context))
             .collect()
     }
 }

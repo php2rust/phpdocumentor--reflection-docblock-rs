@@ -1,9 +1,9 @@
 //! Upstream: phpdocumentor/reflection-docblock tests/unit/DocBlock/Tags/Factory/PropertyFactoryTest.php
 
-use reflection_docblock::doc_block::tags::Property;
-use reflection_docblock::doc_block::tags::factory::PropertyFactory;
+use php2rs_phpdocumentor_reflection_docblock::doc_block::tags::Property;
+use php2rs_phpdocumentor_reflection_docblock::doc_block::tags::factory::PropertyFactory;
 #[allow(unused_imports, reason = "some expectations name no type")]
-use type_resolver::Type;
+use php2rs_phpdocumentor_type_resolver::Type;
 
 use super::{give_type_resolver, supports_and_create};
 #[allow(unused_imports, reason = "some expectations need no helper")]

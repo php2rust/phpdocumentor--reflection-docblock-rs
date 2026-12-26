@@ -1,9 +1,9 @@
 //! Upstream: phpdocumentor/reflection-docblock tests/unit/DocBlock/DescriptionTest.php
 
-use reflection_docblock::doc_block::description::Description;
-use reflection_docblock::doc_block::tag::Tag;
-use reflection_docblock::doc_block::tags::Generic;
-use reflection_docblock::doc_block::tags::formatter::Formatter;
+use php2rs_phpdocumentor_reflection_docblock::doc_block::description::Description;
+use php2rs_phpdocumentor_reflection_docblock::doc_block::tag::Tag;
+use php2rs_phpdocumentor_reflection_docblock::doc_block::tags::Generic;
+use php2rs_phpdocumentor_reflection_docblock::doc_block::tags::formatter::Formatter;
 
 use crate::common::description;
 

@@ -4,11 +4,13 @@
 
 use std::ptr;
 
-use reflection_common::Location;
-use reflection_docblock::DocBlock;
-use reflection_docblock::doc_block::tag::Tag;
-use reflection_docblock::doc_block::tags::{Author, Deprecated, Generic, Return_, Var_};
-use type_resolver::{Context, Type};
+use php2rs_phpdocumentor_reflection_common::Location;
+use php2rs_phpdocumentor_reflection_docblock::DocBlock;
+use php2rs_phpdocumentor_reflection_docblock::doc_block::tag::Tag;
+use php2rs_phpdocumentor_reflection_docblock::doc_block::tags::{
+    Author, Deprecated, Generic, Return_, Var_,
+};
+use php2rs_phpdocumentor_type_resolver::{Context, Type};
 
 use crate::common::{boxed, description};
 

@@ -1,10 +1,12 @@
 //! Upstream: phpdocumentor/reflection-docblock tests/integration/TypedTagsTest.php
 
-use reflection_docblock::doc_block::tag::TagWithType;
-use reflection_docblock::doc_block::tags::{InvalidTag, Method, Param, Var_};
+use php2rs_phpdocumentor_reflection_docblock::doc_block::tag::TagWithType;
+use php2rs_phpdocumentor_reflection_docblock::doc_block::tags::{InvalidTag, Method, Param, Var_};
+use php2rs_phpdocumentor_type_resolver::Type;
+use php2rs_phpdocumentor_type_resolver::types::{
+    Callable, CallableParameter, ParameterFlags, ShapeItem,
+};
 use rstest::rstest;
-use type_resolver::Type;
-use type_resolver::types::{Callable, CallableParameter, ParameterFlags, ShapeItem};
 
 use crate::common::{doc_block_factory, downcast, fqsen, object};
 

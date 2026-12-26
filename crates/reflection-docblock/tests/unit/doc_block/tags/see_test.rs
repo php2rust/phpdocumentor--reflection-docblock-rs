@@ -3,12 +3,12 @@
 //! PHP mocks the description factory and the resolver; here they are
 //! real ones, which give the same results for these inputs.
 
-use reflection_docblock::doc_block::description_factory::DescriptionFactory;
-use reflection_docblock::doc_block::tag::Tag;
-use reflection_docblock::doc_block::tags::See;
-use reflection_docblock::doc_block::tags::reference::{Reference, Url};
-use reflection_docblock::exception::is_invalid_argument;
-use type_resolver::FqsenResolver;
+use php2rs_phpdocumentor_reflection_docblock::doc_block::description_factory::DescriptionFactory;
+use php2rs_phpdocumentor_reflection_docblock::doc_block::tag::Tag;
+use php2rs_phpdocumentor_reflection_docblock::doc_block::tags::See;
+use php2rs_phpdocumentor_reflection_docblock::doc_block::tags::reference::{Reference, Url};
+use php2rs_phpdocumentor_reflection_docblock::exception::is_invalid_argument;
+use php2rs_phpdocumentor_type_resolver::FqsenResolver;
 
 use crate::common::{RenderedOutput, context, description, fqsen, tag_factory};
 

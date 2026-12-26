@@ -5,9 +5,9 @@
 //! holds no closures or resources, so the two tests of that are n/a; the
 //! error chain is kept as given.
 
-use php_value::Thrown;
-use reflection_docblock::doc_block::tag::Tag;
-use reflection_docblock::doc_block::tags::InvalidTag;
+use php2rs_compatibility_tools::value::Thrown;
+use php2rs_phpdocumentor_reflection_docblock::doc_block::tag::Tag;
+use php2rs_phpdocumentor_reflection_docblock::doc_block::tags::InvalidTag;
 
 #[test]
 fn testCreationWithoutError() {

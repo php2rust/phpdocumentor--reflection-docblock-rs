@@ -5,9 +5,9 @@
 use std::fmt;
 use std::sync::LazyLock;
 
-use php_pcre::Pcre;
-use php_value::Thrown;
-use php_value::url::rawurlencode;
+use php2rs_compatibility_tools::regex::Pcre;
+use php2rs_compatibility_tools::value::Thrown;
+use php2rs_compatibility_tools::value::url::rawurlencode;
 
 use crate::assert;
 use crate::doc_block::tag::{Tag, tag_boilerplate};

@@ -2,8 +2,8 @@
 //!
 //! Upstream: phpdocumentor/type-resolver tests/unit/NumericResolverTest.php
 
-use type_resolver::types::aggregated_contains;
-use type_resolver::{Context, Type, TypeResolver};
+use php2rs_phpdocumentor_type_resolver::types::aggregated_contains;
+use php2rs_phpdocumentor_type_resolver::{Context, Type, TypeResolver};
 
 #[test]
 fn testResolvingIntRange() {

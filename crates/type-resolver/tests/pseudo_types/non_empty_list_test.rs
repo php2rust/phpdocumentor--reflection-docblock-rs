@@ -2,8 +2,8 @@
 //!
 //! Upstream: phpdocumentor/type-resolver tests/unit/PseudoTypes/NonEmptyListTest.php
 
+use php2rs_phpdocumentor_type_resolver::Type;
 use rstest::rstest;
-use type_resolver::Type;
 
 #[test]
 fn testCreateWithoutParams() {

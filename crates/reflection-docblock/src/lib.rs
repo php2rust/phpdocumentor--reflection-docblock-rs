@@ -8,6 +8,7 @@ pub mod doc_block;
 pub mod doc_block_factory;
 pub mod exception;
 pub mod php;
+mod stack;
 pub mod utils;
 
 pub use doc_block::DocBlock;

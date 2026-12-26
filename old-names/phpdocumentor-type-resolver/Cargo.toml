@@ -1,0 +1,16 @@
+[package]
+name = "phpdocumentor-type-resolver"
+version = "0.1.0"
+edition = "2024"
+license = "MIT"
+publish = false
+description = "The old name of php2rs-phpdocumentor-type-resolver; use that crate instead"
+
+[lib]
+name = "type_resolver"
+
+[dependencies]
+php2rs-phpdocumentor-type-resolver = { path = "../../crates/type-resolver", default-features = false }
+
+[lints]
+workspace = true

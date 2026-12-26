@@ -12,15 +12,15 @@ use std::any::Any;
 use std::cell::RefCell;
 use std::sync::Arc;
 
-use php_value::{Thrown, Value};
-use reflection_docblock::doc_block::standard_tag_factory::TagHandler;
-use reflection_docblock::doc_block::tag::Tag;
-use reflection_docblock::doc_block::tag_factory::TagFactory;
-use reflection_docblock::doc_block::tags::factory::Factory;
-use reflection_docblock::doc_block::tags::{Generic, Param};
-use reflection_docblock::{DocBlockFactory, DocCommentSource};
+use php2rs_compatibility_tools::value::{Thrown, Value};
+use php2rs_phpdocumentor_reflection_docblock::doc_block::standard_tag_factory::TagHandler;
+use php2rs_phpdocumentor_reflection_docblock::doc_block::tag::Tag;
+use php2rs_phpdocumentor_reflection_docblock::doc_block::tag_factory::TagFactory;
+use php2rs_phpdocumentor_reflection_docblock::doc_block::tags::factory::Factory;
+use php2rs_phpdocumentor_reflection_docblock::doc_block::tags::{Generic, Param};
+use php2rs_phpdocumentor_reflection_docblock::{DocBlockFactory, DocCommentSource};
+use php2rs_phpdocumentor_type_resolver::Context;
 use rstest::rstest;
-use type_resolver::Context;
 
 use crate::common::{boxed, context, description, doc_block_factory};
 
@@ -78,7 +78,7 @@ impl DocCommentSource for ClassReflector {
     }
 }
 
-fn assert_simple_doc_block(docblock: &reflection_docblock::DocBlock) {
+fn assert_simple_doc_block(docblock: &php2rs_phpdocumentor_reflection_docblock::DocBlock) {
     assert_eq!("This is a DocBlock", docblock.get_summary());
     assert_eq!(&description(""), docblock.get_description());
     assert_eq!(docblock.get_tags(), []);
