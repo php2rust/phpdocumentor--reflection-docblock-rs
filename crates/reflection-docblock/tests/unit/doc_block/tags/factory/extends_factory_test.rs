@@ -1,9 +1,9 @@
 //! Upstream: phpdocumentor/reflection-docblock tests/unit/DocBlock/Tags/Factory/ExtendsFactoryTest.php
 
-use reflection_docblock::doc_block::tags::Extends_;
-use reflection_docblock::doc_block::tags::factory::ExtendsFactory;
+use php2rs_phpdocumentor_reflection_docblock::doc_block::tags::Extends_;
+use php2rs_phpdocumentor_reflection_docblock::doc_block::tags::factory::ExtendsFactory;
 #[allow(unused_imports, reason = "some expectations name no type")]
-use type_resolver::Type;
+use php2rs_phpdocumentor_type_resolver::Type;
 
 use super::{give_type_resolver, supports_and_create};
 #[allow(unused_imports, reason = "some expectations need no helper")]

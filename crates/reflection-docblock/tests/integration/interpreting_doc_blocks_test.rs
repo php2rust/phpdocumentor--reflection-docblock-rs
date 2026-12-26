@@ -2,12 +2,12 @@
 //!
 //! The tests that include docs/examples/*.php run the example's code here.
 
-use reflection_docblock::DocBlock;
-use reflection_docblock::doc_block::tag::Tag;
-use reflection_docblock::doc_block::tags::{
+use php2rs_phpdocumentor_reflection_docblock::DocBlock;
+use php2rs_phpdocumentor_reflection_docblock::doc_block::tag::Tag;
+use php2rs_phpdocumentor_reflection_docblock::doc_block::tags::{
     Generic, InvalidTag, Method, MethodParameter, Param, Return_, See, Since, Template,
 };
-use type_resolver::{Context, Type};
+use php2rs_phpdocumentor_type_resolver::{Context, Type};
 
 use crate::common::{boxed, description, doc_block_factory, downcast, object};
 

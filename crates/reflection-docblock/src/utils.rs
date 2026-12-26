@@ -2,8 +2,8 @@
 //!
 //! Upstream: phpdocumentor/reflection-docblock src/Utils.php
 
-use php_pcre::Pcre;
-use php_value::Thrown;
+use php2rs_compatibility_tools::regex::Pcre;
+use php2rs_compatibility_tools::value::Thrown;
 
 use crate::php;
 

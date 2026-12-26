@@ -4,8 +4,8 @@
 
 use std::fmt;
 
-use php_value::Value;
-use type_resolver::Type;
+use php2rs_compatibility_tools::value::Value;
+use php2rs_phpdocumentor_type_resolver::Type;
 
 use crate::doc_block::tags::factory::MethodParameterFactory;
 

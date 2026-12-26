@@ -1,10 +1,10 @@
 //! Upstream: phpdocumentor/reflection-docblock tests/unit/DocBlock/Tags/MethodParameterTest.php
 
-use php_value::object::StdClass;
-use php_value::{PhpArray, Value};
-use reflection_docblock::doc_block::tags::MethodParameter;
+use php2rs_compatibility_tools::value::object::StdClass;
+use php2rs_compatibility_tools::value::{PhpArray, Value};
+use php2rs_phpdocumentor_reflection_docblock::doc_block::tags::MethodParameter;
+use php2rs_phpdocumentor_type_resolver::Type;
 use rstest::rstest;
-use type_resolver::Type;
 
 use crate::common::object;
 

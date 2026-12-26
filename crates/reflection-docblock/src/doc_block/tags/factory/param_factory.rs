@@ -2,10 +2,10 @@
 //!
 //! Upstream: phpdocumentor/reflection-docblock src/DocBlock/Tags/Factory/ParamFactory.php
 
-use php_value::Thrown;
-use phpdoc_parser::ast::php_doc::{PhpDocTagNode, PhpDocTagValueNode};
-use phpdoc_parser::ast::types::{IdentifierTypeNode, TypeNode};
-use type_resolver::{Context, TypeResolver};
+use php2rs_compatibility_tools::value::Thrown;
+use php2rs_phpdocumentor_type_resolver::{Context, TypeResolver};
+use php2rs_phpstan_phpdoc_parser::ast::php_doc::{PhpDocTagNode, PhpDocTagValueNode};
+use php2rs_phpstan_phpdoc_parser::ast::types::{IdentifierTypeNode, TypeNode};
 
 use crate::doc_block::description_factory::DescriptionFactory;
 use crate::doc_block::tag::Tag;

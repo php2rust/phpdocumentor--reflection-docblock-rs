@@ -4,8 +4,8 @@
 
 use std::fmt;
 
-use php_value::Thrown;
-use type_resolver::Context;
+use php2rs_compatibility_tools::value::Thrown;
+use php2rs_phpdocumentor_type_resolver::Context;
 
 use crate::assert;
 use crate::doc_block::description::Description;

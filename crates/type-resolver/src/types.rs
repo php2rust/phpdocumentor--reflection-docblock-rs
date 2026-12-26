@@ -13,9 +13,11 @@
 
 use std::fmt;
 
-use php_value::Thrown;
-use php_value::numeric::float_to_string;
-use reflection_common::Fqsen;
+use php2rs_compatibility_tools::value::Thrown;
+use php2rs_compatibility_tools::value::numeric::float_to_string;
+use php2rs_phpdocumentor_reflection_common::Fqsen;
+
+use crate::stack::with_room;
 
 /// A type, one variant per PHP class.
 #[expect(
@@ -1060,11 +1062,18 @@ fn fmt_generic_string(
 }
 
 impl fmt::Display for Type {
+    fn fmt(&self, f: &mut fmt::Formatter<'_>) -> fmt::Result {
+        with_room(|| self.fmt_type(f))
+    }
+}
+
+impl Type {
+    /// `__toString()`.
     #[expect(
         clippy::too_many_lines,
         reason = "one arm per PHP class's __toString()"
     )]
-    fn fmt(&self, f: &mut fmt::Formatter<'_>) -> fmt::Result {
+    fn fmt_type(&self, f: &mut fmt::Formatter<'_>) -> fmt::Result {
         match self {
             Self::Array(types) => {
                 let Some(value) = &types.value_type else {

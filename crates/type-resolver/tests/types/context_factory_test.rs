@@ -9,7 +9,7 @@
 use std::fs;
 use std::path::PathBuf;
 
-use type_resolver::{Context, ContextFactory, ReflectionClass, Reflector};
+use php2rs_phpdocumentor_type_resolver::{Context, ContextFactory, ReflectionClass, Reflector};
 
 const NAMESPACE: &str = "phpDocumentor\\Reflection\\Types";
 

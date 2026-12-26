@@ -1,8 +1,8 @@
 //! Upstream: phpdocumentor/reflection-docblock tests/unit/DocBlock/Tags/VarTest.php
 
-use reflection_docblock::doc_block::tag::{Tag, TagWithType};
-use reflection_docblock::doc_block::tags::Var_;
-use type_resolver::Type;
+use php2rs_phpdocumentor_reflection_docblock::doc_block::tag::{Tag, TagWithType};
+use php2rs_phpdocumentor_reflection_docblock::doc_block::tags::Var_;
+use php2rs_phpdocumentor_type_resolver::Type;
 
 use crate::common::{RenderedOutput, description};
 

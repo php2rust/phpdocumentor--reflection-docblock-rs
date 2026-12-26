@@ -1,7 +1,7 @@
 //! Upstream: phpdocumentor/reflection-docblock tests/unit/DocBlock/Tags/TemplateExtendsTest.php
 
-use reflection_docblock::doc_block::tag::{Tag, TagWithType};
-use reflection_docblock::doc_block::tags::TemplateExtends;
+use php2rs_phpdocumentor_reflection_docblock::doc_block::tag::{Tag, TagWithType};
+use php2rs_phpdocumentor_reflection_docblock::doc_block::tags::TemplateExtends;
 
 use crate::common::object;
 

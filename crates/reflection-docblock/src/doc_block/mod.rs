@@ -14,8 +14,8 @@ pub mod tags;
 
 use std::ptr;
 
-use reflection_common::Location;
-use type_resolver::Context;
+use php2rs_phpdocumentor_reflection_common::Location;
+use php2rs_phpdocumentor_type_resolver::Context;
 
 use crate::doc_block::description::Description;
 use crate::doc_block::tag::{Tag, TagWithType};

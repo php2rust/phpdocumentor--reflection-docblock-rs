@@ -7,7 +7,7 @@
     reason = "test helpers may panic, as test functions may"
 )]
 
-use type_resolver::{Context, Type, TypeResolver};
+use php2rs_phpdocumentor_type_resolver::{Context, Type, TypeResolver};
 
 fn resolve(ty: &str) -> Type {
     TypeResolver::default()

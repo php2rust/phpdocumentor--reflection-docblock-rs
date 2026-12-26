@@ -1,7 +1,7 @@
 //! Upstream: phpdocumentor/reflection-docblock tests/unit/DocBlock/Tags/TemplateImplementsTest.php
 
-use reflection_docblock::doc_block::tag::{Tag, TagWithType};
-use reflection_docblock::doc_block::tags::TemplateImplements;
+use php2rs_phpdocumentor_reflection_docblock::doc_block::tag::{Tag, TagWithType};
+use php2rs_phpdocumentor_reflection_docblock::doc_block::tags::TemplateImplements;
 
 use crate::common::object;
 

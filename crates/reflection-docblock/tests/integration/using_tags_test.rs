@@ -6,14 +6,14 @@
 use std::any::Any;
 use std::fmt;
 
-use php_value::Thrown;
-use reflection_docblock::doc_block::description::Description;
-use reflection_docblock::doc_block::description_factory::DescriptionFactory;
-use reflection_docblock::doc_block::serializer::Serializer;
-use reflection_docblock::doc_block::standard_tag_factory::TagHandler;
-use reflection_docblock::doc_block::tag::Tag;
-use reflection_docblock::{DocBlockFactory, assert};
-use type_resolver::Context;
+use php2rs_compatibility_tools::value::Thrown;
+use php2rs_phpdocumentor_reflection_docblock::doc_block::description::Description;
+use php2rs_phpdocumentor_reflection_docblock::doc_block::description_factory::DescriptionFactory;
+use php2rs_phpdocumentor_reflection_docblock::doc_block::serializer::Serializer;
+use php2rs_phpdocumentor_reflection_docblock::doc_block::standard_tag_factory::TagHandler;
+use php2rs_phpdocumentor_reflection_docblock::doc_block::tag::Tag;
+use php2rs_phpdocumentor_reflection_docblock::{DocBlockFactory, assert};
+use php2rs_phpdocumentor_type_resolver::Context;
 
 use crate::common::downcast;
 

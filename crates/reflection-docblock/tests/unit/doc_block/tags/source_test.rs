@@ -4,10 +4,10 @@
 //! lines are `i64`, so the two tests of those checks are not ported
 //! (n/a in the parity file).
 
-use reflection_docblock::doc_block::description_factory::DescriptionFactory;
-use reflection_docblock::doc_block::tag::Tag;
-use reflection_docblock::doc_block::tags::Source;
-use reflection_docblock::exception::is_invalid_argument;
+use php2rs_phpdocumentor_reflection_docblock::doc_block::description_factory::DescriptionFactory;
+use php2rs_phpdocumentor_reflection_docblock::doc_block::tag::Tag;
+use php2rs_phpdocumentor_reflection_docblock::doc_block::tags::Source;
+use php2rs_phpdocumentor_reflection_docblock::exception::is_invalid_argument;
 
 use crate::common::{RenderedOutput, context, description, tag_factory};
 

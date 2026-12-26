@@ -7,6 +7,7 @@
 mod collection_resolver_test;
 mod common;
 mod context_factory_recorded_test;
+mod differences_test;
 mod fqsen_resolver_test;
 mod integer_range_resolver_test;
 mod numeric_resolver_test;

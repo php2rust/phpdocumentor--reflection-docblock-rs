@@ -1,9 +1,9 @@
 //! Upstream: phpdocumentor/reflection-docblock tests/unit/DocBlock/Tags/Factory/TemplateFactoryTest.php
 
-use reflection_docblock::doc_block::tags::Template;
-use reflection_docblock::doc_block::tags::factory::TemplateFactory;
+use php2rs_phpdocumentor_reflection_docblock::doc_block::tags::Template;
+use php2rs_phpdocumentor_reflection_docblock::doc_block::tags::factory::TemplateFactory;
+use php2rs_phpdocumentor_type_resolver::Type;
 use rstest::rstest;
-use type_resolver::Type;
 
 use super::{give_type_resolver, supports_and_create};
 use crate::common::{boxed, description, object};

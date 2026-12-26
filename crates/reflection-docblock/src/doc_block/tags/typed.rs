@@ -10,7 +10,7 @@
 //!
 //! Upstream: phpdocumentor/reflection-docblock src/DocBlock/Tags/Return_.php src/DocBlock/Tags/Throws.php src/DocBlock/Tags/Extends_.php src/DocBlock/Tags/Implements_.php src/DocBlock/Tags/Mixin.php src/DocBlock/Tags/TemplateCovariant.php src/DocBlock/Tags/TemplateExtends.php src/DocBlock/Tags/TemplateImplements.php
 
-use php_value::Thrown;
+use php2rs_compatibility_tools::value::Thrown;
 
 use crate::exception::cannot_create_tag;
 
@@ -27,7 +27,7 @@ macro_rules! typed_tag {
         $(#[$doc])*
         #[derive(Debug, Clone, PartialEq)]
         pub struct $name {
-            r#type: ::type_resolver::Type,
+            r#type: ::php2rs_phpdocumentor_type_resolver::Type,
             description: Option<$crate::doc_block::description::Description>,
         }
 
@@ -35,7 +35,7 @@ macro_rules! typed_tag {
             #[doc = concat!("`new ", stringify!($name), "($type, $description)`.")]
             #[must_use]
             pub const fn new(
-                r#type: ::type_resolver::Type,
+                r#type: ::php2rs_phpdocumentor_type_resolver::Type,
                 description: Option<$crate::doc_block::description::Description>,
             ) -> Self {
                 Self { r#type, description }
@@ -46,7 +46,7 @@ macro_rules! typed_tag {
             /// # Errors
             ///
             /// Always: a `CannotCreateTag`.
-            pub fn create(body: &str) -> Result<Self, ::php_value::Thrown> {
+            pub fn create(body: &str) -> Result<Self, ::php2rs_compatibility_tools::value::Thrown> {
                 Err(create_typed_tag(body))
             }
         }
@@ -78,7 +78,7 @@ macro_rules! typed_tag {
         }
 
         impl $crate::doc_block::tag::TagWithType for $name {
-            fn get_type(&self) -> Option<&::type_resolver::Type> {
+            fn get_type(&self) -> Option<&::php2rs_phpdocumentor_type_resolver::Type> {
                 Some(&self.r#type)
             }
         }

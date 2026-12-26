@@ -2,9 +2,9 @@
 //!
 //! Upstream: phpdocumentor/reflection-docblock src/DocBlock/Tags/Factory/MethodFactory.php
 
-use php_value::{Thrown, Value};
-use phpdoc_parser::ast::php_doc::{PhpDocTagNode, PhpDocTagValueNode};
-use type_resolver::{Context, Type, TypeResolver};
+use php2rs_compatibility_tools::value::{Thrown, Value};
+use php2rs_phpdocumentor_type_resolver::{Context, Type, TypeResolver};
+use php2rs_phpstan_phpdoc_parser::ast::php_doc::{PhpDocTagNode, PhpDocTagValueNode};
 
 use crate::doc_block::description_factory::DescriptionFactory;
 use crate::doc_block::tag::Tag;

@@ -2,9 +2,9 @@
 //!
 //! PHP mocks the description factory; here it is a real one.
 
-use reflection_docblock::doc_block::description_factory::DescriptionFactory;
-use reflection_docblock::doc_block::tag::Tag;
-use reflection_docblock::doc_block::tags::Link;
+use php2rs_phpdocumentor_reflection_docblock::doc_block::description_factory::DescriptionFactory;
+use php2rs_phpdocumentor_reflection_docblock::doc_block::tag::Tag;
+use php2rs_phpdocumentor_reflection_docblock::doc_block::tags::Link;
 
 use crate::common::{RenderedOutput, context, description, tag_factory};
 

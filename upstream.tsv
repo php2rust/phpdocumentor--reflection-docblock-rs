@@ -1,3 +1,7 @@
 # Other upstream sources, at a tag or a commit, checked out at
 # upstream/<name> by scripts/fetch-upstream.sh.
 # name	repository	tag or commit
+# The packages that the recorder doc_blocks.php loads.
+webmozart/assert	https://github.com/webmozarts/assert.git	2.6.0
+doctrine/deprecations	https://github.com/doctrine/deprecations.git	1.2.0
+phpstan/phpdoc-parser	https://github.com/phpstan/phpdoc-parser.git	1bc0488cf416c438c4b2194bebf57840f16c1eb6

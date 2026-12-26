@@ -7,8 +7,8 @@
     reason = "test helpers may panic, as test functions may"
 )]
 
-use type_resolver::Type;
-use type_resolver::types::{aggregated_contains, aggregated_get};
+use php2rs_phpdocumentor_type_resolver::Type;
+use php2rs_phpdocumentor_type_resolver::types::{aggregated_contains, aggregated_get};
 
 fn parts(ty: &Type) -> Vec<Type> {
     ty.aggregated_types().unwrap()

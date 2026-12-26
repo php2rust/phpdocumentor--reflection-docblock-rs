@@ -2,7 +2,7 @@
 //!
 //! Upstream: phpdocumentor/type-resolver tests/unit/Types/ContextTest.php
 
-use type_resolver::Context;
+use php2rs_phpdocumentor_type_resolver::Context;
 
 fn aliases(entries: &[(&str, &str)]) -> Vec<(String, String)> {
     entries

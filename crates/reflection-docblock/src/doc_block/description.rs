@@ -5,11 +5,12 @@
 
 use std::fmt;
 
-use php_value::Thrown;
+use php2rs_compatibility_tools::value::Thrown;
 
 use crate::doc_block::tag::Tag;
 use crate::doc_block::tags::formatter::{Formatter, PassthroughFormatter};
 use crate::php;
+use crate::stack::with_room;
 
 /// `DocBlock\Description`.
 #[derive(Debug, Clone, PartialEq)]
@@ -55,7 +56,7 @@ impl Description {
         let tags: Vec<String> = self
             .tags
             .iter()
-            .map(|tag| format!("{{{}}}", formatter.format(tag.as_ref())))
+            .map(|tag| with_room(|| format!("{{{}}}", formatter.format(tag.as_ref()))))
             .collect();
         php::vsprintf(&self.body_template, &tags)
     }

@@ -2,11 +2,12 @@
 //!
 //! Upstream: phpdocumentor/type-resolver tests/unit/CollectionResolverTest.php
 
-use type_resolver::{Context, Type, TypeResolver};
+use php2rs_compatibility_tools::value::Thrown;
+use php2rs_phpdocumentor_type_resolver::{Context, Type, TypeResolver};
 
 use crate::common::object;
 
-fn resolve(ty: &str) -> Result<Type, php_value::Thrown> {
+fn resolve(ty: &str) -> Result<Type, Thrown> {
     TypeResolver::default().resolve(ty, Some(&Context::new("", Vec::new())))
 }
 

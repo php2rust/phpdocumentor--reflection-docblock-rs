@@ -3,23 +3,25 @@ members = [
     "crates/reflection-common",
     "crates/reflection-docblock",
     "crates/type-resolver",
+    # The old names, forwarding to the crates above.
+    "old-names/phpdocumentor-reflection-common",
+    "old-names/phpdocumentor-type-resolver",
+    "old-names/phpdocumentor-reflection-docblock",
 ]
 resolver = "3"
 
 # PHP behaviour crates from php2rust/compatibility-tools. The php2rust
 # repositories name each other by `branch = "main"`, so a build has one copy
-# of each crate; Cargo.lock records the commits. The aliases keep
-# `php_value::` and `php_pcre::` in code. To work on several repositories,
-# override a git source with a local path in an uncommitted
+# of each crate; Cargo.lock records the commits. To work on several
+# repositories, override a git source with a local path in an uncommitted
 # .cargo/config.toml.
 [workspace.dependencies]
-php-value = { package = "php2rust-value", git = "https://github.com/php2rust/compatibility-tools", branch = "main" }
-php-pcre = { package = "php2rust-regex", git = "https://github.com/php2rust/compatibility-tools", branch = "main" }
+php2rs-compatibility-tools = { version = "0.1.0", git = "https://github.com/php2rust/compatibility-tools", branch = "main" }
 # phpstan/phpdoc-parser, ported in php2rust/phpstan--phpdoc-parser-rs
-# (library `phpdoc_parser`).
-phpstan-phpdoc-parser = { git = "https://github.com/php2rust/phpstan--phpdoc-parser-rs", branch = "main" }
-phpdocumentor-reflection-common = { path = "crates/reflection-common" }
-phpdocumentor-type-resolver = { path = "crates/type-resolver" }
+php2rs-phpstan-phpdoc-parser = { version = "0.1.0", git = "https://github.com/php2rust/phpstan--phpdoc-parser-rs", branch = "main" }
+php2rs-doctrine-deprecations = { version = "0.1.0", git = "https://github.com/php2rust/doctrine--deprecations-rs", branch = "main" }
+php2rs-phpdocumentor-reflection-common = { version = "0.1.0", path = "crates/reflection-common" }
+php2rs-phpdocumentor-type-resolver = { version = "0.1.0", path = "crates/type-resolver" }
 # PHP's tokenizer (token_get_all) for Types\ContextFactory: mago-syntax's
 # lexer (MIT OR Apache-2.0). Searched crates.io for a PHP lexer: mago-syntax
 # is maintained, follows PHP 8.4 tokens and php2rust.io-api already uses it;
@@ -28,11 +30,13 @@ phpdocumentor-type-resolver = { path = "crates/type-resolver" }
 mago-database = "1.65.1"
 mago-syntax = "1.65.1"
 mago-syntax-core = "1.65.1"
-rstest = { version = "0.28.0", default-features = false }
+rstest = { version = "0.28.0" }
+# New parts of stack from the heap for types that are nested deeply.
+stacker = "0.1.25"
 serde_json = "1.0.154"
 
 # Lints for every member (`[lints] workspace = true`), the same rule set as
-# symfony-rs and php2rust-compatibility-tools, plus the Google Rust style
+# symfony-rs and php2rs-compatibility-tools, plus the Google Rust style
 # guide's lints (https://google.github.io/styleguide/rustguide.html) shared
 # with php2rust.io-api; `#section` names the guide section.
 [workspace.lints.rust]

@@ -1,9 +1,9 @@
 //! Upstream: phpdocumentor/reflection-docblock tests/unit/DocBlock/SerializerTest.php
 
-use reflection_docblock::DocBlock;
-use reflection_docblock::doc_block::serializer::Serializer;
-use reflection_docblock::doc_block::tag::Tag;
-use reflection_docblock::doc_block::tags::Generic;
+use php2rs_phpdocumentor_reflection_docblock::DocBlock;
+use php2rs_phpdocumentor_reflection_docblock::doc_block::serializer::Serializer;
+use php2rs_phpdocumentor_reflection_docblock::doc_block::tag::Tag;
+use php2rs_phpdocumentor_reflection_docblock::doc_block::tags::Generic;
 
 use crate::common::description;
 

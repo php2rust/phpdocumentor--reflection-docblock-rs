@@ -2,8 +2,8 @@
 //!
 //! Upstream: phpdocumentor/type-resolver tests/unit/Types/IterableTest.php
 
+use php2rs_phpdocumentor_type_resolver::Type;
 use rstest::rstest;
-use type_resolver::Type;
 
 #[rstest]
 #[case::simple_iterable(Type::iterable(None, None), "iterable")]

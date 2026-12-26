@@ -1,7 +1,9 @@
 //! Upstream: phpdocumentor/reflection-docblock tests/unit/DocBlock/Tags/Formatter/PassthroughFormatterTest.php
 
-use reflection_docblock::doc_block::tags::Generic;
-use reflection_docblock::doc_block::tags::formatter::{Formatter, PassthroughFormatter};
+use php2rs_phpdocumentor_reflection_docblock::doc_block::tags::Generic;
+use php2rs_phpdocumentor_reflection_docblock::doc_block::tags::formatter::{
+    Formatter, PassthroughFormatter,
+};
 
 use crate::common::description;
 

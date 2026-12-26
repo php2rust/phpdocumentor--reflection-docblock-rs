@@ -1,8 +1,8 @@
 //! Upstream: phpdocumentor/reflection-docblock tests/unit/DocBlock/Tags/TemplateTest.php
 
-use reflection_docblock::doc_block::tag::Tag;
-use reflection_docblock::doc_block::tags::Template;
-use type_resolver::Type;
+use php2rs_phpdocumentor_reflection_docblock::doc_block::tag::Tag;
+use php2rs_phpdocumentor_reflection_docblock::doc_block::tags::Template;
+use php2rs_phpdocumentor_type_resolver::Type;
 
 use crate::common::description;
 

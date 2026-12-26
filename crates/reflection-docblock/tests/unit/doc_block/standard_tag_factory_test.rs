@@ -13,21 +13,23 @@ use std::any::Any;
 use std::fmt;
 use std::sync::{Arc, Mutex};
 
-use php_value::{Thrown, Value};
-use reflection_docblock::doc_block::standard_tag_factory::{
+use php2rs_compatibility_tools::value::{Thrown, Value};
+use php2rs_phpdocumentor_reflection_docblock::doc_block::standard_tag_factory::{
     CreateArguments, HandlerFactory, StandardTagFactory, TagHandler,
 };
-use reflection_docblock::doc_block::tag::Tag;
-use reflection_docblock::doc_block::tag_factory::TagFactory;
-use reflection_docblock::doc_block::tags::factory::Factory;
-use reflection_docblock::doc_block::tags::formatter::{Formatter, PassthroughFormatter};
-use reflection_docblock::doc_block::tags::{
+use php2rs_phpdocumentor_reflection_docblock::doc_block::tag::Tag;
+use php2rs_phpdocumentor_reflection_docblock::doc_block::tag_factory::TagFactory;
+use php2rs_phpdocumentor_reflection_docblock::doc_block::tags::factory::Factory;
+use php2rs_phpdocumentor_reflection_docblock::doc_block::tags::formatter::{
+    Formatter, PassthroughFormatter,
+};
+use php2rs_phpdocumentor_reflection_docblock::doc_block::tags::{
     Author, Deprecated, Extends_, Generic, Implements_, Method, Mixin, Param, Property,
     PropertyRead, PropertyWrite, Return_, See, Template, TemplateCovariant, Throws, Var_,
 };
-use reflection_docblock::exception::is_invalid_argument;
+use php2rs_phpdocumentor_reflection_docblock::exception::is_invalid_argument;
+use php2rs_phpdocumentor_type_resolver::FqsenResolver;
 use rstest::rstest;
-use type_resolver::FqsenResolver;
 
 use crate::common::{context, description, downcast, tag_factory};
 

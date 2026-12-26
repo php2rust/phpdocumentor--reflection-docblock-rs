@@ -3,14 +3,16 @@
 //! PHP mocks the `PHPStanFactory`; here a test double answers `supports()`
 //! and `create()` as the mock does.
 
-use php_value::Thrown;
-use phpdoc_parser::ast::php_doc::PhpDocTagNode;
-use reflection_docblock::doc_block::description_factory::DescriptionFactory;
-use reflection_docblock::doc_block::tag::Tag;
-use reflection_docblock::doc_block::tags::factory::{AbstractPHPStanFactory, PHPStanFactory};
-use reflection_docblock::doc_block::tags::{Generic, InvalidTag};
-use reflection_docblock::exception::PHPSTAN_PARSER_EXCEPTION;
-use type_resolver::Context;
+use php2rs_compatibility_tools::value::Thrown;
+use php2rs_phpdocumentor_reflection_docblock::doc_block::description_factory::DescriptionFactory;
+use php2rs_phpdocumentor_reflection_docblock::doc_block::tag::Tag;
+use php2rs_phpdocumentor_reflection_docblock::doc_block::tags::factory::{
+    AbstractPHPStanFactory, PHPStanFactory,
+};
+use php2rs_phpdocumentor_reflection_docblock::doc_block::tags::{Generic, InvalidTag};
+use php2rs_phpdocumentor_reflection_docblock::exception::PHPSTAN_PARSER_EXCEPTION;
+use php2rs_phpdocumentor_type_resolver::Context;
+use php2rs_phpstan_phpdoc_parser::ast::php_doc::PhpDocTagNode;
 
 use crate::common::{downcast, tag_factory};
 

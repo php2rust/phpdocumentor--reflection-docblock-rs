@@ -10,13 +10,13 @@
 
 use std::any::type_name;
 
-use reflection_common::Fqsen;
-use reflection_docblock::DocBlockFactory;
-use reflection_docblock::doc_block::description::Description;
-use reflection_docblock::doc_block::standard_tag_factory::StandardTagFactory;
-use reflection_docblock::doc_block::tag::Tag;
-use reflection_docblock::doc_block::tags::formatter::Formatter;
-use type_resolver::{Context, FqsenResolver, Type};
+use php2rs_phpdocumentor_reflection_common::Fqsen;
+use php2rs_phpdocumentor_reflection_docblock::DocBlockFactory;
+use php2rs_phpdocumentor_reflection_docblock::doc_block::description::Description;
+use php2rs_phpdocumentor_reflection_docblock::doc_block::standard_tag_factory::StandardTagFactory;
+use php2rs_phpdocumentor_reflection_docblock::doc_block::tag::Tag;
+use php2rs_phpdocumentor_reflection_docblock::doc_block::tags::formatter::Formatter;
+use php2rs_phpdocumentor_type_resolver::{Context, FqsenResolver, Type};
 
 /// `new Fqsen($fqsen)`.
 pub fn fqsen(fqsen: &str) -> Fqsen {

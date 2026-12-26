@@ -2,7 +2,7 @@
 //!
 //! Upstream: phpdocumentor/type-resolver tests/unit/PseudoTypes/PrivatePropertiesOfTest.php
 
-use type_resolver::Type;
+use php2rs_phpdocumentor_type_resolver::Type;
 
 #[test]
 fn testToString() {

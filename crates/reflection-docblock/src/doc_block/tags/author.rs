@@ -5,12 +5,12 @@
 use std::fmt;
 use std::sync::LazyLock;
 
-use php_pcre::Pcre;
-use php_value::Thrown;
+use php2rs_compatibility_tools::regex::Pcre;
+use php2rs_compatibility_tools::value::filter::{FILTER_VALIDATE_EMAIL, filter_var};
+use php2rs_compatibility_tools::value::{Thrown, Value};
 
 use crate::doc_block::tag::{Tag, tag_boilerplate};
 use crate::exception::invalid_argument;
-use crate::php;
 use crate::utils::{captures, pattern, trim};
 
 static SPLIT: LazyLock<Pcre> = LazyLock::new(|| pattern(r"/^([^\<]*)(?:\<([^\>]*)\>)?$/u"));
@@ -30,7 +30,11 @@ impl Author {
     /// An `InvalidArgumentException` for an e-mail address that
     /// `filter_var(FILTER_VALIDATE_EMAIL)` refuses.
     pub fn new(author_name: &str, author_email: &str) -> Result<Self, Thrown> {
-        if !author_email.is_empty() && !php::validate_email(author_email)? {
+        let email = Value::from(author_email);
+        if email.is_truthy()
+            && !filter_var(&email, FILTER_VALIDATE_EMAIL, &Value::Null)
+                .is_ok_and(|address| address.is_truthy())
+        {
             return Err(invalid_argument(
                 "The author tag does not have a valid e-mail address",
             ));
@@ -71,7 +75,8 @@ impl Author {
 impl fmt::Display for Author {
     fn fmt(&self, f: &mut fmt::Formatter<'_>) -> fmt::Result {
         f.write_str(&self.author_name)?;
-        if !self.author_email.is_empty() {
+        // `'0'` is false in PHP.
+        if !matches!(self.author_email.as_str(), "" | "0") {
             if !self.author_name.is_empty() {
                 f.write_str(" ")?;
             }

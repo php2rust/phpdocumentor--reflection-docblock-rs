@@ -18,9 +18,9 @@ use std::collections::HashMap;
 use std::fmt;
 use std::sync::{Arc, LazyLock};
 
-use php_pcre::Pcre;
-use php_value::{Thrown, Value};
-use type_resolver::{Context, FqsenResolver, TypeResolver};
+use php2rs_compatibility_tools::regex::Pcre;
+use php2rs_compatibility_tools::value::{Thrown, Value};
+use php2rs_phpdocumentor_type_resolver::{Context, FqsenResolver, TypeResolver};
 
 use crate::assert;
 use crate::doc_block::description_factory::DescriptionFactory;

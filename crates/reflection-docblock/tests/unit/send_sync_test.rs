@@ -3,8 +3,8 @@
 //!
 //! Upstream: none
 
-use reflection_docblock::doc_block::standard_tag_factory::StandardTagFactory;
-use reflection_docblock::{DocBlock, DocBlockFactory};
+use php2rs_phpdocumentor_reflection_docblock::doc_block::standard_tag_factory::StandardTagFactory;
+use php2rs_phpdocumentor_reflection_docblock::{DocBlock, DocBlockFactory};
 
 const fn assert_send_sync<T: Send + Sync>() {}
 

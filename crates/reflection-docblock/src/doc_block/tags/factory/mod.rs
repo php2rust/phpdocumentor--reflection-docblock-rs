@@ -15,11 +15,11 @@ pub use abstract_php_stan_factory::AbstractPHPStanFactory;
 pub use method_factory::MethodFactory;
 pub use method_parameter_factory::MethodParameterFactory;
 pub use param_factory::ParamFactory;
-use php_value::Thrown;
-use phpdoc_parser::ast::php_doc::{PhpDocTagNode, PhpDocTagValueNode};
-use phpdoc_parser::ast::{AttributeValue, Attributes};
+use php2rs_compatibility_tools::value::Thrown;
+use php2rs_phpdocumentor_type_resolver::Context;
+use php2rs_phpstan_phpdoc_parser::ast::php_doc::{PhpDocTagNode, PhpDocTagValueNode};
+use php2rs_phpstan_phpdoc_parser::ast::{AttributeValue, Attributes};
 pub use template_factory::{TemplateCovariantFactory, TemplateFactory};
-use type_resolver::Context;
 pub use typed_factories::{
     ExtendsFactory, ImplementsFactory, MixinFactory, PropertyFactory, PropertyReadFactory,
     PropertyWriteFactory, ReturnFactory, ThrowsFactory, VarFactory,

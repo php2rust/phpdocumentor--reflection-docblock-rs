@@ -19,17 +19,18 @@ they are not intended to be installed in an existing PHP application as
 package substitutes. Supported behavior is limited to each project's
 documented scope.
 
-An unofficial partial Rust port of three phpDocumentor packages, one crate
-each:
+An unofficial Rust port of three phpDocumentor packages, one crate each:
 
 | Crate | Upstream |
 |---|---|
-| [reflection-common](crates/reflection-common/README.md) | [phpdocumentor/reflection-common](https://github.com/phpDocumentor/ReflectionCommon) |
-| [type-resolver](crates/type-resolver/README.md) | [phpdocumentor/type-resolver](https://github.com/phpDocumentor/TypeResolver) |
-| [reflection-docblock](crates/reflection-docblock/README.md) | [phpdocumentor/reflection-docblock](https://github.com/phpDocumentor/ReflectionDocBlock) |
+| [php2rs-phpdocumentor-reflection-common](crates/reflection-common/README.md) | [phpdocumentor/reflection-common](https://github.com/phpDocumentor/ReflectionCommon) |
+| [php2rs-phpdocumentor-type-resolver](crates/type-resolver/README.md) | [phpdocumentor/type-resolver](https://github.com/phpDocumentor/TypeResolver) |
+| [php2rs-phpdocumentor-reflection-docblock](crates/reflection-docblock/README.md) | [phpdocumentor/reflection-docblock](https://github.com/phpDocumentor/ReflectionDocBlock) |
 
 The upstream revisions are recorded in `parity/packages.tsv`; the current
-scope is in each crate README. symfony/property-info's `PhpDocExtractor`
+scope is in each crate README, and the known differences from PHP are in
+[docs/differences.md](docs/differences.md). The old crate names without
+`php2rs-` forward to these crates (`old-names/`). symfony/property-info's `PhpDocExtractor`
 (in symfony--symfony-rs) uses them. PHPDoc types are parsed with
 php2rust's port of phpstan/phpdoc-parser (phpstan--phpdoc-parser-rs), as
 upstream does.

@@ -1,7 +1,8 @@
-# phpdocumentor-type-resolver
+# php2rs-phpdocumentor-type-resolver
 
 A Rust port of [phpdocumentor/type-resolver](https://github.com/phpDocumentor/TypeResolver)
-2.1.0 (`parity/packages.tsv`). Library name: `type_resolver`.
+2.1.0 (`parity/packages.tsv`). Library name:
+`php2rs_phpdocumentor_type_resolver`.
 
 ## Contract
 
@@ -13,20 +14,14 @@ A Rust port of [phpdocumentor/type-resolver](https://github.com/phpDocumentor/Ty
 | `Types\Context` | `Context` | ContextTest (4). Aliases are `(alias, namespace)` pairs in order. |
 | `FqsenResolver` | `FqsenResolver` | FqsenResolverTest (6). |
 | `TypeResolver` | `TypeResolver` | TypeResolverTest, CollectionResolverTest, IntegerRangeResolverTest, NumericResolverTest. Errors are `Thrown` (`InvalidArgumentException`, `RuntimeException`). `addKeyword()` takes a function that makes the `Type`. |
-| `Types\ContextFactory` | `ContextFactory` | ContextFactoryTest (12), and 15 sources recorded from PHP (`tests/data/context_factory.json`, `scripts/record.sh type-resolver context_factory`). `createFromReflector()` takes a `Reflector` enum: a class, or a member given by its declaring class (`ReflectionClass`: namespace name and file name). `createForNamespace()` takes the file contents as bytes. |
+| `Types\ContextFactory` | `ContextFactory` | ContextFactoryTest (12), and 15 sources recorded from PHP (`tests/data/context_factory.json`, `scripts/record.sh type-resolver context_factory`), and 1,000 generated ones (`context_factory_generated`). `createFromReflector()` takes a `Reflector` enum: a class, or a member given by its declaring class (`ReflectionClass`: namespace name and file name). `createForNamespace()` takes the file contents as bytes. |
+
+## Checks against PHP
+
+`tests/data` has the answers of PHP for the sources above. The generated types of the
+crate `php2rs-phpdocumentor-reflection-docblock` test this crate too.
 
 ## Differences
 
-- `ContextFactory` reads PHP tokens with mago-syntax's lexer, not PHP's
-  `token_get_all()`. The tokens are mapped back to PHP's kinds where they
-  differ (`self`, `parent`, `true`, `false`, `null`, `from`, a keyword
-  after `->`, `enum` and `readonly(` used as names, `namespace\Foo`). At a
-  lexer error (for example an unclosed string) the token list ends; PHP's
-  tokenizer goes on. A `Reflector` that is none of the five classes
-  (PHP's `UnexpectedValueException`) cannot be made.
-
-- `Deprecation::trigger()` for a legacy nullable type (`?A|B`) does
-  nothing: doctrine/deprecations is not ported. The resolved type is the
-  same as upstream.
-- n/a (3): a `Compound` of a non-`Type` (PHP `TypeError`) and the two
-  `addKeyword()` checks for a class name; Rust types make them impossible.
+See [docs/differences.md](https://github.com/php2rust/phpdocumentor--reflection-docblock-rs/blob/main/docs/differences.md).
+Three upstream tests are not ported: Rust's types make their wrong arguments impossible.

@@ -2,7 +2,7 @@
 //!
 //! Upstream: phpdocumentor/type-resolver tests/unit/FqsenResolverTest.php
 
-use type_resolver::{Context, FqsenResolver};
+use php2rs_phpdocumentor_type_resolver::{Context, FqsenResolver};
 
 fn context(namespace: &str, aliases: &[(&str, &str)]) -> Context {
     Context::new(

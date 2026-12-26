@@ -6,6 +6,7 @@
 mod context;
 mod context_factory;
 mod fqsen_resolver;
+mod stack;
 mod type_resolver;
 pub mod types;
 
