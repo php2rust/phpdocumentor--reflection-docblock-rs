@@ -8,7 +8,7 @@ _php2rust is an independent project. It is not affiliated with, or endorsed by, 
 
 An unofficial Rust port of
 [phpdocumentor/type-resolver](https://github.com/phpDocumentor/TypeResolver)
-2.1.0: PHPDoc type expressions such as `array<string, Foo>` to type values,
+2.1.1: PHPDoc type expressions such as `array<string, Foo>` to type values,
 with the full names of the classes.
 
 [Documentation](https://docs.rs/php2rs-phpdocumentor-type-resolver) ·

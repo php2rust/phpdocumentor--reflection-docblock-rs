@@ -1,4 +1,4 @@
-# phpdocumentor/type-resolver at dbe2133bb23e2e33a6834f4ed417f24a1b167769: upstream test	method	status	rust test
+# phpdocumentor/type-resolver at 9c80abdc54a571f4d7ab5edd7a9e54115a2568f6: upstream test	method	status	rust test
 tests/unit/CollectionResolverTest.php	CollectionResolverTest::testBadCollectionClass	ported	crates/type-resolver/tests/collection_resolver_test.rs::testBadCollectionClass
 tests/unit/CollectionResolverTest.php	CollectionResolverTest::testGoodArrayCollectionKey	ported	crates/type-resolver/tests/collection_resolver_test.rs::testGoodArrayCollectionKey
 tests/unit/CollectionResolverTest.php	CollectionResolverTest::testMissingEndCollection	ported	crates/type-resolver/tests/collection_resolver_test.rs::testMissingEndCollection
@@ -120,6 +120,7 @@ tests/unit/PseudoTypes/PublicPropertiesOfTest.php	PublicPropertiesOfTest::testTo
 tests/unit/PseudoTypes/ScalarTest.php	ScalarTest::testCreate	ported	crates/type-resolver/tests/pseudo_types/scalar_test.rs::testCreate
 tests/unit/PseudoTypes/ScalarTest.php	ScalarTest::testToString	ported	crates/type-resolver/tests/pseudo_types/scalar_test.rs::testToString
 tests/unit/PseudoTypes/StringValueTest.php	StringValueTest::testCreate	ported	crates/type-resolver/tests/pseudo_types/string_value_test.rs::testCreate
+tests/unit/PseudoTypes/StringValueTest.php	StringValueTest::testEscapedValueRoundTrip	ported	crates/type-resolver/tests/pseudo_types/string_value_test.rs::testEscapedValueRoundTrip
 tests/unit/PseudoTypes/StringValueTest.php	StringValueTest::testToString	ported	crates/type-resolver/tests/pseudo_types/string_value_test.rs::testToString
 tests/unit/PseudoTypes/TraitStringTest.php	TraitStringTest::testCreate	ported	crates/type-resolver/tests/pseudo_types/trait_string_test.rs::testCreate
 tests/unit/PseudoTypes/TraitStringTest.php	TraitStringTest::testToString	ported	crates/type-resolver/tests/pseudo_types/trait_string_test.rs::testToString
