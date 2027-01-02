@@ -8,7 +8,7 @@ use crate::doc_block::DocBlock;
 use crate::doc_block::tags::formatter::{Formatter, PassthroughFormatter};
 use crate::php::wordwrap;
 
-/// `DocBlock\Serializer`.
+/// `DocBlock\Serializer`: a `DocBlock` back to a doc comment.
 pub struct Serializer {
     indent_string: String,
     indent: usize,

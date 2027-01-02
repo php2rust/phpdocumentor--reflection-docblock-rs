@@ -19,7 +19,7 @@ use crate::utils::pattern;
 
 static TAG_NAME: LazyLock<Pcre> = LazyLock::new(|| pattern(&format!("/^{REGEX_TAGNAME}$/u")));
 
-/// `Tags\Generic`.
+/// `Tags\Generic`: a tag without a handler of its own.
 #[derive(Debug, Clone, PartialEq)]
 pub struct Generic {
     name: String,

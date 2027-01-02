@@ -239,7 +239,8 @@ fn generic(arguments: &CreateArguments<'_>) -> Result<Option<Box<dyn Tag>>, Thro
     )?)))
 }
 
-/// `DocBlock\StandardTagFactory`.
+/// `DocBlock\StandardTagFactory`: makes a tag from a tag line with the handler
+/// registered for the tag's name.
 pub struct StandardTagFactory {
     tag_handler_mappings: HashMap<String, TagHandler>,
     fqsen_resolver: FqsenResolver,

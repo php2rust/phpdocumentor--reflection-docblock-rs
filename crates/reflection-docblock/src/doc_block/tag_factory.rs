@@ -16,7 +16,8 @@ use php2rs_compatibility_tools::value::{Thrown, Value};
 use crate::doc_block::standard_tag_factory::TagHandler;
 use crate::doc_block::tags::factory::Factory;
 
-/// `DocBlock\TagFactory`.
+/// `DocBlock\TagFactory`: a [`Factory`] that can be given parameters, services
+/// and tag handlers.
 pub trait TagFactory: Factory {
     /// `addParameter($name, $value)`: a value given to a tag's `create()`
     /// by parameter name.

@@ -20,7 +20,8 @@ use php2rs_phpdocumentor_type_resolver::Context;
 use crate::doc_block::description::Description;
 use crate::doc_block::tag::{Tag, TagWithType};
 
-/// `phpDocumentor\Reflection\DocBlock`.
+/// `phpDocumentor\Reflection\DocBlock`: a parsed doc comment, and the
+/// `DocBlock\` namespace.
 #[derive(Debug, Clone, PartialEq)]
 #[expect(
     clippy::struct_excessive_bools,
@@ -67,7 +68,7 @@ impl DocBlock {
         }
     }
 
-    /// `getSummary()`.
+    /// `getSummary()`: the first line or paragraph.
     #[must_use]
     pub fn get_summary(&self) -> &str {
         &self.summary
@@ -109,7 +110,7 @@ impl DocBlock {
         &self.tags
     }
 
-    /// `getTagsByName($name)`.
+    /// `getTagsByName($name)`: the name is without the `@`.
     #[must_use]
     pub fn get_tags_by_name(&self, name: &str) -> Vec<&dyn Tag> {
         self.tags
@@ -119,7 +120,8 @@ impl DocBlock {
             .collect()
     }
 
-    /// `getTagsWithTypeByName($name)`.
+    /// `getTagsWithTypeByName($name)`: the tags with this name that have a
+    /// type, such as `@param` and `@return`.
     #[must_use]
     pub fn get_tags_with_type_by_name(&self, name: &str) -> Vec<&dyn TagWithType> {
         self.get_tags_by_name(name)

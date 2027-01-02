@@ -8,7 +8,7 @@ use std::{env, fs};
 
 use crate::doc_block::tags::Example;
 
-/// `DocBlock\ExampleFinder`.
+/// `DocBlock\ExampleFinder`: the code an `@example` tag points to.
 #[derive(Debug, Clone, Default)]
 pub struct ExampleFinder {
     source_directory: String,

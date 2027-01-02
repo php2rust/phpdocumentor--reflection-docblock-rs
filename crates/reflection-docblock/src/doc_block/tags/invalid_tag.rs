@@ -13,7 +13,7 @@ use php2rs_compatibility_tools::value::Thrown;
 
 use crate::doc_block::tag::{Tag, tag_boilerplate};
 
-/// `Tags\InvalidTag`.
+/// `Tags\InvalidTag`: a tag whose handler failed, with the error.
 #[derive(Debug, Clone, PartialEq, Eq)]
 pub struct InvalidTag {
     name: String,

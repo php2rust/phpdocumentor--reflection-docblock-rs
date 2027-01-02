@@ -57,7 +57,8 @@ pub enum Reflector {
     ClassConstant(ReflectionClass),
 }
 
-/// `Types\ContextFactory`.
+/// `Types\ContextFactory`: the [`Context`] of a class, read from the
+/// `namespace` and `use` statements of its source file.
 #[derive(Debug, Clone, Copy, Default)]
 pub struct ContextFactory;
 

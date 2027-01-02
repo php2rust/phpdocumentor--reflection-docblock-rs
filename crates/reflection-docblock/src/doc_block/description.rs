@@ -12,7 +12,8 @@ use crate::doc_block::tags::formatter::{Formatter, PassthroughFormatter};
 use crate::php;
 use crate::stack::with_room;
 
-/// `DocBlock\Description`.
+/// `DocBlock\Description`: a text with inline tags, kept as a `vsprintf()`
+/// template (`%1$s` for the first tag) and the tags.
 #[derive(Debug, Clone, PartialEq)]
 pub struct Description {
     body_template: String,

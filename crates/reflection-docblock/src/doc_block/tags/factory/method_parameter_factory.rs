@@ -7,7 +7,7 @@ use php2rs_compatibility_tools::value::Value;
 
 use crate::php::{Scalar, var_export};
 
-/// `Tags\Factory\MethodParameterFactory`.
+/// `Tags\Factory\MethodParameterFactory`: a default value as PHP code.
 #[derive(Debug, Clone, Copy, Default)]
 pub struct MethodParameterFactory;
 

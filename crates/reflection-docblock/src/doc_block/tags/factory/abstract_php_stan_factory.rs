@@ -22,7 +22,9 @@ use crate::doc_block::tags::InvalidTag;
 use crate::doc_block::tags::factory::PHPStanFactory;
 use crate::exception::{PHPSTAN_PARSER_EXCEPTION, is_runtime_exception};
 
-/// `Tags\Factory\AbstractPHPStanFactory`.
+/// `Tags\Factory\AbstractPHPStanFactory`: parses a tag line with
+/// phpstan/phpdoc-parser and gives the node to the first factory that supports
+/// it.
 pub struct AbstractPHPStanFactory {
     parser: PhpDocParser,
     lexer: Lexer,

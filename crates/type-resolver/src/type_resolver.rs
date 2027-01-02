@@ -99,7 +99,8 @@ fn runtime_exception(message: String) -> Thrown {
     Thrown::new("RuntimeException", message, 0)
 }
 
-/// `TypeResolver`.
+/// `TypeResolver`: a PHPDoc type expression parsed by `phpstan/phpdoc-parser`
+/// and made into a [`Type`].
 #[derive(Debug, Clone)]
 pub struct TypeResolver {
     keywords: HashMap<String, KeywordConstructor>,
