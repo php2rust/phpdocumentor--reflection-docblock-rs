@@ -6,11 +6,40 @@ _php2rust is an independent project. It is not affiliated with, or endorsed by, 
 
 # php2rs-phpdocumentor-reflection-docblock
 
-A Rust port of [phpdocumentor/reflection-docblock](https://github.com/phpDocumentor/ReflectionDocBlock)
-6.0.3 (`parity/packages.tsv`). Library name:
-`php2rs_phpdocumentor_reflection_docblock`.
-Typed tags are parsed with php2rust's port of phpstan/phpdoc-parser, and
-their types are resolved with `php2rs-phpdocumentor-type-resolver`, as upstream does.
+An unofficial Rust port of
+[phpdocumentor/reflection-docblock](https://github.com/phpDocumentor/ReflectionDocBlock)
+6.0.3: the summary, description and tags of a PHP doc comment.
+
+[Documentation](https://docs.rs/php2rs-phpdocumentor-reflection-docblock) ·
+[Source](https://github.com/php2rust/phpdocumentor--reflection-docblock-rs/tree/main/crates/reflection-docblock) ·
+[Original PHP package](https://github.com/phpDocumentor/ReflectionDocBlock)
+
+```toml
+[dependencies]
+php2rs-phpdocumentor-reflection-docblock = "0.1.0"
+```
+
+```rust
+use php2rs_phpdocumentor_reflection_docblock::DocBlockFactory;
+
+let comment = r"/**
+ * Sends a message.
+ *
+ * @param string $text The text.
+ * @return bool
+ */";
+let factory = DocBlockFactory::create_instance(Vec::new())?;
+let docblock = factory.create(comment, None, None)?;
+
+assert_eq!(docblock.get_summary(), "Sends a message.");
+assert!(docblock.has_tag("return"));
+let parameters = docblock.get_tags_with_type_by_name("param");
+assert_eq!(parameters[0].get_type().expect("a type").to_string(), "string");
+```
+
+Not affiliated with or endorsed by the phpDocumentor project. MIT, as the
+original: see LICENSE and LICENSE-UPSTREAM for the licenses and copyright
+notices.
 
 ## Contract
 

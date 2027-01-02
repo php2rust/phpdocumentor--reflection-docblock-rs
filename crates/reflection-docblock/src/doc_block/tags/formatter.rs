@@ -4,7 +4,7 @@
 
 use crate::doc_block::tag::Tag;
 
-/// `Tags\Formatter`.
+/// `Tags\Formatter`: how a tag is written as text.
 pub trait Formatter {
     /// `format($tag)`.
     fn format(&self, tag: &dyn Tag) -> String;

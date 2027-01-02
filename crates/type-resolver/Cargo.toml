@@ -3,14 +3,16 @@ name = "php2rs-phpdocumentor-type-resolver"
 # This crate's own version, then the version of phpdocumentor/type-resolver it ports.
 version = "0.1.0+2.1.0"
 edition = "2024"
+rust-version = "1.100"
 license = "MIT"
 # Not published before the owner's decision.
 publish = false
-description = "Port of phpdocumentor/type-resolver to Rust, with the behaviour of the PHP package"
+description = "Unofficial Rust port of phpdocumentor/type-resolver: PHPDoc type expressions such as array<string, Foo> to type values, with the full names of the classes. Part of https://php2rust.io. Source: https://github.com/php2rust/phpdocumentor--reflection-docblock-rs. Original: https://github.com/phpDocumentor/TypeResolver"
 repository = "https://github.com/php2rust/phpdocumentor--reflection-docblock-rs"
 homepage = "https://www.php2rust.io/"
 readme = "README.md"
 keywords = ["php", "php2rust", "phpdoc", "types"]
+categories = ["parser-implementations", "development-tools"]
 include = ["/src", "/README.md", "/LICENSE*", "/NOTICE*"]
 # The integration tests build as one binary (tests/main.rs).
 autotests = false

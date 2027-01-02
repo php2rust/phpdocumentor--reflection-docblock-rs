@@ -4,7 +4,7 @@
 //!
 //! PHP's pattern for an inline tag matches nested braces with a
 //! recursive group (`(?1)`), which the module `regex` of
-//! `php2rs-compatibility-tools` does not translate; [`InlineTags`] matches
+//! `php2rs-compatibility-tools` does not translate; `InlineTags` matches
 //! the same text by hand.
 //!
 //! Upstream: phpdocumentor/reflection-docblock src/DocBlock/DescriptionFactory.php

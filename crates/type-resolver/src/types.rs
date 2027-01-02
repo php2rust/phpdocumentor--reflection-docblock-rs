@@ -317,7 +317,8 @@ impl fmt::Display for ShapeItem {
     }
 }
 
-/// `Types\Callable_`.
+/// `Types\Callable_`: a `callable` type with its parameters and return type, as
+/// in `callable(int): string`.
 #[derive(Debug, Clone, PartialEq)]
 pub struct Callable {
     identifier: String,
@@ -399,7 +400,7 @@ pub struct ParameterFlags {
     pub is_optional: bool,
 }
 
-/// `Types\CallableParameter`.
+/// `Types\CallableParameter`: one parameter of a [`Callable`].
 #[derive(Debug, Clone, PartialEq)]
 pub struct CallableParameter {
     ty: Type,
@@ -469,7 +470,8 @@ fn php_trim(text: &str) -> &str {
     text.trim_matches([' ', '\t', '\n', '\r', '\0', '\x0B'])
 }
 
-/// `PseudoTypes\Conditional`.
+/// `PseudoTypes\Conditional`: a conditional type, as in `(T is string ? int :
+/// bool)`.
 #[derive(Debug, Clone, PartialEq)]
 pub struct Conditional {
     /// `isNegated()`.
@@ -484,7 +486,8 @@ pub struct Conditional {
     pub else_type: Box<Type>,
 }
 
-/// `PseudoTypes\ConditionalForParameter`.
+/// `PseudoTypes\ConditionalForParameter`: a conditional type on a parameter, as
+/// in `($as is string ? int : bool)`.
 #[derive(Debug, Clone, PartialEq)]
 pub struct ConditionalForParameter {
     /// `isNegated()`.

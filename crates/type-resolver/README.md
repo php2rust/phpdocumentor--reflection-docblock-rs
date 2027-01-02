@@ -6,9 +6,36 @@ _php2rust is an independent project. It is not affiliated with, or endorsed by, 
 
 # php2rs-phpdocumentor-type-resolver
 
-A Rust port of [phpdocumentor/type-resolver](https://github.com/phpDocumentor/TypeResolver)
-2.1.0 (`parity/packages.tsv`). Library name:
-`php2rs_phpdocumentor_type_resolver`.
+An unofficial Rust port of
+[phpdocumentor/type-resolver](https://github.com/phpDocumentor/TypeResolver)
+2.1.0: PHPDoc type expressions such as `array<string, Foo>` to type values,
+with the full names of the classes.
+
+[Documentation](https://docs.rs/php2rs-phpdocumentor-type-resolver) ·
+[Source](https://github.com/php2rust/phpdocumentor--reflection-docblock-rs/tree/main/crates/type-resolver) ·
+[Original PHP package](https://github.com/phpDocumentor/TypeResolver)
+
+```toml
+[dependencies]
+php2rs-phpdocumentor-type-resolver = "0.1.0"
+```
+
+```rust
+use php2rs_phpdocumentor_type_resolver::{Context, Type, TypeResolver};
+
+// The namespace and the `use` statements of the PHP file.
+let uses = vec![("Uuid".to_owned(), r"Ramsey\Uuid\Uuid".to_owned())];
+let context = Context::new(r"App\Model", uses);
+
+let resolver = TypeResolver::default();
+let ty = resolver.resolve("array<int, Uuid>|null", Some(&context))?;
+assert!(matches!(ty, Type::Compound(_)));
+assert_eq!(ty.to_string(), r"array<int, \Ramsey\Uuid\Uuid>|null");
+```
+
+Not affiliated with or endorsed by the phpDocumentor project. MIT, as the
+original: see LICENSE and LICENSE-UPSTREAM for the licenses and copyright
+notices.
 
 ## Contract
 

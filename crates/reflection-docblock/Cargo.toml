@@ -3,14 +3,16 @@ name = "php2rs-phpdocumentor-reflection-docblock"
 # This crate's own version, then the version of phpdocumentor/reflection-docblock it ports.
 version = "0.1.0+6.0.3"
 edition = "2024"
+rust-version = "1.100"
 license = "MIT"
 # Not published before the owner's decision.
 publish = false
-description = "Port of phpdocumentor/reflection-docblock to Rust, with the behaviour of the PHP package"
+description = "Unofficial Rust port of phpdocumentor/reflection-docblock: the summary, description and tags of a PHP doc comment. Part of https://php2rust.io. Source: https://github.com/php2rust/phpdocumentor--reflection-docblock-rs. Original: https://github.com/phpDocumentor/ReflectionDocBlock"
 repository = "https://github.com/php2rust/phpdocumentor--reflection-docblock-rs"
 homepage = "https://www.php2rust.io/"
 readme = "README.md"
 keywords = ["php", "php2rust", "phpdoc", "docblock"]
+categories = ["parser-implementations", "development-tools"]
 include = ["/src", "/README.md", "/LICENSE*", "/NOTICE*"]
 # The integration tests build as one binary (tests/main.rs).
 autotests = false

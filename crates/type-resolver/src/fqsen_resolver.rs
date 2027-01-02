@@ -9,7 +9,8 @@ use php2rs_phpdocumentor_reflection_common::Fqsen;
 
 use crate::Context;
 
-/// `FqsenResolver`.
+/// `FqsenResolver`: a class name, as written in a `DocBlock`, made into an
+/// FQSEN with the namespace and the `use` aliases of a [`Context`].
 #[derive(Debug, Clone, Copy, Default)]
 pub struct FqsenResolver;
 

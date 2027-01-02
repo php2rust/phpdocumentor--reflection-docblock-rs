@@ -16,7 +16,8 @@ use php2rs_phpdocumentor_type_resolver::Type;
 use crate::doc_block::description::Description;
 use crate::doc_block::tags::formatter::{Formatter, PassthroughFormatter};
 
-/// `DocBlock\Tag`.
+/// `DocBlock\Tag`: one tag of a doc comment. `Display` writes it without the
+/// `@` and the name.
 pub trait Tag: fmt::Display + fmt::Debug + Any + Send + Sync {
     /// `getName()`.
     fn get_name(&self) -> &str;

@@ -3,7 +3,8 @@
 //!
 //! Upstream: phpdocumentor/type-resolver src/Types/Context.php
 
-/// `Types\Context`.
+/// `Types\Context`: the namespace and the `use` aliases that a type name is
+/// resolved against.
 #[derive(Debug, Clone, Default, PartialEq, Eq)]
 pub struct Context {
     namespace: String,
