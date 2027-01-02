@@ -5,5 +5,5 @@
 # reflection-common ^2.2.
 # package	version	reference	repository
 phpdocumentor/reflection-common	2.2.1	ee15a5a2022c8383906b225055e9496a6a5e6e3b	https://github.com/phpDocumentor/ReflectionCommon.git
-phpdocumentor/type-resolver	2.1.0	dbe2133bb23e2e33a6834f4ed417f24a1b167769	https://github.com/phpDocumentor/TypeResolver.git
+phpdocumentor/type-resolver	2.1.1	9c80abdc54a571f4d7ab5edd7a9e54115a2568f6	https://github.com/phpDocumentor/TypeResolver.git
 phpdocumentor/reflection-docblock	6.0.3	7bae67520aa9f5ecc506d646810bd40d9da54582	https://github.com/phpDocumentor/ReflectionDocBlock.git

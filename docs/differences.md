@@ -2,7 +2,7 @@
 
 This is the complete list of the known differences between
 `php2rs-phpdocumentor-reflection-common` and `phpdocumentor/reflection-common` 2.2.1,
-`php2rs-phpdocumentor-type-resolver` and `phpdocumentor/type-resolver` 2.1.0, and
+`php2rs-phpdocumentor-type-resolver` and `phpdocumentor/type-resolver` 2.1.1, and
 `php2rs-phpdocumentor-reflection-docblock` and `phpdocumentor/reflection-docblock` 6.0.3.
 Each one has its reason, and the test that fixes the behaviour of the port. "Types" in the
 last column means that the compiler enforces it.

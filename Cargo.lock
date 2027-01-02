@@ -698,7 +698,7 @@ dependencies = [
 
 [[package]]
 name = "php2rs-phpdocumentor-type-resolver"
-version = "0.1.0+2.1.0"
+version = "0.1.0+2.1.1"
 dependencies = [
  "mago-database",
  "mago-syntax",

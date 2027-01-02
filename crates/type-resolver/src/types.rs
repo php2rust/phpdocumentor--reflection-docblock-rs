@@ -16,6 +16,7 @@ use std::fmt;
 use php2rs_compatibility_tools::value::Thrown;
 use php2rs_compatibility_tools::value::numeric::float_to_string;
 use php2rs_phpdocumentor_reflection_common::Fqsen;
+use php2rs_phpstan_phpdoc_parser::ast::const_expr::{ConstExprStringNode, QuoteType};
 
 use crate::stack::with_room;
 
@@ -1196,7 +1197,10 @@ impl Type {
             Self::ProtectedPropertiesOf(ty) => write!(f, "protected-properties-of<{ty}>"),
             Self::PublicPropertiesOf(ty) => write!(f, "public-properties-of<{ty}>"),
             Self::Scalar => f.write_str("scalar"),
-            Self::StringValue(value) => write!(f, "\"{value}\""),
+            Self::StringValue(value) => {
+                let node = ConstExprStringNode::new(value.as_str(), QuoteType::DoubleQuoted);
+                write!(f, "{node}")
+            }
             Self::TraitString(generic) => fmt_generic_string(f, "trait-string", generic.as_deref()),
             Self::True => f.write_str("true"),
             Self::TruthyString => f.write_str("truthy-string"),
